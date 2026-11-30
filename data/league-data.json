@@ -3,7 +3,7 @@
   "platform": "sleeper",
   "currentLeagueId": "1378040940861607936",
   "isSampleData": false,
-  "lastUpdated": "2026-11-29T17:17:03.982Z",
+  "lastUpdated": "2026-11-30T21:46:58.783Z",
   "seasons": [
     {
       "year": 2026,
@@ -1021,7 +1021,7 @@
           "teamA": {
             "ownerId": "p7",
             "teamName": "Tsar Putin",
-            "score": 96.72
+            "score": 96.97
           },
           "teamB": {
             "ownerId": "p9",
@@ -1091,12 +1091,12 @@
           "teamA": {
             "ownerId": "p1",
             "teamName": "Sweetwater All Stars",
-            "score": 84.2
+            "score": 197.25
           },
           "teamB": {
             "ownerId": "p9",
             "teamName": "JSimsRL",
-            "score": 46.3
+            "score": 92.1
           }
         },
         {
@@ -1105,12 +1105,12 @@
           "teamA": {
             "ownerId": "p7",
             "teamName": "Tsar Putin",
-            "score": 26.2
+            "score": 104.57
           },
           "teamB": {
             "ownerId": "p8",
             "teamName": "The Buka Buka Tribe",
-            "score": 13.99
+            "score": 81.09
           }
         },
         {
@@ -1119,12 +1119,12 @@
           "teamA": {
             "ownerId": "p2",
             "teamName": "PAFL Schefter",
-            "score": 39.2
+            "score": 150.54
           },
           "teamB": {
             "ownerId": "p4",
             "teamName": "Tedmastaflex",
-            "score": 37.96
+            "score": 103.46
           }
         },
         {
@@ -1133,12 +1133,12 @@
           "teamA": {
             "ownerId": "p3",
             "teamName": "kenwinhamjr",
-            "score": 63.6
+            "score": 124.62
           },
           "teamB": {
             "ownerId": "p10",
             "teamName": "Dan Flashes",
-            "score": 14.96
+            "score": 50.91
           }
         },
         {
@@ -1147,12 +1147,12 @@
           "teamA": {
             "ownerId": "p12",
             "teamName": "Huy Phung’s Dung Dynasty",
-            "score": 39.2
+            "score": 100.04
           },
           "teamB": {
             "ownerId": "p11",
             "teamName": "Chop Shop",
-            "score": 71.4
+            "score": 123.72
           }
         },
         {
@@ -1161,12 +1161,12 @@
           "teamA": {
             "ownerId": "p5",
             "teamName": "BoatBoyz",
-            "score": 74.89
+            "score": 129.09
           },
           "teamB": {
             "ownerId": "p6",
             "teamName": "Obi Wan Caproni",
-            "score": 48.2
+            "score": 101.6
           }
         },
         {
@@ -23087,7 +23087,7 @@
         "ties": 1,
         "meetings": 22,
         "pointsBy": {
-          "p7": 2373.21,
+          "p7": 2373.46,
           "p9": 2394.13
         }
       },
@@ -23135,8 +23135,8 @@
         "ties": 1,
         "meetings": 18,
         "pointsBy": {
-          "p1": 2064.6099999999997,
-          "p9": 1943.6499999999999
+          "p1": 2177.66,
+          "p9": 1989.4499999999998
         }
       },
       {
@@ -23151,8 +23151,8 @@
         "ties": 1,
         "meetings": 18,
         "pointsBy": {
-          "p7": 1907.02,
-          "p8": 1874.19
+          "p7": 1985.39,
+          "p8": 1941.29
         }
       },
       {
@@ -23167,8 +23167,8 @@
         "ties": 2,
         "meetings": 20,
         "pointsBy": {
-          "p2": 1982.63,
-          "p4": 1952.45
+          "p2": 2093.9700000000003,
+          "p4": 2017.9499999999998
         }
       },
       {
@@ -23183,8 +23183,8 @@
         "ties": 0,
         "meetings": 11,
         "pointsBy": {
-          "p3": 1125.54,
-          "p10": 1136.99
+          "p3": 1186.56,
+          "p10": 1172.94
         }
       },
       {
@@ -23199,8 +23199,8 @@
         "ties": 2,
         "meetings": 18,
         "pointsBy": {
-          "p12": 1810.22,
-          "p11": 2017.84
+          "p12": 1871.06,
+          "p11": 2070.16
         }
       },
       {
@@ -23215,8 +23215,8 @@
         "ties": 0,
         "meetings": 16,
         "pointsBy": {
-          "p5": 1910.53,
-          "p6": 1933.49
+          "p5": 1964.7299999999998,
+          "p6": 1986.89
         }
       },
       {
