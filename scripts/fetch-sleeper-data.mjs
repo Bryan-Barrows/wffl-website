@@ -403,6 +403,11 @@ async function fetchDraftBoard(leagueId, rosterMeta) {
       playerName,
       position: md.position || null,
       nflTeam: md.team || null,
+      // This league tracks keepers entirely by hand (draftCentral.keepers),
+      // not through Sleeper's own keeper designation, so this will almost
+      // always be false -- kept for the rare league/year that does use it.
+      // The site cross-references the manual keeper list separately.
+      isKeeper: !!p.is_keeper,
     };
   });
 

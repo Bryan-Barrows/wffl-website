@@ -220,6 +220,11 @@ tbody tr:hover {
   font-weight: 700;
 }
 
+.kept-player {
+  color: #4ade80;
+  font-weight: 700;
+}
+
 .table-scroll {
   overflow-x: auto;
 }

@@ -126,10 +126,23 @@
       seasonsWithBoards.map((s) => el("option", { value: String(s.year) }, String(s.year)))
     );
 
+    // Keepers are tracked purely by hand (draftCentral.keepers) and only for
+    // whichever draft is currently upcoming/just happened (draftCentral.year)
+    // -- there's no historical keeper list for older years, so only that one
+    // board gets cross-referenced and highlighted.
+    const keeperYear = data.draftCentral?.year ?? null;
+    const keeperKeys = new Set(
+      (data.draftCentral?.keepers || []).map((k) => keeperKey(k.ownerId, k.playerName))
+    );
+
+    const legend = el("p", { class: "site-subtitle" }, "");
+
     function renderBoard(year) {
       const season = seasonsWithBoards.find((s) => s.year === Number(year));
+      const appliesHere = season.year === keeperYear && keeperKeys.size > 0;
       gridContainer.innerHTML = "";
-      gridContainer.appendChild(buildDraftBoardGrid(season.draftBoard));
+      gridContainer.appendChild(buildDraftBoardGrid(season.draftBoard, appliesHere ? keeperKeys : null));
+      legend.textContent = appliesHere ? "🔒 green = kept player" : "";
     }
 
     select.addEventListener("change", (e) => renderBoard(e.target.value));
@@ -139,10 +152,18 @@
       el("h2", {}, "Draft Boards"),
       el("div", { class: "manager-picker" }, [el("label", { for: "draft-board-year" }, "Season:"), select]),
       gridContainer,
+      legend,
     ]);
   }
 
-  function buildDraftBoardGrid(board) {
+  // Normalizes a keeper entry (or a draft pick) down to a stable lookup key
+  // so the two can be matched even though they come from entirely different
+  // sources (a hand-typed name vs. Sleeper's own player metadata).
+  function keeperKey(ownerId, playerName) {
+    return `${ownerId}|${(playerName || "").trim().toLowerCase().replace(/\s+/g, " ")}`;
+  }
+
+  function buildDraftBoardGrid(board, keeperKeys) {
     const table = el("table");
     table.appendChild(
       el("thead", {}, [
@@ -158,9 +179,13 @@
           cells.push(el("td", {}, "—"));
           return;
         }
+        const isKept = pick.isKeeper || (keeperKeys && keeperKeys.has(keeperKey(pick.ownerId, pick.playerName)));
         const subParts = [pick.position, pick.nflTeam].filter(Boolean).join(" · ");
         cells.push(
-          el("td", {}, [el("div", {}, pick.playerName), subParts ? el("div", { class: "record-detail" }, subParts) : null])
+          el("td", {}, [
+            el("div", { class: isKept ? "kept-player" : "" }, isKept ? `🔒 ${pick.playerName}` : pick.playerName),
+            subParts ? el("div", { class: "record-detail" }, subParts) : null,
+          ])
         );
       });
       tbody.appendChild(el("tr", {}, cells));
