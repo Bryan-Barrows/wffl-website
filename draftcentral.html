@@ -194,19 +194,24 @@
     board.rounds.forEach((round) => {
       const cells = [el("td", { class: "rank-1" }, String(round))];
       board.columns.forEach((col) => {
-        const pick = board.picks.find((p) => p.round === round && p.slot === col.slot);
-        if (!pick) {
+        // Usually one pick per team per round, but a team that traded for an
+        // extra pick in that same round (e.g. two 1st-rounders) can have more
+        // than one -- stack every one of them in the cell rather than only
+        // showing the first and silently dropping the rest.
+        const picksHere = board.picks.filter((p) => p.round === round && p.slot === col.slot);
+        if (picksHere.length === 0) {
           cells.push(el("td", {}, "—"));
           return;
         }
-        const isKept = pick.isKeeper || (keeperKeys && keeperKeys.has(keeperKey(pick.ownerId, pick.playerName)));
-        const subParts = [pick.position, pick.nflTeam].filter(Boolean).join(" · ");
-        cells.push(
-          el("td", {}, [
+        const entries = picksHere.flatMap((pick) => {
+          const isKept = pick.isKeeper || (keeperKeys && keeperKeys.has(keeperKey(pick.ownerId, pick.playerName)));
+          const subParts = [pick.position, pick.nflTeam].filter(Boolean).join(" · ");
+          return [
             el("div", { class: isKept ? "kept-player" : "" }, isKept ? `🔒 ${pick.playerName}` : pick.playerName),
             subParts ? el("div", { class: "record-detail" }, subParts) : null,
-          ])
-        );
+          ];
+        });
+        cells.push(el("td", {}, entries));
       });
       tbody.appendChild(el("tr", {}, cells));
     });
