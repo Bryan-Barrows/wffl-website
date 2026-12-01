@@ -352,6 +352,66 @@ async function fetchDraftCentral(leagueId, rosterMeta, ownerMetaByUserId, year) 
   };
 }
 
+// Pulls one season's actual pick-by-pick draft results, shaped for a
+// round-by-draft-slot grid ("draft board"). Unlike fetchDraftCentral (the
+// upcoming draft's countdown/order/trades), this only returns something once
+// a draft has actually started — returns null for a season that hasn't
+// drafted yet.
+async function fetchDraftBoard(leagueId, rosterMeta) {
+  let drafts;
+  try {
+    drafts = await sleeperGet(`/league/${leagueId}/drafts`);
+  } catch (err) {
+    console.warn(`  Failed to fetch drafts for league ${leagueId}: ${err.message}`);
+    return null;
+  }
+  if (!drafts || drafts.length === 0) return null;
+
+  const draft = drafts[0]; // leagues normally have exactly one draft per season
+  if (!draft) return null;
+
+  let picks;
+  try {
+    picks = await sleeperGet(`/draft/${draft.draft_id}/picks`);
+  } catch (err) {
+    console.warn(`  Failed to fetch picks for draft ${draft.draft_id}: ${err.message}`);
+    return null;
+  }
+  if (!picks || picks.length === 0) return null; // nothing drafted yet
+
+  // draft_slot is each roster's fixed column for the whole draft (unlike
+  // pick_no, which snakes back and forth round to round) -- exactly the key
+  // a grid needs.
+  const slotToTeam = new Map();
+  const pickRows = picks.map((p) => {
+    const meta = rosterMeta.get(p.roster_id);
+    const teamName = meta?.teamName ?? "Unknown";
+    const ownerId = meta?.ownerId ?? null;
+    if (!slotToTeam.has(p.draft_slot)) slotToTeam.set(p.draft_slot, { ownerId, teamName });
+    // Sleeper includes the drafted player's bio directly on the pick's
+    // metadata, so there's no need for the full (~5MB) players directory
+    // just to label a draft board.
+    const md = p.metadata || {};
+    const playerName =
+      md.first_name || md.last_name ? `${md.first_name || ""} ${md.last_name || ""}`.trim() : `Player ${p.player_id}`;
+    return {
+      round: p.round,
+      pick: p.pick_no,
+      slot: p.draft_slot,
+      ownerId,
+      teamName,
+      playerName,
+      position: md.position || null,
+      nflTeam: md.team || null,
+    };
+  });
+
+  const columns = [...slotToTeam.entries()].sort((a, b) => a[0] - b[0]).map(([slot, team]) => ({ slot, ...team }));
+  const rounds = [...new Set(pickRows.map((r) => r.round))].sort((a, b) => a - b);
+
+  return { draftId: draft.draft_id, status: draft.status, columns, rounds, picks: pickRows };
+}
+
 async function main() {
   const existingRaw = await readFile(DATA_PATH, "utf-8").catch(() => null);
   const existing = existingRaw ? JSON.parse(existingRaw) : {};
@@ -378,6 +438,7 @@ async function main() {
   const seasons = [];
   let currentRosterMeta = null; // rosterMeta/ownerMetaByUserId for startLeagueId specifically, captured below
   let currentOwnerMetaByUserId = null;
+  const rosterMetaByYear = new Map(); // every walked season's rosterMeta, not just the current one -- draft boards need it per year
   let cursor = startLeagueId;
   const seen = new Set();
 
@@ -400,6 +461,7 @@ async function main() {
       currentRosterMeta = rosterMeta;
       currentOwnerMetaByUserId = ownerMetaByUserId;
     }
+    rosterMetaByYear.set(season.year, rosterMeta);
     console.log(`  Season ${season.year}: ${season.standings.length} teams, ${season.games.length} games found.`);
     seasons.push(season);
     cursor = season.previousLeagueId;
@@ -433,6 +495,28 @@ async function main() {
   const keptSleeperSeasons = seasons.filter((s) => !authoritativeYears.has(s.year));
 
   const allSeasons = [...authoritativeSeasons, ...keptSleeperSeasons, ...keptPlaceholders].sort((a, b) => b.year - a.year);
+
+  // Draft boards: the actual pick-by-pick results for every season Sleeper
+  // has a draft for (not just the current one) -- separate from
+  // draftCentral below, which is specifically the *upcoming* draft's
+  // countdown/order/trades. A year that hasn't drafted yet (or that
+  // predates the league's move to Sleeper) just won't have one. Attached
+  // before applyCurrentTeamNames so its team names get normalized along
+  // with everything else in one pass.
+  console.log("Fetching draft boards...");
+  for (const s of seasons) {
+    const rosterMeta = rosterMetaByYear.get(s.year);
+    if (!rosterMeta) continue;
+    try {
+      const board = await fetchDraftBoard(s.leagueId, rosterMeta);
+      if (board) {
+        const merged = allSeasons.find((ms) => ms.year === s.year);
+        if (merged) merged.draftBoard = board;
+      }
+    } catch (err) {
+      console.warn(`  Failed to fetch draft board for ${s.year}: ${err.message}`);
+    }
+  }
 
   // Refresh each manager's current Sleeper team name (from the most current/
   // upcoming league specifically, since that's the truest "current" name),

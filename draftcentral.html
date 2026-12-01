@@ -51,6 +51,8 @@
       const banner = sampleBanner(data);
       if (banner) content.appendChild(banner);
 
+      content.appendChild(buildDraftBoardCard(data));
+
       const dc = data.draftCentral;
       if (!dc) {
         content.appendChild(
@@ -99,6 +101,72 @@
       content.innerHTML = "";
       content.appendChild(emptyState(`Couldn't load league data: ${err.message}`));
     }
+  }
+
+  // A year-picker card showing a full round-by-team grid of an actual
+  // completed (or in-progress) draft -- separate from the Draft Order
+  // table below, which only shows the *upcoming* draft's planned slot
+  // order before anyone's picked anything.
+  function buildDraftBoardCard(data) {
+    const seasonsWithBoards = (data.seasons || [])
+      .filter((s) => s.draftBoard && s.draftBoard.picks && s.draftBoard.picks.length > 0)
+      .sort((a, b) => b.year - a.year);
+
+    if (seasonsWithBoards.length === 0) {
+      return el("div", { class: "card" }, [
+        el("h2", {}, "Draft Boards"),
+        emptyState(["No completed drafts yet. Once a draft happens on Sleeper, its full pick-by-pick board will show up here."]),
+      ]);
+    }
+
+    const gridContainer = el("div", { class: "table-scroll" });
+    const select = el(
+      "select",
+      { id: "draft-board-year" },
+      seasonsWithBoards.map((s) => el("option", { value: String(s.year) }, String(s.year)))
+    );
+
+    function renderBoard(year) {
+      const season = seasonsWithBoards.find((s) => s.year === Number(year));
+      gridContainer.innerHTML = "";
+      gridContainer.appendChild(buildDraftBoardGrid(season.draftBoard));
+    }
+
+    select.addEventListener("change", (e) => renderBoard(e.target.value));
+    renderBoard(seasonsWithBoards[0].year);
+
+    return el("div", { class: "card" }, [
+      el("h2", {}, "Draft Boards"),
+      el("div", { class: "manager-picker" }, [el("label", { for: "draft-board-year" }, "Season:"), select]),
+      gridContainer,
+    ]);
+  }
+
+  function buildDraftBoardGrid(board) {
+    const table = el("table");
+    table.appendChild(
+      el("thead", {}, [
+        el("tr", {}, [el("th", {}, "Round"), ...board.columns.map((c) => el("th", {}, managerLink(c.ownerId, c.teamName)))]),
+      ])
+    );
+    const tbody = el("tbody");
+    board.rounds.forEach((round) => {
+      const cells = [el("td", { class: "rank-1" }, String(round))];
+      board.columns.forEach((col) => {
+        const pick = board.picks.find((p) => p.round === round && p.slot === col.slot);
+        if (!pick) {
+          cells.push(el("td", {}, "—"));
+          return;
+        }
+        const subParts = [pick.position, pick.nflTeam].filter(Boolean).join(" · ");
+        cells.push(
+          el("td", {}, [el("div", {}, pick.playerName), subParts ? el("div", { class: "record-detail" }, subParts) : null])
+        );
+      });
+      tbody.appendChild(el("tr", {}, cells));
+    });
+    table.appendChild(tbody);
+    return table;
   }
 
   function statTile(value, label) {

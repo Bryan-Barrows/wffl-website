@@ -79,6 +79,8 @@ export function applyCurrentTeamNames(seasons, map) {
       apply(g.teamA);
       apply(g.teamB);
     }
+    for (const col of season.draftBoard?.columns || []) apply(col);
+    for (const pick of season.draftBoard?.picks || []) apply(pick);
   }
   return seasons;
 }
