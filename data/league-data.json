@@ -3,7 +3,7 @@
   "platform": "sleeper",
   "currentLeagueId": "1378040940861607936",
   "isSampleData": false,
-  "lastUpdated": "2026-12-01T15:46:09.663Z",
+  "lastUpdated": "2026-12-01T15:55:02.589Z",
   "seasons": [
     {
       "year": 2026,
@@ -1343,7 +1343,8 @@
             "teamName": "kenwinhamjr",
             "playerName": "Jahmyr Gibbs",
             "position": "RB",
-            "nflTeam": "DET"
+            "nflTeam": "DET",
+            "isKeeper": false
           },
           {
             "round": 1,
@@ -1353,7 +1354,8 @@
             "teamName": "Sweetwater All Stars",
             "playerName": "Bijan Robinson",
             "position": "RB",
-            "nflTeam": "ATL"
+            "nflTeam": "ATL",
+            "isKeeper": false
           },
           {
             "round": 1,
@@ -1363,7 +1365,8 @@
             "teamName": "JSimsRL",
             "playerName": "Ja'Marr Chase",
             "position": "WR",
-            "nflTeam": "CIN"
+            "nflTeam": "CIN",
+            "isKeeper": false
           },
           {
             "round": 1,
@@ -1373,7 +1376,8 @@
             "teamName": "PAFL Schefter",
             "playerName": "Jonathan Taylor",
             "position": "RB",
-            "nflTeam": "IND"
+            "nflTeam": "IND",
+            "isKeeper": true
           },
           {
             "round": 1,
@@ -1383,7 +1387,8 @@
             "teamName": "Tsar Putin",
             "playerName": "Puka Nacua",
             "position": "WR",
-            "nflTeam": "LAR"
+            "nflTeam": "LAR",
+            "isKeeper": false
           },
           {
             "round": 1,
@@ -1393,7 +1398,8 @@
             "teamName": "BoatBoyz",
             "playerName": "Christian McCaffrey",
             "position": "RB",
-            "nflTeam": "SF"
+            "nflTeam": "SF",
+            "isKeeper": false
           },
           {
             "round": 1,
@@ -1403,7 +1409,8 @@
             "teamName": "The Buka Buka Tribe",
             "playerName": "Jaxon Smith-Njigba",
             "position": "WR",
-            "nflTeam": "SEA"
+            "nflTeam": "SEA",
+            "isKeeper": false
           },
           {
             "round": 1,
@@ -1413,7 +1420,8 @@
             "teamName": "Obi Wan Caproni",
             "playerName": "Amon-Ra St. Brown",
             "position": "WR",
-            "nflTeam": "DET"
+            "nflTeam": "DET",
+            "isKeeper": false
           },
           {
             "round": 1,
@@ -1423,7 +1431,8 @@
             "teamName": "Chop Shop",
             "playerName": "Justin Jefferson",
             "position": "WR",
-            "nflTeam": "MIN"
+            "nflTeam": "MIN",
+            "isKeeper": false
           },
           {
             "round": 1,
@@ -1433,7 +1442,8 @@
             "teamName": "Tedmastaflex",
             "playerName": "Saquon Barkley",
             "position": "RB",
-            "nflTeam": "PHI"
+            "nflTeam": "PHI",
+            "isKeeper": false
           },
           {
             "round": 1,
@@ -1443,7 +1453,8 @@
             "teamName": "Huy Phung’s Dung Dynasty",
             "playerName": "CeeDee Lamb",
             "position": "WR",
-            "nflTeam": "DAL"
+            "nflTeam": "DAL",
+            "isKeeper": false
           },
           {
             "round": 1,
@@ -1453,7 +1464,8 @@
             "teamName": "Dan Flashes",
             "playerName": "De'Von Achane",
             "position": "RB",
-            "nflTeam": "MIA"
+            "nflTeam": "MIA",
+            "isKeeper": false
           },
           {
             "round": 2,
@@ -1463,7 +1475,8 @@
             "teamName": "Tsar Putin",
             "playerName": "Chase Brown",
             "position": "RB",
-            "nflTeam": "CIN"
+            "nflTeam": "CIN",
+            "isKeeper": false
           },
           {
             "round": 2,
@@ -1473,7 +1486,8 @@
             "teamName": "Huy Phung’s Dung Dynasty",
             "playerName": "Derrick Henry",
             "position": "RB",
-            "nflTeam": "BAL"
+            "nflTeam": "BAL",
+            "isKeeper": false
           },
           {
             "round": 2,
@@ -1483,7 +1497,8 @@
             "teamName": "Tedmastaflex",
             "playerName": "Drake London",
             "position": "WR",
-            "nflTeam": "ATL"
+            "nflTeam": "ATL",
+            "isKeeper": false
           },
           {
             "round": 2,
@@ -1493,7 +1508,8 @@
             "teamName": "Chop Shop",
             "playerName": "A.J. Brown",
             "position": "WR",
-            "nflTeam": "NE"
+            "nflTeam": "NE",
+            "isKeeper": false
           },
           {
             "round": 2,
@@ -1503,7 +1519,8 @@
             "teamName": "Tsar Putin",
             "playerName": "Omarion Hampton",
             "position": "RB",
-            "nflTeam": "LAC"
+            "nflTeam": "LAC",
+            "isKeeper": false
           },
           {
             "round": 2,
@@ -1513,7 +1530,8 @@
             "teamName": "The Buka Buka Tribe",
             "playerName": "Ashton Jeanty",
             "position": "RB",
-            "nflTeam": "LV"
+            "nflTeam": "LV",
+            "isKeeper": false
           },
           {
             "round": 2,
@@ -1523,7 +1541,8 @@
             "teamName": "BoatBoyz",
             "playerName": "James Cook",
             "position": "RB",
-            "nflTeam": "BUF"
+            "nflTeam": "BUF",
+            "isKeeper": true
           },
           {
             "round": 2,
@@ -1533,7 +1552,8 @@
             "teamName": "kenwinhamjr",
             "playerName": "Malik Nabers",
             "position": "WR",
-            "nflTeam": "NYG"
+            "nflTeam": "NYG",
+            "isKeeper": false
           },
           {
             "round": 2,
@@ -1543,7 +1563,8 @@
             "teamName": "PAFL Schefter",
             "playerName": "Kyren Williams",
             "position": "RB",
-            "nflTeam": "LAR"
+            "nflTeam": "LAR",
+            "isKeeper": false
           },
           {
             "round": 2,
@@ -1553,7 +1574,8 @@
             "teamName": "JSimsRL",
             "playerName": "Kenneth Walker",
             "position": "RB",
-            "nflTeam": "KC"
+            "nflTeam": "KC",
+            "isKeeper": true
           },
           {
             "round": 2,
@@ -1563,7 +1585,8 @@
             "teamName": "Sweetwater All Stars",
             "playerName": "Brock Bowers",
             "position": "TE",
-            "nflTeam": "LV"
+            "nflTeam": "LV",
+            "isKeeper": false
           },
           {
             "round": 2,
@@ -1573,7 +1596,8 @@
             "teamName": "kenwinhamjr",
             "playerName": "Jeremiyah Love",
             "position": "RB",
-            "nflTeam": "ARI"
+            "nflTeam": "ARI",
+            "isKeeper": false
           },
           {
             "round": 3,
@@ -1583,7 +1607,8 @@
             "teamName": "kenwinhamjr",
             "playerName": "Nico Collins",
             "position": "WR",
-            "nflTeam": "HOU"
+            "nflTeam": "HOU",
+            "isKeeper": false
           },
           {
             "round": 3,
@@ -1593,7 +1618,8 @@
             "teamName": "Sweetwater All Stars",
             "playerName": "DeVonta Smith",
             "position": "WR",
-            "nflTeam": "PHI"
+            "nflTeam": "PHI",
+            "isKeeper": false
           },
           {
             "round": 3,
@@ -1603,7 +1629,8 @@
             "teamName": "JSimsRL",
             "playerName": "Trey McBride",
             "position": "TE",
-            "nflTeam": "ARI"
+            "nflTeam": "ARI",
+            "isKeeper": false
           },
           {
             "round": 3,
@@ -1613,7 +1640,8 @@
             "teamName": "PAFL Schefter",
             "playerName": "Chris Olave",
             "position": "WR",
-            "nflTeam": "NO"
+            "nflTeam": "NO",
+            "isKeeper": false
           },
           {
             "round": 3,
@@ -1623,7 +1651,8 @@
             "teamName": "Tsar Putin",
             "playerName": "Garrett Wilson",
             "position": "WR",
-            "nflTeam": "NYJ"
+            "nflTeam": "NYJ",
+            "isKeeper": false
           },
           {
             "round": 3,
@@ -1633,7 +1662,8 @@
             "teamName": "BoatBoyz",
             "playerName": "Tetairoa McMillan",
             "position": "WR",
-            "nflTeam": "CAR"
+            "nflTeam": "CAR",
+            "isKeeper": false
           },
           {
             "round": 3,
@@ -1643,7 +1673,8 @@
             "teamName": "The Buka Buka Tribe",
             "playerName": "Josh Allen",
             "position": "QB",
-            "nflTeam": "BUF"
+            "nflTeam": "BUF",
+            "isKeeper": false
           },
           {
             "round": 3,
@@ -1653,7 +1684,8 @@
             "teamName": "Obi Wan Caproni",
             "playerName": "Breece Hall",
             "position": "RB",
-            "nflTeam": "NYJ"
+            "nflTeam": "NYJ",
+            "isKeeper": false
           },
           {
             "round": 3,
@@ -1663,7 +1695,8 @@
             "teamName": "Chop Shop",
             "playerName": "Lamar Jackson",
             "position": "QB",
-            "nflTeam": "BAL"
+            "nflTeam": "BAL",
+            "isKeeper": false
           },
           {
             "round": 3,
@@ -1673,7 +1706,8 @@
             "teamName": "Tedmastaflex",
             "playerName": "Bucky Irving",
             "position": "RB",
-            "nflTeam": "TB"
+            "nflTeam": "TB",
+            "isKeeper": false
           },
           {
             "round": 3,
@@ -1683,7 +1717,8 @@
             "teamName": "Huy Phung’s Dung Dynasty",
             "playerName": "Ladd McConkey",
             "position": "WR",
-            "nflTeam": "LAC"
+            "nflTeam": "LAC",
+            "isKeeper": false
           },
           {
             "round": 3,
@@ -1693,7 +1728,8 @@
             "teamName": "Dan Flashes",
             "playerName": "Rashee Rice",
             "position": "WR",
-            "nflTeam": "KC"
+            "nflTeam": "KC",
+            "isKeeper": false
           },
           {
             "round": 4,
@@ -1703,7 +1739,8 @@
             "teamName": "Sweetwater All Stars",
             "playerName": "David Montgomery",
             "position": "RB",
-            "nflTeam": "HOU"
+            "nflTeam": "HOU",
+            "isKeeper": false
           },
           {
             "round": 4,
@@ -1713,7 +1750,8 @@
             "teamName": "Huy Phung’s Dung Dynasty",
             "playerName": "Tyler Warren",
             "position": "TE",
-            "nflTeam": "IND"
+            "nflTeam": "IND",
+            "isKeeper": false
           },
           {
             "round": 4,
@@ -1723,7 +1761,8 @@
             "teamName": "Tedmastaflex",
             "playerName": "Davante Adams",
             "position": "WR",
-            "nflTeam": "LAR"
+            "nflTeam": "LAR",
+            "isKeeper": false
           },
           {
             "round": 4,
@@ -1733,7 +1772,8 @@
             "teamName": "Chop Shop",
             "playerName": "D'Andre Swift",
             "position": "RB",
-            "nflTeam": "CHI"
+            "nflTeam": "CHI",
+            "isKeeper": false
           },
           {
             "round": 4,
@@ -1743,7 +1783,8 @@
             "teamName": "Tsar Putin",
             "playerName": "Zay Flowers",
             "position": "WR",
-            "nflTeam": "BAL"
+            "nflTeam": "BAL",
+            "isKeeper": false
           },
           {
             "round": 4,
@@ -1753,7 +1794,8 @@
             "teamName": "The Buka Buka Tribe",
             "playerName": "Tee Higgins",
             "position": "WR",
-            "nflTeam": "CIN"
+            "nflTeam": "CIN",
+            "isKeeper": false
           },
           {
             "round": 4,
@@ -1763,7 +1805,8 @@
             "teamName": "BoatBoyz",
             "playerName": "Jaylen Waddle",
             "position": "WR",
-            "nflTeam": "DEN"
+            "nflTeam": "DEN",
+            "isKeeper": true
           },
           {
             "round": 4,
@@ -1773,7 +1816,8 @@
             "teamName": "Tsar Putin",
             "playerName": "Jadarian Price",
             "position": "RB",
-            "nflTeam": "SEA"
+            "nflTeam": "SEA",
+            "isKeeper": false
           },
           {
             "round": 4,
@@ -1783,7 +1827,8 @@
             "teamName": "PAFL Schefter",
             "playerName": "RJ Harvey",
             "position": "RB",
-            "nflTeam": "DEN"
+            "nflTeam": "DEN",
+            "isKeeper": false
           },
           {
             "round": 4,
@@ -1793,7 +1838,8 @@
             "teamName": "JSimsRL",
             "playerName": "DJ Moore",
             "position": "WR",
-            "nflTeam": "BUF"
+            "nflTeam": "BUF",
+            "isKeeper": false
           },
           {
             "round": 4,
@@ -1803,7 +1849,8 @@
             "teamName": "Dan Flashes",
             "playerName": "Jameson Williams",
             "position": "WR",
-            "nflTeam": "DET"
+            "nflTeam": "DET",
+            "isKeeper": false
           },
           {
             "round": 4,
@@ -1813,7 +1860,8 @@
             "teamName": "kenwinhamjr",
             "playerName": "Drake Maye",
             "position": "QB",
-            "nflTeam": "NE"
+            "nflTeam": "NE",
+            "isKeeper": false
           },
           {
             "round": 5,
@@ -1823,7 +1871,8 @@
             "teamName": "kenwinhamjr",
             "playerName": "Quinshon Judkins",
             "position": "RB",
-            "nflTeam": "CLE"
+            "nflTeam": "CLE",
+            "isKeeper": false
           },
           {
             "round": 5,
@@ -1833,7 +1882,8 @@
             "teamName": "Sweetwater All Stars",
             "playerName": "George Pickens",
             "position": "WR",
-            "nflTeam": "DAL"
+            "nflTeam": "DAL",
+            "isKeeper": true
           },
           {
             "round": 5,
@@ -1843,7 +1893,8 @@
             "teamName": "JSimsRL",
             "playerName": "Terry McLaurin",
             "position": "WR",
-            "nflTeam": "WAS"
+            "nflTeam": "WAS",
+            "isKeeper": false
           },
           {
             "round": 5,
@@ -1853,7 +1904,8 @@
             "teamName": "kenwinhamjr",
             "playerName": "Sam LaPorta",
             "position": "TE",
-            "nflTeam": "DET"
+            "nflTeam": "DET",
+            "isKeeper": false
           },
           {
             "round": 5,
@@ -1863,7 +1915,8 @@
             "teamName": "Sweetwater All Stars",
             "playerName": "Rhamondre Stevenson",
             "position": "RB",
-            "nflTeam": "NE"
+            "nflTeam": "NE",
+            "isKeeper": false
           },
           {
             "round": 5,
@@ -1873,7 +1926,8 @@
             "teamName": "BoatBoyz",
             "playerName": "Carnell Tate",
             "position": "WR",
-            "nflTeam": "TEN"
+            "nflTeam": "TEN",
+            "isKeeper": false
           },
           {
             "round": 5,
@@ -1883,7 +1937,8 @@
             "teamName": "The Buka Buka Tribe",
             "playerName": "Josh Jacobs",
             "position": "RB",
-            "nflTeam": "GB"
+            "nflTeam": "GB",
+            "isKeeper": false
           },
           {
             "round": 5,
@@ -1893,7 +1948,8 @@
             "teamName": "Obi Wan Caproni",
             "playerName": "Mike Evans",
             "position": "WR",
-            "nflTeam": "SF"
+            "nflTeam": "SF",
+            "isKeeper": false
           },
           {
             "round": 5,
@@ -1903,7 +1959,8 @@
             "teamName": "Chop Shop",
             "playerName": "Jaylen Warren",
             "position": "RB",
-            "nflTeam": "PIT"
+            "nflTeam": "PIT",
+            "isKeeper": false
           },
           {
             "round": 5,
@@ -1913,7 +1970,8 @@
             "teamName": "Tedmastaflex",
             "playerName": "Tucker Kraft",
             "position": "TE",
-            "nflTeam": "GB"
+            "nflTeam": "GB",
+            "isKeeper": false
           },
           {
             "round": 5,
@@ -1923,7 +1981,8 @@
             "teamName": "Huy Phung’s Dung Dynasty",
             "playerName": "TreVeyon Henderson",
             "position": "RB",
-            "nflTeam": "NE"
+            "nflTeam": "NE",
+            "isKeeper": false
           },
           {
             "round": 5,
@@ -1933,7 +1992,8 @@
             "teamName": "Tsar Putin",
             "playerName": "Chris Godwin",
             "position": "WR",
-            "nflTeam": "TB"
+            "nflTeam": "TB",
+            "isKeeper": false
           },
           {
             "round": 6,
@@ -1943,7 +2003,8 @@
             "teamName": "Sweetwater All Stars",
             "playerName": "Blake Corum",
             "position": "RB",
-            "nflTeam": "LAR"
+            "nflTeam": "LAR",
+            "isKeeper": false
           },
           {
             "round": 6,
@@ -1953,7 +2014,8 @@
             "teamName": "Huy Phung’s Dung Dynasty",
             "playerName": "Joe Burrow",
             "position": "QB",
-            "nflTeam": "CIN"
+            "nflTeam": "CIN",
+            "isKeeper": false
           },
           {
             "round": 6,
@@ -1963,7 +2025,8 @@
             "teamName": "Tedmastaflex",
             "playerName": "Rome Odunze",
             "position": "WR",
-            "nflTeam": "CHI"
+            "nflTeam": "CHI",
+            "isKeeper": true
           },
           {
             "round": 6,
@@ -1973,7 +2036,8 @@
             "teamName": "Chop Shop",
             "playerName": "Marvin Harrison",
             "position": "WR",
-            "nflTeam": "ARI"
+            "nflTeam": "ARI",
+            "isKeeper": false
           },
           {
             "round": 6,
@@ -1983,7 +2047,8 @@
             "teamName": "Obi Wan Caproni",
             "playerName": "Chuba Hubbard",
             "position": "RB",
-            "nflTeam": "CAR"
+            "nflTeam": "CAR",
+            "isKeeper": false
           },
           {
             "round": 6,
@@ -1993,7 +2058,8 @@
             "teamName": "The Buka Buka Tribe",
             "playerName": "Emeka Egbuka",
             "position": "WR",
-            "nflTeam": "TB"
+            "nflTeam": "TB",
+            "isKeeper": true
           },
           {
             "round": 6,
@@ -2003,7 +2069,8 @@
             "teamName": "BoatBoyz",
             "playerName": "Jalen Hurts",
             "position": "QB",
-            "nflTeam": "PHI"
+            "nflTeam": "PHI",
+            "isKeeper": false
           },
           {
             "round": 6,
@@ -2013,7 +2080,8 @@
             "teamName": "Tsar Putin",
             "playerName": "Makai Lemon",
             "position": "WR",
-            "nflTeam": "PHI"
+            "nflTeam": "PHI",
+            "isKeeper": false
           },
           {
             "round": 6,
@@ -2023,7 +2091,8 @@
             "teamName": "PAFL Schefter",
             "playerName": "Brian Thomas",
             "position": "WR",
-            "nflTeam": "JAX"
+            "nflTeam": "JAX",
+            "isKeeper": false
           },
           {
             "round": 6,
@@ -2033,7 +2102,8 @@
             "teamName": "JSimsRL",
             "playerName": "DK Metcalf",
             "position": "WR",
-            "nflTeam": "PIT"
+            "nflTeam": "PIT",
+            "isKeeper": false
           },
           {
             "round": 6,
@@ -2043,7 +2113,8 @@
             "teamName": "Sweetwater All Stars",
             "playerName": "Jonathon Brooks",
             "position": "RB",
-            "nflTeam": "CAR"
+            "nflTeam": "CAR",
+            "isKeeper": false
           },
           {
             "round": 6,
@@ -2053,7 +2124,8 @@
             "teamName": "kenwinhamjr",
             "playerName": "Courtland Sutton",
             "position": "WR",
-            "nflTeam": "DEN"
+            "nflTeam": "DEN",
+            "isKeeper": false
           },
           {
             "round": 7,
@@ -2063,7 +2135,8 @@
             "teamName": "kenwinhamjr",
             "playerName": "J.K. Dobbins",
             "position": "RB",
-            "nflTeam": "DEN"
+            "nflTeam": "DEN",
+            "isKeeper": false
           },
           {
             "round": 7,
@@ -2073,7 +2146,8 @@
             "teamName": "Sweetwater All Stars",
             "playerName": "Jayden Daniels",
             "position": "QB",
-            "nflTeam": "WAS"
+            "nflTeam": "WAS",
+            "isKeeper": false
           },
           {
             "round": 7,
@@ -2083,7 +2157,8 @@
             "teamName": "JSimsRL",
             "playerName": "Tony Pollard",
             "position": "RB",
-            "nflTeam": "TEN"
+            "nflTeam": "TEN",
+            "isKeeper": false
           },
           {
             "round": 7,
@@ -2093,7 +2168,8 @@
             "teamName": "PAFL Schefter",
             "playerName": "Kyle Monangai",
             "position": "RB",
-            "nflTeam": "CHI"
+            "nflTeam": "CHI",
+            "isKeeper": false
           },
           {
             "round": 7,
@@ -2103,7 +2179,8 @@
             "teamName": "Tsar Putin",
             "playerName": "Dak Prescott",
             "position": "QB",
-            "nflTeam": "DAL"
+            "nflTeam": "DAL",
+            "isKeeper": false
           },
           {
             "round": 7,
@@ -2113,7 +2190,8 @@
             "teamName": "BoatBoyz",
             "playerName": "Kyle Pitts",
             "position": "TE",
-            "nflTeam": "ATL"
+            "nflTeam": "ATL",
+            "isKeeper": false
           },
           {
             "round": 7,
@@ -2123,7 +2201,8 @@
             "teamName": "The Buka Buka Tribe",
             "playerName": "George Kittle",
             "position": "TE",
-            "nflTeam": "SF"
+            "nflTeam": "SF",
+            "isKeeper": false
           },
           {
             "round": 7,
@@ -2133,7 +2212,8 @@
             "teamName": "Obi Wan Caproni",
             "playerName": "Harold Fannin",
             "position": "TE",
-            "nflTeam": "CLE"
+            "nflTeam": "CLE",
+            "isKeeper": false
           },
           {
             "round": 7,
@@ -2143,7 +2223,8 @@
             "teamName": "Chop Shop",
             "playerName": "Javonte Williams",
             "position": "RB",
-            "nflTeam": "DAL"
+            "nflTeam": "DAL",
+            "isKeeper": true
           },
           {
             "round": 7,
@@ -2153,7 +2234,8 @@
             "teamName": "Tedmastaflex",
             "playerName": "Jordan Addison",
             "position": "WR",
-            "nflTeam": "MIN"
+            "nflTeam": "MIN",
+            "isKeeper": false
           },
           {
             "round": 7,
@@ -2163,7 +2245,8 @@
             "teamName": "Huy Phung’s Dung Dynasty",
             "playerName": "Travis Etienne",
             "position": "RB",
-            "nflTeam": "NO"
+            "nflTeam": "NO",
+            "isKeeper": false
           },
           {
             "round": 7,
@@ -2173,7 +2256,8 @@
             "teamName": "Dan Flashes",
             "playerName": "Quentin Johnston",
             "position": "WR",
-            "nflTeam": "LAC"
+            "nflTeam": "LAC",
+            "isKeeper": false
           },
           {
             "round": 8,
@@ -2183,7 +2267,8 @@
             "teamName": "Dan Flashes",
             "playerName": "Colston Loveland",
             "position": "TE",
-            "nflTeam": "CHI"
+            "nflTeam": "CHI",
+            "isKeeper": true
           },
           {
             "round": 8,
@@ -2193,7 +2278,8 @@
             "teamName": "Huy Phung’s Dung Dynasty",
             "playerName": "Josh Downs",
             "position": "WR",
-            "nflTeam": "IND"
+            "nflTeam": "IND",
+            "isKeeper": false
           },
           {
             "round": 8,
@@ -2203,7 +2289,8 @@
             "teamName": "Tedmastaflex",
             "playerName": "Aaron Jones",
             "position": "RB",
-            "nflTeam": "MIN"
+            "nflTeam": "MIN",
+            "isKeeper": false
           },
           {
             "round": 8,
@@ -2213,7 +2300,8 @@
             "teamName": "Chop Shop",
             "playerName": "MarShawn Lloyd",
             "position": "RB",
-            "nflTeam": "GB"
+            "nflTeam": "GB",
+            "isKeeper": false
           },
           {
             "round": 8,
@@ -2223,7 +2311,8 @@
             "teamName": "Obi Wan Caproni",
             "playerName": "Justin Herbert",
             "position": "QB",
-            "nflTeam": "LAC"
+            "nflTeam": "LAC",
+            "isKeeper": false
           },
           {
             "round": 8,
@@ -2233,7 +2322,8 @@
             "teamName": "The Buka Buka Tribe",
             "playerName": "Michael Pittman",
             "position": "WR",
-            "nflTeam": "PIT"
+            "nflTeam": "PIT",
+            "isKeeper": false
           },
           {
             "round": 8,
@@ -2243,7 +2333,8 @@
             "teamName": "BoatBoyz",
             "playerName": "Jordan Mason",
             "position": "RB",
-            "nflTeam": "MIN"
+            "nflTeam": "MIN",
+            "isKeeper": false
           },
           {
             "round": 8,
@@ -2253,7 +2344,8 @@
             "teamName": "Tsar Putin",
             "playerName": "Cam Skattebo",
             "position": "RB",
-            "nflTeam": "NYG"
+            "nflTeam": "NYG",
+            "isKeeper": true
           },
           {
             "round": 8,
@@ -2263,7 +2355,8 @@
             "teamName": "PAFL Schefter",
             "playerName": "Jayden Reed",
             "position": "WR",
-            "nflTeam": "GB"
+            "nflTeam": "GB",
+            "isKeeper": false
           },
           {
             "round": 8,
@@ -2273,7 +2366,8 @@
             "teamName": "JSimsRL",
             "playerName": "Kenny Gainwell",
             "position": "RB",
-            "nflTeam": "TB"
+            "nflTeam": "TB",
+            "isKeeper": false
           },
           {
             "round": 8,
@@ -2283,7 +2377,8 @@
             "teamName": "Sweetwater All Stars",
             "playerName": "KC Concepcion",
             "position": "WR",
-            "nflTeam": "CLE"
+            "nflTeam": "CLE",
+            "isKeeper": false
           },
           {
             "round": 8,
@@ -2293,7 +2388,8 @@
             "teamName": "kenwinhamjr",
             "playerName": "Travis Kelce",
             "position": "TE",
-            "nflTeam": "KC"
+            "nflTeam": "KC",
+            "isKeeper": false
           },
           {
             "round": 9,
@@ -2303,7 +2399,8 @@
             "teamName": "kenwinhamjr",
             "playerName": "Khalil Shakir",
             "position": "WR",
-            "nflTeam": "BUF"
+            "nflTeam": "BUF",
+            "isKeeper": false
           },
           {
             "round": 9,
@@ -2313,7 +2410,8 @@
             "teamName": "Sweetwater All Stars",
             "playerName": "De'Zhaun Stribling",
             "position": "WR",
-            "nflTeam": "SF"
+            "nflTeam": "SF",
+            "isKeeper": false
           },
           {
             "round": 9,
@@ -2323,7 +2421,8 @@
             "teamName": "JSimsRL",
             "playerName": "Matthew Golden",
             "position": "WR",
-            "nflTeam": "GB"
+            "nflTeam": "GB",
+            "isKeeper": false
           },
           {
             "round": 9,
@@ -2333,7 +2432,8 @@
             "teamName": "PAFL Schefter",
             "playerName": "Romeo Doubs",
             "position": "WR",
-            "nflTeam": "NE"
+            "nflTeam": "NE",
+            "isKeeper": false
           },
           {
             "round": 9,
@@ -2343,7 +2443,8 @@
             "teamName": "Tsar Putin",
             "playerName": "Jordyn Tyson",
             "position": "WR",
-            "nflTeam": "NO"
+            "nflTeam": "NO",
+            "isKeeper": false
           },
           {
             "round": 9,
@@ -2353,7 +2454,8 @@
             "teamName": "BoatBoyz",
             "playerName": "Mike Washington",
             "position": "RB",
-            "nflTeam": "LV"
+            "nflTeam": "LV",
+            "isKeeper": false
           },
           {
             "round": 9,
@@ -2363,7 +2465,8 @@
             "teamName": "The Buka Buka Tribe",
             "playerName": "Rachaad White",
             "position": "RB",
-            "nflTeam": "WAS"
+            "nflTeam": "WAS",
+            "isKeeper": false
           },
           {
             "round": 9,
@@ -2373,7 +2476,8 @@
             "teamName": "Obi Wan Caproni",
             "playerName": "Wan'Dale Robinson",
             "position": "WR",
-            "nflTeam": "TEN"
+            "nflTeam": "TEN",
+            "isKeeper": false
           },
           {
             "round": 9,
@@ -2383,7 +2487,8 @@
             "teamName": "Chop Shop",
             "playerName": "Stefon Diggs",
             "position": "WR",
-            "nflTeam": "WAS"
+            "nflTeam": "WAS",
+            "isKeeper": false
           },
           {
             "round": 9,
@@ -2393,7 +2498,8 @@
             "teamName": "Tedmastaflex",
             "playerName": "Xavier Worthy",
             "position": "WR",
-            "nflTeam": "KC"
+            "nflTeam": "KC",
+            "isKeeper": false
           },
           {
             "round": 9,
@@ -2403,7 +2509,8 @@
             "teamName": "Huy Phung’s Dung Dynasty",
             "playerName": "Isaiah Likely",
             "position": "TE",
-            "nflTeam": "NYG"
+            "nflTeam": "NYG",
+            "isKeeper": false
           },
           {
             "round": 9,
@@ -2413,7 +2520,8 @@
             "teamName": "Dan Flashes",
             "playerName": "Jacory Croskey-Merritt",
             "position": "RB",
-            "nflTeam": "WAS"
+            "nflTeam": "WAS",
+            "isKeeper": false
           },
           {
             "round": 10,
@@ -2423,7 +2531,8 @@
             "teamName": "Dan Flashes",
             "playerName": "Bo Nix",
             "position": "QB",
-            "nflTeam": "DEN"
+            "nflTeam": "DEN",
+            "isKeeper": false
           },
           {
             "round": 10,
@@ -2433,7 +2542,8 @@
             "teamName": "Huy Phung’s Dung Dynasty",
             "playerName": "Zach Charbonnet",
             "position": "RB",
-            "nflTeam": "SEA"
+            "nflTeam": "SEA",
+            "isKeeper": false
           },
           {
             "round": 10,
@@ -2443,7 +2553,8 @@
             "teamName": "Tedmastaflex",
             "playerName": "Chris Rodriguez",
             "position": "RB",
-            "nflTeam": "JAX"
+            "nflTeam": "JAX",
+            "isKeeper": false
           },
           {
             "round": 10,
@@ -2453,7 +2564,8 @@
             "teamName": "Chop Shop",
             "playerName": "Dalton Kincaid",
             "position": "TE",
-            "nflTeam": "BUF"
+            "nflTeam": "BUF",
+            "isKeeper": false
           },
           {
             "round": 10,
@@ -2463,7 +2575,8 @@
             "teamName": "Obi Wan Caproni",
             "playerName": "Deebo Samuel",
             "position": "WR",
-            "nflTeam": "SF"
+            "nflTeam": "SF",
+            "isKeeper": false
           },
           {
             "round": 10,
@@ -2473,7 +2586,8 @@
             "teamName": "The Buka Buka Tribe",
             "playerName": "Jakobi Meyers",
             "position": "WR",
-            "nflTeam": "JAX"
+            "nflTeam": "JAX",
+            "isKeeper": false
           },
           {
             "round": 10,
@@ -2483,7 +2597,8 @@
             "teamName": "BoatBoyz",
             "playerName": "Jalen Coker",
             "position": "WR",
-            "nflTeam": "CAR"
+            "nflTeam": "CAR",
+            "isKeeper": false
           },
           {
             "round": 10,
@@ -2493,7 +2608,8 @@
             "teamName": "Tedmastaflex",
             "playerName": "Rashid Shaheed",
             "position": "WR",
-            "nflTeam": "SEA"
+            "nflTeam": "SEA",
+            "isKeeper": false
           },
           {
             "round": 10,
@@ -2503,7 +2619,8 @@
             "teamName": "PAFL Schefter",
             "playerName": "Tyler Allgeier",
             "position": "RB",
-            "nflTeam": "ARI"
+            "nflTeam": "ARI",
+            "isKeeper": false
           },
           {
             "round": 10,
@@ -2513,7 +2630,8 @@
             "teamName": "JSimsRL",
             "playerName": "Woody Marks",
             "position": "RB",
-            "nflTeam": "HOU"
+            "nflTeam": "HOU",
+            "isKeeper": false
           },
           {
             "round": 10,
@@ -2523,7 +2641,8 @@
             "teamName": "Sweetwater All Stars",
             "playerName": "Luther Burden",
             "position": "WR",
-            "nflTeam": "CHI"
+            "nflTeam": "CHI",
+            "isKeeper": true
           },
           {
             "round": 10,
@@ -2533,7 +2652,8 @@
             "teamName": "kenwinhamjr",
             "playerName": "Houston Texans",
             "position": "DEF",
-            "nflTeam": "HOU"
+            "nflTeam": "HOU",
+            "isKeeper": false
           },
           {
             "round": 11,
@@ -2543,7 +2663,8 @@
             "teamName": "kenwinhamjr",
             "playerName": "Brock Purdy",
             "position": "QB",
-            "nflTeam": "SF"
+            "nflTeam": "SF",
+            "isKeeper": false
           },
           {
             "round": 11,
@@ -2553,7 +2674,8 @@
             "teamName": "Tedmastaflex",
             "playerName": "Seattle Seahawks",
             "position": "DEF",
-            "nflTeam": "SEA"
+            "nflTeam": "SEA",
+            "isKeeper": false
           },
           {
             "round": 11,
@@ -2563,7 +2685,8 @@
             "teamName": "JSimsRL",
             "playerName": "Ja'Kobi Lane",
             "position": "WR",
-            "nflTeam": "BAL"
+            "nflTeam": "BAL",
+            "isKeeper": false
           },
           {
             "round": 11,
@@ -2573,7 +2696,8 @@
             "teamName": "PAFL Schefter",
             "playerName": "Jake Ferguson",
             "position": "TE",
-            "nflTeam": "DAL"
+            "nflTeam": "DAL",
+            "isKeeper": false
           },
           {
             "round": 11,
@@ -2583,7 +2707,8 @@
             "teamName": "Tsar Putin",
             "playerName": "Dallas Goedert",
             "position": "TE",
-            "nflTeam": "PHI"
+            "nflTeam": "PHI",
+            "isKeeper": false
           },
           {
             "round": 11,
@@ -2593,7 +2718,8 @@
             "teamName": "BoatBoyz",
             "playerName": "Denzel Boston",
             "position": "WR",
-            "nflTeam": "CLE"
+            "nflTeam": "CLE",
+            "isKeeper": false
           },
           {
             "round": 11,
@@ -2603,7 +2729,8 @@
             "teamName": "The Buka Buka Tribe",
             "playerName": "Tyjae Spears",
             "position": "RB",
-            "nflTeam": "TEN"
+            "nflTeam": "TEN",
+            "isKeeper": false
           },
           {
             "round": 11,
@@ -2613,7 +2740,8 @@
             "teamName": "Obi Wan Caproni",
             "playerName": "Denver Broncos",
             "position": "DEF",
-            "nflTeam": "DEN"
+            "nflTeam": "DEN",
+            "isKeeper": false
           },
           {
             "round": 11,
@@ -2623,7 +2751,8 @@
             "teamName": "Chop Shop",
             "playerName": "Mark Andrews",
             "position": "TE",
-            "nflTeam": "BAL"
+            "nflTeam": "BAL",
+            "isKeeper": false
           },
           {
             "round": 11,
@@ -2633,7 +2762,8 @@
             "teamName": "Tedmastaflex",
             "playerName": "Patrick Mahomes",
             "position": "QB",
-            "nflTeam": "KC"
+            "nflTeam": "KC",
+            "isKeeper": false
           },
           {
             "round": 11,
@@ -2643,7 +2773,8 @@
             "teamName": "Huy Phung’s Dung Dynasty",
             "playerName": "Kyler Murray",
             "position": "QB",
-            "nflTeam": "MIN"
+            "nflTeam": "MIN",
+            "isKeeper": false
           },
           {
             "round": 11,
@@ -2653,7 +2784,8 @@
             "teamName": "Dan Flashes",
             "playerName": "Bhayshul Tuten",
             "position": "RB",
-            "nflTeam": "JAX"
+            "nflTeam": "JAX",
+            "isKeeper": true
           },
           {
             "round": 12,
@@ -2663,7 +2795,8 @@
             "teamName": "Dan Flashes",
             "playerName": "Jonah Coleman",
             "position": "RB",
-            "nflTeam": "DEN"
+            "nflTeam": "DEN",
+            "isKeeper": false
           },
           {
             "round": 12,
@@ -2673,7 +2806,8 @@
             "teamName": "Huy Phung’s Dung Dynasty",
             "playerName": "Braelon Allen",
             "position": "RB",
-            "nflTeam": "NYJ"
+            "nflTeam": "NYJ",
+            "isKeeper": false
           },
           {
             "round": 12,
@@ -2683,7 +2817,8 @@
             "teamName": "Tedmastaflex",
             "playerName": "T.J. Hockenson",
             "position": "TE",
-            "nflTeam": "MIN"
+            "nflTeam": "MIN",
+            "isKeeper": false
           },
           {
             "round": 12,
@@ -2693,7 +2828,8 @@
             "teamName": "Chop Shop",
             "playerName": "Keaton Mitchell",
             "position": "RB",
-            "nflTeam": "LAC"
+            "nflTeam": "LAC",
+            "isKeeper": false
           },
           {
             "round": 12,
@@ -2703,7 +2839,8 @@
             "teamName": "Obi Wan Caproni",
             "playerName": "Kaelon Black",
             "position": "RB",
-            "nflTeam": "SF"
+            "nflTeam": "SF",
+            "isKeeper": false
           },
           {
             "round": 12,
@@ -2713,7 +2850,8 @@
             "teamName": "The Buka Buka Tribe",
             "playerName": "Tyrone Tracy",
             "position": "RB",
-            "nflTeam": "NYG"
+            "nflTeam": "NYG",
+            "isKeeper": false
           },
           {
             "round": 12,
@@ -2723,7 +2861,8 @@
             "teamName": "BoatBoyz",
             "playerName": "Baker Mayfield",
             "position": "QB",
-            "nflTeam": "TB"
+            "nflTeam": "TB",
+            "isKeeper": false
           },
           {
             "round": 12,
@@ -2733,7 +2872,8 @@
             "teamName": "Tsar Putin",
             "playerName": "Philadelphia Eagles",
             "position": "DEF",
-            "nflTeam": "PHI"
+            "nflTeam": "PHI",
+            "isKeeper": false
           },
           {
             "round": 12,
@@ -2743,7 +2883,8 @@
             "teamName": "PAFL Schefter",
             "playerName": "Sam Darnold",
             "position": "QB",
-            "nflTeam": "SEA"
+            "nflTeam": "SEA",
+            "isKeeper": false
           },
           {
             "round": 12,
@@ -2753,7 +2894,8 @@
             "teamName": "JSimsRL",
             "playerName": "Caleb Williams",
             "position": "QB",
-            "nflTeam": "CHI"
+            "nflTeam": "CHI",
+            "isKeeper": true
           },
           {
             "round": 12,
@@ -2763,7 +2905,8 @@
             "teamName": "Sweetwater All Stars",
             "playerName": "Brenton Strange",
             "position": "TE",
-            "nflTeam": "JAX"
+            "nflTeam": "JAX",
+            "isKeeper": false
           },
           {
             "round": 12,
@@ -2773,7 +2916,8 @@
             "teamName": "kenwinhamjr",
             "playerName": "Dylan Sampson",
             "position": "RB",
-            "nflTeam": "CLE"
+            "nflTeam": "CLE",
+            "isKeeper": false
           },
           {
             "round": 13,
@@ -2783,7 +2927,8 @@
             "teamName": "kenwinhamjr",
             "playerName": "Alec Pierce",
             "position": "WR",
-            "nflTeam": "IND"
+            "nflTeam": "IND",
+            "isKeeper": true
           },
           {
             "round": 13,
@@ -2793,7 +2938,8 @@
             "teamName": "Sweetwater All Stars",
             "playerName": "Malik Willis",
             "position": "QB",
-            "nflTeam": "MIA"
+            "nflTeam": "MIA",
+            "isKeeper": false
           },
           {
             "round": 13,
@@ -2803,7 +2949,8 @@
             "teamName": "JSimsRL",
             "playerName": "Detroit Lions",
             "position": "DEF",
-            "nflTeam": "DET"
+            "nflTeam": "DET",
+            "isKeeper": false
           },
           {
             "round": 13,
@@ -2813,7 +2960,8 @@
             "teamName": "PAFL Schefter",
             "playerName": "Malachi Fields",
             "position": "WR",
-            "nflTeam": "NYG"
+            "nflTeam": "NYG",
+            "isKeeper": false
           },
           {
             "round": 13,
@@ -2823,7 +2971,8 @@
             "teamName": "Tsar Putin",
             "playerName": "Tyler Shough",
             "position": "QB",
-            "nflTeam": "NO"
+            "nflTeam": "NO",
+            "isKeeper": false
           },
           {
             "round": 13,
@@ -2833,7 +2982,8 @@
             "teamName": "BoatBoyz",
             "playerName": "Juwan Johnson",
             "position": "TE",
-            "nflTeam": "NO"
+            "nflTeam": "NO",
+            "isKeeper": false
           },
           {
             "round": 13,
@@ -2843,7 +2993,8 @@
             "teamName": "The Buka Buka Tribe",
             "playerName": "Jared Goff",
             "position": "QB",
-            "nflTeam": "DET"
+            "nflTeam": "DET",
+            "isKeeper": false
           },
           {
             "round": 13,
@@ -2853,7 +3004,8 @@
             "teamName": "Obi Wan Caproni",
             "playerName": "Chris Bell",
             "position": "WR",
-            "nflTeam": "MIA"
+            "nflTeam": "MIA",
+            "isKeeper": false
           },
           {
             "round": 13,
@@ -2863,7 +3015,8 @@
             "teamName": "Chop Shop",
             "playerName": "Jalen Nailor",
             "position": "WR",
-            "nflTeam": "LV"
+            "nflTeam": "LV",
+            "isKeeper": false
           },
           {
             "round": 13,
@@ -2873,7 +3026,8 @@
             "teamName": "Tedmastaflex",
             "playerName": "Matthew Stafford",
             "position": "QB",
-            "nflTeam": "LAR"
+            "nflTeam": "LAR",
+            "isKeeper": true
           },
           {
             "round": 13,
@@ -2883,7 +3037,8 @@
             "teamName": "Huy Phung’s Dung Dynasty",
             "playerName": "Cyrus Allen",
             "position": "WR",
-            "nflTeam": "KC"
+            "nflTeam": "KC",
+            "isKeeper": false
           },
           {
             "round": 13,
@@ -2893,7 +3048,8 @@
             "teamName": "Dan Flashes",
             "playerName": "Malik Washington",
             "position": "WR",
-            "nflTeam": "MIA"
+            "nflTeam": "MIA",
+            "isKeeper": false
           },
           {
             "round": 14,
@@ -2903,7 +3059,8 @@
             "teamName": "Dan Flashes",
             "playerName": "Emmett Johnson",
             "position": "RB",
-            "nflTeam": "KC"
+            "nflTeam": "KC",
+            "isKeeper": false
           },
           {
             "round": 14,
@@ -2913,7 +3070,8 @@
             "teamName": "Huy Phung’s Dung Dynasty",
             "playerName": "Baltimore Ravens",
             "position": "DEF",
-            "nflTeam": "BAL"
+            "nflTeam": "BAL",
+            "isKeeper": false
           },
           {
             "round": 14,
@@ -2923,7 +3081,8 @@
             "teamName": "Sweetwater All Stars",
             "playerName": "Jacksonville Jaguars",
             "position": "DEF",
-            "nflTeam": "JAX"
+            "nflTeam": "JAX",
+            "isKeeper": false
           },
           {
             "round": 14,
@@ -2933,7 +3092,8 @@
             "teamName": "Chop Shop",
             "playerName": "New England Patriots",
             "position": "DEF",
-            "nflTeam": "NE"
+            "nflTeam": "NE",
+            "isKeeper": false
           },
           {
             "round": 14,
@@ -2943,7 +3103,8 @@
             "teamName": "Obi Wan Caproni",
             "playerName": "Michael Wilson",
             "position": "WR",
-            "nflTeam": "ARI"
+            "nflTeam": "ARI",
+            "isKeeper": true
           },
           {
             "round": 14,
@@ -2953,7 +3114,8 @@
             "teamName": "The Buka Buka Tribe",
             "playerName": "Kenyon Sadiq",
             "position": "TE",
-            "nflTeam": "NYJ"
+            "nflTeam": "NYJ",
+            "isKeeper": false
           },
           {
             "round": 14,
@@ -2963,7 +3125,8 @@
             "teamName": "BoatBoyz",
             "playerName": "Pittsburgh Steelers",
             "position": "DEF",
-            "nflTeam": "PIT"
+            "nflTeam": "PIT",
+            "isKeeper": false
           },
           {
             "round": 14,
@@ -2973,7 +3136,8 @@
             "teamName": "Dan Flashes",
             "playerName": "Isiah Pacheco",
             "position": "RB",
-            "nflTeam": "DET"
+            "nflTeam": "DET",
+            "isKeeper": false
           },
           {
             "round": 14,
@@ -2983,7 +3147,8 @@
             "teamName": "PAFL Schefter",
             "playerName": "Minnesota Vikings",
             "position": "DEF",
-            "nflTeam": "MIN"
+            "nflTeam": "MIN",
+            "isKeeper": false
           },
           {
             "round": 14,
@@ -2993,7 +3158,8 @@
             "teamName": "JSimsRL",
             "playerName": "Kayshon Boutte",
             "position": "WR",
-            "nflTeam": "HOU"
+            "nflTeam": "HOU",
+            "isKeeper": false
           },
           {
             "round": 14,
@@ -3003,7 +3169,8 @@
             "teamName": "Dan Flashes",
             "playerName": "Zachariah Branch",
             "position": "WR",
-            "nflTeam": "ATL"
+            "nflTeam": "ATL",
+            "isKeeper": false
           },
           {
             "round": 14,
@@ -3013,7 +3180,8 @@
             "teamName": "PAFL Schefter",
             "playerName": "Tank Bigsby",
             "position": "RB",
-            "nflTeam": "PHI"
+            "nflTeam": "PHI",
+            "isKeeper": false
           },
           {
             "round": 15,
@@ -3023,7 +3191,8 @@
             "teamName": "Dan Flashes",
             "playerName": "Cooper Kupp",
             "position": "WR",
-            "nflTeam": "SEA"
+            "nflTeam": "SEA",
+            "isKeeper": false
           },
           {
             "round": 15,
@@ -3033,7 +3202,8 @@
             "teamName": "Obi Wan Caproni",
             "playerName": "Los Angeles Chargers",
             "position": "DEF",
-            "nflTeam": "LAC"
+            "nflTeam": "LAC",
+            "isKeeper": false
           },
           {
             "round": 15,
@@ -3043,7 +3213,8 @@
             "teamName": "JSimsRL",
             "playerName": "Brian Robinson",
             "position": "RB",
-            "nflTeam": "ATL"
+            "nflTeam": "ATL",
+            "isKeeper": false
           },
           {
             "round": 15,
@@ -3053,7 +3224,8 @@
             "teamName": "PAFL Schefter",
             "playerName": "Jaxson Dart",
             "position": "QB",
-            "nflTeam": "NYG"
+            "nflTeam": "NYG",
+            "isKeeper": true
           },
           {
             "round": 15,
@@ -3063,7 +3235,8 @@
             "teamName": "Obi Wan Caproni",
             "playerName": "Fernando Mendoza",
             "position": "QB",
-            "nflTeam": "LV"
+            "nflTeam": "LV",
+            "isKeeper": false
           },
           {
             "round": 15,
@@ -3073,7 +3246,8 @@
             "teamName": "BoatBoyz",
             "playerName": "Kaleb Johnson",
             "position": "RB",
-            "nflTeam": "GB"
+            "nflTeam": "GB",
+            "isKeeper": false
           },
           {
             "round": 15,
@@ -3083,7 +3257,8 @@
             "teamName": "The Buka Buka Tribe",
             "playerName": "Los Angeles Rams",
             "position": "DEF",
-            "nflTeam": "LAR"
+            "nflTeam": "LAR",
+            "isKeeper": true
           },
           {
             "round": 15,
@@ -3093,7 +3268,8 @@
             "teamName": "Obi Wan Caproni",
             "playerName": "Rico Dowdle",
             "position": "RB",
-            "nflTeam": "PIT"
+            "nflTeam": "PIT",
+            "isKeeper": true
           },
           {
             "round": 15,
@@ -3103,7 +3279,8 @@
             "teamName": "Chop Shop",
             "playerName": "Trevor Lawrence",
             "position": "QB",
-            "nflTeam": "JAX"
+            "nflTeam": "JAX",
+            "isKeeper": true
           },
           {
             "round": 15,
@@ -3113,7 +3290,8 @@
             "teamName": "Tsar Putin",
             "playerName": "Parker Washington",
             "position": "WR",
-            "nflTeam": "JAX"
+            "nflTeam": "JAX",
+            "isKeeper": true
           },
           {
             "round": 15,
@@ -3123,7 +3301,8 @@
             "teamName": "Huy Phung’s Dung Dynasty",
             "playerName": "Christian Watson",
             "position": "WR",
-            "nflTeam": "GB"
+            "nflTeam": "GB",
+            "isKeeper": false
           },
           {
             "round": 15,
@@ -3133,7 +3312,8 @@
             "teamName": "Dan Flashes",
             "playerName": "Green Bay Packers",
             "position": "DEF",
-            "nflTeam": "GB"
+            "nflTeam": "GB",
+            "isKeeper": false
           }
         ]
       }
@@ -4655,7 +4835,8 @@
             "teamName": "BoatBoyz",
             "playerName": "Ja'Marr Chase",
             "position": "WR",
-            "nflTeam": "CIN"
+            "nflTeam": "CIN",
+            "isKeeper": false
           },
           {
             "round": 1,
@@ -4665,7 +4846,8 @@
             "teamName": "Chop Shop",
             "playerName": "Bijan Robinson",
             "position": "RB",
-            "nflTeam": "ATL"
+            "nflTeam": "ATL",
+            "isKeeper": false
           },
           {
             "round": 1,
@@ -4675,7 +4857,8 @@
             "teamName": "The Buka Buka Tribe",
             "playerName": "Saquon Barkley",
             "position": "RB",
-            "nflTeam": "PHI"
+            "nflTeam": "PHI",
+            "isKeeper": false
           },
           {
             "round": 1,
@@ -4685,7 +4868,8 @@
             "teamName": "Tsar Putin",
             "playerName": "Jahmyr Gibbs",
             "position": "RB",
-            "nflTeam": "DET"
+            "nflTeam": "DET",
+            "isKeeper": false
           },
           {
             "round": 1,
@@ -4695,7 +4879,8 @@
             "teamName": "kenwinhamjr",
             "playerName": "Justin Jefferson",
             "position": "WR",
-            "nflTeam": "MIN"
+            "nflTeam": "MIN",
+            "isKeeper": false
           },
           {
             "round": 1,
@@ -4705,7 +4890,8 @@
             "teamName": "JSimsRL",
             "playerName": "Derrick Henry",
             "position": "RB",
-            "nflTeam": "BAL"
+            "nflTeam": "BAL",
+            "isKeeper": false
           },
           {
             "round": 1,
@@ -4715,7 +4901,8 @@
             "teamName": "Tedmastaflex",
             "playerName": "Amon-Ra St. Brown",
             "position": "WR",
-            "nflTeam": "DET"
+            "nflTeam": "DET",
+            "isKeeper": false
           },
           {
             "round": 1,
@@ -4725,7 +4912,8 @@
             "teamName": "JSimsRL",
             "playerName": "CeeDee Lamb",
             "position": "WR",
-            "nflTeam": "DAL"
+            "nflTeam": "DAL",
+            "isKeeper": false
           },
           {
             "round": 1,
@@ -4735,7 +4923,8 @@
             "teamName": "Huy Phung’s Dung Dynasty",
             "playerName": "Puka Nacua",
             "position": "WR",
-            "nflTeam": "LAR"
+            "nflTeam": "LAR",
+            "isKeeper": false
           },
           {
             "round": 1,
@@ -4745,7 +4934,8 @@
             "teamName": "Dan Flashes",
             "playerName": "Ashton Jeanty",
             "position": "RB",
-            "nflTeam": "LV"
+            "nflTeam": "LV",
+            "isKeeper": false
           },
           {
             "round": 1,
@@ -4755,7 +4945,8 @@
             "teamName": "Obi Wan Caproni",
             "playerName": "Christian McCaffrey",
             "position": "RB",
-            "nflTeam": "SF"
+            "nflTeam": "SF",
+            "isKeeper": false
           },
           {
             "round": 1,
@@ -4765,7 +4956,8 @@
             "teamName": "Sweetwater All Stars",
             "playerName": "Malik Nabers",
             "position": "WR",
-            "nflTeam": "NYG"
+            "nflTeam": "NYG",
+            "isKeeper": false
           },
           {
             "round": 2,
@@ -4775,7 +4967,8 @@
             "teamName": "Sweetwater All Stars",
             "playerName": "Nico Collins",
             "position": "WR",
-            "nflTeam": "HOU"
+            "nflTeam": "HOU",
+            "isKeeper": false
           },
           {
             "round": 2,
@@ -4785,7 +4978,8 @@
             "teamName": "Obi Wan Caproni",
             "playerName": "Drake London",
             "position": "WR",
-            "nflTeam": "ATL"
+            "nflTeam": "ATL",
+            "isKeeper": false
           },
           {
             "round": 2,
@@ -4795,7 +4989,8 @@
             "teamName": "Dan Flashes",
             "playerName": "De'Von Achane",
             "position": "RB",
-            "nflTeam": "MIA"
+            "nflTeam": "MIA",
+            "isKeeper": false
           },
           {
             "round": 2,
@@ -4805,7 +5000,8 @@
             "teamName": "Huy Phung’s Dung Dynasty",
             "playerName": "Josh Jacobs",
             "position": "RB",
-            "nflTeam": "GB"
+            "nflTeam": "GB",
+            "isKeeper": false
           },
           {
             "round": 2,
@@ -4815,7 +5011,8 @@
             "teamName": "PAFL Schefter",
             "playerName": "Jonathan Taylor",
             "position": "RB",
-            "nflTeam": "IND"
+            "nflTeam": "IND",
+            "isKeeper": false
           },
           {
             "round": 2,
@@ -4825,7 +5022,8 @@
             "teamName": "Tedmastaflex",
             "playerName": "George Kittle",
             "position": "TE",
-            "nflTeam": "SF"
+            "nflTeam": "SF",
+            "isKeeper": false
           },
           {
             "round": 2,
@@ -4835,7 +5033,8 @@
             "teamName": "JSimsRL",
             "playerName": "Kyren Williams",
             "position": "RB",
-            "nflTeam": "LAR"
+            "nflTeam": "LAR",
+            "isKeeper": false
           },
           {
             "round": 2,
@@ -4845,7 +5044,8 @@
             "teamName": "kenwinhamjr",
             "playerName": "Josh Allen",
             "position": "QB",
-            "nflTeam": "BUF"
+            "nflTeam": "BUF",
+            "isKeeper": false
           },
           {
             "round": 2,
@@ -4855,7 +5055,8 @@
             "teamName": "Tsar Putin",
             "playerName": "Lamar Jackson",
             "position": "QB",
-            "nflTeam": "BAL"
+            "nflTeam": "BAL",
+            "isKeeper": false
           },
           {
             "round": 2,
@@ -4865,7 +5066,8 @@
             "teamName": "The Buka Buka Tribe",
             "playerName": "A.J. Brown",
             "position": "WR",
-            "nflTeam": "PHI"
+            "nflTeam": "PHI",
+            "isKeeper": false
           },
           {
             "round": 2,
@@ -4875,7 +5077,8 @@
             "teamName": "Chop Shop",
             "playerName": "Trey McBride",
             "position": "TE",
-            "nflTeam": "ARI"
+            "nflTeam": "ARI",
+            "isKeeper": false
           },
           {
             "round": 2,
@@ -4885,7 +5088,8 @@
             "teamName": "BoatBoyz",
             "playerName": "Jayden Daniels",
             "position": "QB",
-            "nflTeam": "WAS"
+            "nflTeam": "WAS",
+            "isKeeper": false
           },
           {
             "round": 3,
@@ -4895,7 +5099,8 @@
             "teamName": "BoatBoyz",
             "playerName": "James Cook",
             "position": "RB",
-            "nflTeam": "BUF"
+            "nflTeam": "BUF",
+            "isKeeper": false
           },
           {
             "round": 3,
@@ -4905,7 +5110,8 @@
             "teamName": "Chop Shop",
             "playerName": "Marvin Harrison",
             "position": "WR",
-            "nflTeam": "ARI"
+            "nflTeam": "ARI",
+            "isKeeper": false
           },
           {
             "round": 3,
@@ -4915,7 +5121,8 @@
             "teamName": "The Buka Buka Tribe",
             "playerName": "Tyreek Hill",
             "position": "WR",
-            "nflTeam": "MIA"
+            "nflTeam": "MIA",
+            "isKeeper": false
           },
           {
             "round": 3,
@@ -4925,7 +5132,8 @@
             "teamName": "Tsar Putin",
             "playerName": "Omarion Hampton",
             "position": "RB",
-            "nflTeam": "LAC"
+            "nflTeam": "LAC",
+            "isKeeper": false
           },
           {
             "round": 3,
@@ -4935,7 +5143,8 @@
             "teamName": "kenwinhamjr",
             "playerName": "Alvin Kamara",
             "position": "RB",
-            "nflTeam": "NO"
+            "nflTeam": "NO",
+            "isKeeper": false
           },
           {
             "round": 3,
@@ -4945,7 +5154,8 @@
             "teamName": "JSimsRL",
             "playerName": "Kenneth Walker",
             "position": "RB",
-            "nflTeam": "SEA"
+            "nflTeam": "SEA",
+            "isKeeper": false
           },
           {
             "round": 3,
@@ -4955,7 +5165,8 @@
             "teamName": "Tedmastaflex",
             "playerName": "Breece Hall",
             "position": "RB",
-            "nflTeam": "NYJ"
+            "nflTeam": "NYJ",
+            "isKeeper": false
           },
           {
             "round": 3,
@@ -4965,7 +5176,8 @@
             "teamName": "JSimsRL",
             "playerName": "Tee Higgins",
             "position": "WR",
-            "nflTeam": "CIN"
+            "nflTeam": "CIN",
+            "isKeeper": false
           },
           {
             "round": 3,
@@ -4975,7 +5187,8 @@
             "teamName": "Huy Phung’s Dung Dynasty",
             "playerName": "Jalen Hurts",
             "position": "QB",
-            "nflTeam": "PHI"
+            "nflTeam": "PHI",
+            "isKeeper": false
           },
           {
             "round": 3,
@@ -4985,7 +5198,8 @@
             "teamName": "Dan Flashes",
             "playerName": "Garrett Wilson",
             "position": "WR",
-            "nflTeam": "NYJ"
+            "nflTeam": "NYJ",
+            "isKeeper": false
           },
           {
             "round": 3,
@@ -4995,7 +5209,8 @@
             "teamName": "Obi Wan Caproni",
             "playerName": "James Conner",
             "position": "RB",
-            "nflTeam": "ARI"
+            "nflTeam": "ARI",
+            "isKeeper": false
           },
           {
             "round": 3,
@@ -5005,7 +5220,8 @@
             "teamName": "Sweetwater All Stars",
             "playerName": "Tetairoa McMillan",
             "position": "WR",
-            "nflTeam": "CAR"
+            "nflTeam": "CAR",
+            "isKeeper": false
           },
           {
             "round": 4,
@@ -5015,7 +5231,8 @@
             "teamName": "Tsar Putin",
             "playerName": "DK Metcalf",
             "position": "WR",
-            "nflTeam": "PIT"
+            "nflTeam": "PIT",
+            "isKeeper": false
           },
           {
             "round": 4,
@@ -5025,7 +5242,8 @@
             "teamName": "Obi Wan Caproni",
             "playerName": "Mike Evans",
             "position": "WR",
-            "nflTeam": "TB"
+            "nflTeam": "TB",
+            "isKeeper": false
           },
           {
             "round": 4,
@@ -5035,7 +5253,8 @@
             "teamName": "Dan Flashes",
             "playerName": "Terry McLaurin",
             "position": "WR",
-            "nflTeam": "WAS"
+            "nflTeam": "WAS",
+            "isKeeper": false
           },
           {
             "round": 4,
@@ -5045,7 +5264,8 @@
             "teamName": "Huy Phung’s Dung Dynasty",
             "playerName": "Sam LaPorta",
             "position": "TE",
-            "nflTeam": "DET"
+            "nflTeam": "DET",
+            "isKeeper": false
           },
           {
             "round": 4,
@@ -5055,7 +5275,8 @@
             "teamName": "PAFL Schefter",
             "playerName": "TreVeyon Henderson",
             "position": "RB",
-            "nflTeam": "NE"
+            "nflTeam": "NE",
+            "isKeeper": false
           },
           {
             "round": 4,
@@ -5065,7 +5286,8 @@
             "teamName": "Tedmastaflex",
             "playerName": "Joe Burrow",
             "position": "QB",
-            "nflTeam": "CIN"
+            "nflTeam": "CIN",
+            "isKeeper": false
           },
           {
             "round": 4,
@@ -5075,7 +5297,8 @@
             "teamName": "JSimsRL",
             "playerName": "David Montgomery",
             "position": "RB",
-            "nflTeam": "DET"
+            "nflTeam": "DET",
+            "isKeeper": false
           },
           {
             "round": 4,
@@ -5085,7 +5308,8 @@
             "teamName": "kenwinhamjr",
             "playerName": "Isiah Pacheco",
             "position": "RB",
-            "nflTeam": "KC"
+            "nflTeam": "KC",
+            "isKeeper": false
           },
           {
             "round": 4,
@@ -5095,7 +5319,8 @@
             "teamName": "Tsar Putin",
             "playerName": "DJ Moore",
             "position": "WR",
-            "nflTeam": "CHI"
+            "nflTeam": "CHI",
+            "isKeeper": false
           },
           {
             "round": 4,
@@ -5105,7 +5330,8 @@
             "teamName": "The Buka Buka Tribe",
             "playerName": "RJ Harvey",
             "position": "RB",
-            "nflTeam": "DEN"
+            "nflTeam": "DEN",
+            "isKeeper": false
           },
           {
             "round": 4,
@@ -5115,7 +5341,8 @@
             "teamName": "Chop Shop",
             "playerName": "Davante Adams",
             "position": "WR",
-            "nflTeam": "LAR"
+            "nflTeam": "LAR",
+            "isKeeper": false
           },
           {
             "round": 4,
@@ -5125,7 +5352,8 @@
             "teamName": "BoatBoyz",
             "playerName": "Travis Kelce",
             "position": "TE",
-            "nflTeam": "KC"
+            "nflTeam": "KC",
+            "isKeeper": false
           },
           {
             "round": 5,
@@ -5135,7 +5363,8 @@
             "teamName": "BoatBoyz",
             "playerName": "Jaylen Waddle",
             "position": "WR",
-            "nflTeam": "MIA"
+            "nflTeam": "MIA",
+            "isKeeper": false
           },
           {
             "round": 5,
@@ -5145,7 +5374,8 @@
             "teamName": "Chop Shop",
             "playerName": "Tony Pollard",
             "position": "RB",
-            "nflTeam": "TEN"
+            "nflTeam": "TEN",
+            "isKeeper": false
           },
           {
             "round": 5,
@@ -5155,7 +5385,8 @@
             "teamName": "The Buka Buka Tribe",
             "playerName": "Xavier Worthy",
             "position": "WR",
-            "nflTeam": "KC"
+            "nflTeam": "KC",
+            "isKeeper": false
           },
           {
             "round": 5,
@@ -5165,7 +5396,8 @@
             "teamName": "Tsar Putin",
             "playerName": "Brian Thomas",
             "position": "WR",
-            "nflTeam": "JAX"
+            "nflTeam": "JAX",
+            "isKeeper": false
           },
           {
             "round": 5,
@@ -5175,7 +5407,8 @@
             "teamName": "kenwinhamjr",
             "playerName": "Jameson Williams",
             "position": "WR",
-            "nflTeam": "DET"
+            "nflTeam": "DET",
+            "isKeeper": false
           },
           {
             "round": 5,
@@ -5185,7 +5418,8 @@
             "teamName": "JSimsRL",
             "playerName": "Jaxon Smith-Njigba",
             "position": "WR",
-            "nflTeam": "SEA"
+            "nflTeam": "SEA",
+            "isKeeper": false
           },
           {
             "round": 5,
@@ -5195,7 +5429,8 @@
             "teamName": "Tedmastaflex",
             "playerName": "D'Andre Swift",
             "position": "RB",
-            "nflTeam": "CHI"
+            "nflTeam": "CHI",
+            "isKeeper": false
           },
           {
             "round": 5,
@@ -5205,7 +5440,8 @@
             "teamName": "PAFL Schefter",
             "playerName": "Evan Engram",
             "position": "TE",
-            "nflTeam": "DEN"
+            "nflTeam": "DEN",
+            "isKeeper": false
           },
           {
             "round": 5,
@@ -5215,7 +5451,8 @@
             "teamName": "Huy Phung’s Dung Dynasty",
             "playerName": "DeVonta Smith",
             "position": "WR",
-            "nflTeam": "PHI"
+            "nflTeam": "PHI",
+            "isKeeper": false
           },
           {
             "round": 5,
@@ -5225,7 +5462,8 @@
             "teamName": "Dan Flashes",
             "playerName": "Zay Flowers",
             "position": "WR",
-            "nflTeam": "BAL"
+            "nflTeam": "BAL",
+            "isKeeper": false
           },
           {
             "round": 5,
@@ -5235,7 +5473,8 @@
             "teamName": "Huy Phung’s Dung Dynasty",
             "playerName": "Aaron Jones",
             "position": "RB",
-            "nflTeam": "MIN"
+            "nflTeam": "MIN",
+            "isKeeper": false
           },
           {
             "round": 5,
@@ -5245,7 +5484,8 @@
             "teamName": "Sweetwater All Stars",
             "playerName": "Chase Brown",
             "position": "RB",
-            "nflTeam": "CIN"
+            "nflTeam": "CIN",
+            "isKeeper": false
           },
           {
             "round": 6,
@@ -5255,7 +5495,8 @@
             "teamName": "Chop Shop",
             "playerName": "Travis Hunter",
             "position": "WR",
-            "nflTeam": "JAX"
+            "nflTeam": "JAX",
+            "isKeeper": false
           },
           {
             "round": 6,
@@ -5265,7 +5506,8 @@
             "teamName": "Obi Wan Caproni",
             "playerName": "Calvin Ridley",
             "position": "WR",
-            "nflTeam": "TEN"
+            "nflTeam": "TEN",
+            "isKeeper": false
           },
           {
             "round": 6,
@@ -5275,7 +5517,8 @@
             "teamName": "Dan Flashes",
             "playerName": "George Pickens",
             "position": "WR",
-            "nflTeam": "DAL"
+            "nflTeam": "DAL",
+            "isKeeper": false
           },
           {
             "round": 6,
@@ -5285,7 +5528,8 @@
             "teamName": "Huy Phung’s Dung Dynasty",
             "playerName": "Brock Bowers",
             "position": "TE",
-            "nflTeam": "LV"
+            "nflTeam": "LV",
+            "isKeeper": false
           },
           {
             "round": 6,
@@ -5295,7 +5539,8 @@
             "teamName": "PAFL Schefter",
             "playerName": "Chris Olave",
             "position": "WR",
-            "nflTeam": "NO"
+            "nflTeam": "NO",
+            "isKeeper": false
           },
           {
             "round": 6,
@@ -5305,7 +5550,8 @@
             "teamName": "Tedmastaflex",
             "playerName": "Deebo Samuel",
             "position": "WR",
-            "nflTeam": "WAS"
+            "nflTeam": "WAS",
+            "isKeeper": false
           },
           {
             "round": 6,
@@ -5315,7 +5561,8 @@
             "teamName": "JSimsRL",
             "playerName": "Rashee Rice",
             "position": "WR",
-            "nflTeam": "KC"
+            "nflTeam": "KC",
+            "isKeeper": false
           },
           {
             "round": 6,
@@ -5325,7 +5572,8 @@
             "teamName": "kenwinhamjr",
             "playerName": "Matthew Golden",
             "position": "WR",
-            "nflTeam": "GB"
+            "nflTeam": "GB",
+            "isKeeper": false
           },
           {
             "round": 6,
@@ -5335,7 +5583,8 @@
             "teamName": "Tsar Putin",
             "playerName": "Ricky Pearsall",
             "position": "WR",
-            "nflTeam": "SF"
+            "nflTeam": "SF",
+            "isKeeper": false
           },
           {
             "round": 6,
@@ -5345,7 +5594,8 @@
             "teamName": "The Buka Buka Tribe",
             "playerName": "Patrick Mahomes",
             "position": "QB",
-            "nflTeam": "KC"
+            "nflTeam": "KC",
+            "isKeeper": false
           },
           {
             "round": 6,
@@ -5355,7 +5605,8 @@
             "teamName": "Chop Shop",
             "playerName": "Kaleb Johnson",
             "position": "RB",
-            "nflTeam": "PIT"
+            "nflTeam": "PIT",
+            "isKeeper": false
           },
           {
             "round": 6,
@@ -5365,7 +5616,8 @@
             "teamName": "BoatBoyz",
             "playerName": "Tyler Warren",
             "position": "TE",
-            "nflTeam": "IND"
+            "nflTeam": "IND",
+            "isKeeper": false
           },
           {
             "round": 7,
@@ -5375,7 +5627,8 @@
             "teamName": "BoatBoyz",
             "playerName": "Joe Mixon",
             "position": "RB",
-            "nflTeam": "HOU"
+            "nflTeam": "HOU",
+            "isKeeper": false
           },
           {
             "round": 7,
@@ -5385,7 +5638,8 @@
             "teamName": "Chop Shop",
             "playerName": "Jaylen Warren",
             "position": "RB",
-            "nflTeam": "PIT"
+            "nflTeam": "PIT",
+            "isKeeper": false
           },
           {
             "round": 7,
@@ -5395,7 +5649,8 @@
             "teamName": "The Buka Buka Tribe",
             "playerName": "Emeka Egbuka",
             "position": "WR",
-            "nflTeam": "TB"
+            "nflTeam": "TB",
+            "isKeeper": false
           },
           {
             "round": 7,
@@ -5405,7 +5660,8 @@
             "teamName": "Tsar Putin",
             "playerName": "Courtland Sutton",
             "position": "WR",
-            "nflTeam": "DEN"
+            "nflTeam": "DEN",
+            "isKeeper": false
           },
           {
             "round": 7,
@@ -5415,7 +5671,8 @@
             "teamName": "kenwinhamjr",
             "playerName": "Zach Charbonnet",
             "position": "RB",
-            "nflTeam": "SEA"
+            "nflTeam": "SEA",
+            "isKeeper": false
           },
           {
             "round": 7,
@@ -5425,7 +5682,8 @@
             "teamName": "JSimsRL",
             "playerName": "Mark Andrews",
             "position": "TE",
-            "nflTeam": "BAL"
+            "nflTeam": "BAL",
+            "isKeeper": false
           },
           {
             "round": 7,
@@ -5435,7 +5693,8 @@
             "teamName": "Tedmastaflex",
             "playerName": "Rome Odunze",
             "position": "WR",
-            "nflTeam": "CHI"
+            "nflTeam": "CHI",
+            "isKeeper": false
           },
           {
             "round": 7,
@@ -5445,7 +5704,8 @@
             "teamName": "PAFL Schefter",
             "playerName": "Cooper Kupp",
             "position": "WR",
-            "nflTeam": "SEA"
+            "nflTeam": "SEA",
+            "isKeeper": false
           },
           {
             "round": 7,
@@ -5455,7 +5715,8 @@
             "teamName": "Huy Phung’s Dung Dynasty",
             "playerName": "Stefon Diggs",
             "position": "WR",
-            "nflTeam": "NE"
+            "nflTeam": "NE",
+            "isKeeper": false
           },
           {
             "round": 7,
@@ -5465,7 +5726,8 @@
             "teamName": "Dan Flashes",
             "playerName": "Quinshon Judkins",
             "position": "RB",
-            "nflTeam": "CLE"
+            "nflTeam": "CLE",
+            "isKeeper": false
           },
           {
             "round": 7,
@@ -5475,7 +5737,8 @@
             "teamName": "Obi Wan Caproni",
             "playerName": "Ladd McConkey",
             "position": "WR",
-            "nflTeam": "LAC"
+            "nflTeam": "LAC",
+            "isKeeper": false
           },
           {
             "round": 7,
@@ -5485,7 +5748,8 @@
             "teamName": "Sweetwater All Stars",
             "playerName": "Baker Mayfield",
             "position": "QB",
-            "nflTeam": "TB"
+            "nflTeam": "TB",
+            "isKeeper": false
           },
           {
             "round": 8,
@@ -5495,7 +5759,8 @@
             "teamName": "Sweetwater All Stars",
             "playerName": "Tucker Kraft",
             "position": "TE",
-            "nflTeam": "GB"
+            "nflTeam": "GB",
+            "isKeeper": false
           },
           {
             "round": 8,
@@ -5505,7 +5770,8 @@
             "teamName": "Obi Wan Caproni",
             "playerName": "Chuba Hubbard",
             "position": "RB",
-            "nflTeam": "CAR"
+            "nflTeam": "CAR",
+            "isKeeper": false
           },
           {
             "round": 8,
@@ -5515,7 +5781,8 @@
             "teamName": "Dan Flashes",
             "playerName": "Jakobi Meyers",
             "position": "WR",
-            "nflTeam": "LV"
+            "nflTeam": "LV",
+            "isKeeper": false
           },
           {
             "round": 8,
@@ -5525,7 +5792,8 @@
             "teamName": "Huy Phung’s Dung Dynasty",
             "playerName": "Travis Etienne",
             "position": "RB",
-            "nflTeam": "JAX"
+            "nflTeam": "JAX",
+            "isKeeper": false
           },
           {
             "round": 8,
@@ -5535,7 +5803,8 @@
             "teamName": "PAFL Schefter",
             "playerName": "Austin Ekeler",
             "position": "RB",
-            "nflTeam": "WAS"
+            "nflTeam": "WAS",
+            "isKeeper": false
           },
           {
             "round": 8,
@@ -5545,7 +5814,8 @@
             "teamName": "Tedmastaflex",
             "playerName": "David Njoku",
             "position": "TE",
-            "nflTeam": "CLE"
+            "nflTeam": "CLE",
+            "isKeeper": false
           },
           {
             "round": 8,
@@ -5555,7 +5825,8 @@
             "teamName": "JSimsRL",
             "playerName": "Kyle Pitts",
             "position": "TE",
-            "nflTeam": "ATL"
+            "nflTeam": "ATL",
+            "isKeeper": false
           },
           {
             "round": 8,
@@ -5565,7 +5836,8 @@
             "teamName": "kenwinhamjr",
             "playerName": "T.J. Hockenson",
             "position": "TE",
-            "nflTeam": "MIN"
+            "nflTeam": "MIN",
+            "isKeeper": false
           },
           {
             "round": 8,
@@ -5575,7 +5847,8 @@
             "teamName": "Tsar Putin",
             "playerName": "Jordan Mason",
             "position": "RB",
-            "nflTeam": "MIN"
+            "nflTeam": "MIN",
+            "isKeeper": false
           },
           {
             "round": 8,
@@ -5585,7 +5858,8 @@
             "teamName": "The Buka Buka Tribe",
             "playerName": "Brian Robinson",
             "position": "RB",
-            "nflTeam": "SF"
+            "nflTeam": "SF",
+            "isKeeper": false
           },
           {
             "round": 8,
@@ -5595,7 +5869,8 @@
             "teamName": "Chop Shop",
             "playerName": "Javonte Williams",
             "position": "RB",
-            "nflTeam": "DAL"
+            "nflTeam": "DAL",
+            "isKeeper": false
           },
           {
             "round": 8,
@@ -5605,7 +5880,8 @@
             "teamName": "BoatBoyz",
             "playerName": "Jerry Jeudy",
             "position": "WR",
-            "nflTeam": "CLE"
+            "nflTeam": "CLE",
+            "isKeeper": false
           },
           {
             "round": 9,
@@ -5615,7 +5891,8 @@
             "teamName": "BoatBoyz",
             "playerName": "Jauan Jennings",
             "position": "WR",
-            "nflTeam": "SF"
+            "nflTeam": "SF",
+            "isKeeper": false
           },
           {
             "round": 9,
@@ -5625,7 +5902,8 @@
             "teamName": "Chop Shop",
             "playerName": "Brock Purdy",
             "position": "QB",
-            "nflTeam": "SF"
+            "nflTeam": "SF",
+            "isKeeper": false
           },
           {
             "round": 9,
@@ -5635,7 +5913,8 @@
             "teamName": "The Buka Buka Tribe",
             "playerName": "Jordan Addison",
             "position": "WR",
-            "nflTeam": "MIN"
+            "nflTeam": "MIN",
+            "isKeeper": false
           },
           {
             "round": 9,
@@ -5645,7 +5924,8 @@
             "teamName": "Tsar Putin",
             "playerName": "Khalil Shakir",
             "position": "WR",
-            "nflTeam": "BUF"
+            "nflTeam": "BUF",
+            "isKeeper": false
           },
           {
             "round": 9,
@@ -5655,7 +5935,8 @@
             "teamName": "kenwinhamjr",
             "playerName": "J.K. Dobbins",
             "position": "RB",
-            "nflTeam": "DEN"
+            "nflTeam": "DEN",
+            "isKeeper": false
           },
           {
             "round": 9,
@@ -5665,7 +5946,8 @@
             "teamName": "PAFL Schefter",
             "playerName": "Michael Pittman",
             "position": "WR",
-            "nflTeam": "IND"
+            "nflTeam": "IND",
+            "isKeeper": false
           },
           {
             "round": 9,
@@ -5675,7 +5957,8 @@
             "teamName": "Tedmastaflex",
             "playerName": "Cam Skattebo",
             "position": "RB",
-            "nflTeam": "NYG"
+            "nflTeam": "NYG",
+            "isKeeper": false
           },
           {
             "round": 9,
@@ -5685,7 +5968,8 @@
             "teamName": "PAFL Schefter",
             "playerName": "Jared Goff",
             "position": "QB",
-            "nflTeam": "DET"
+            "nflTeam": "DET",
+            "isKeeper": false
           },
           {
             "round": 9,
@@ -5695,7 +5979,8 @@
             "teamName": "Huy Phung’s Dung Dynasty",
             "playerName": "Chris Godwin",
             "position": "WR",
-            "nflTeam": "TB"
+            "nflTeam": "TB",
+            "isKeeper": false
           },
           {
             "round": 9,
@@ -5705,7 +5990,8 @@
             "teamName": "Dan Flashes",
             "playerName": "Colston Loveland",
             "position": "TE",
-            "nflTeam": "CHI"
+            "nflTeam": "CHI",
+            "isKeeper": false
           },
           {
             "round": 9,
@@ -5715,7 +6001,8 @@
             "teamName": "Obi Wan Caproni",
             "playerName": "Jaydon Blue",
             "position": "RB",
-            "nflTeam": "DAL"
+            "nflTeam": "DAL",
+            "isKeeper": false
           },
           {
             "round": 9,
@@ -5725,7 +6012,8 @@
             "teamName": "Sweetwater All Stars",
             "playerName": "Rhamondre Stevenson",
             "position": "RB",
-            "nflTeam": "NE"
+            "nflTeam": "NE",
+            "isKeeper": false
           },
           {
             "round": 10,
@@ -5735,7 +6023,8 @@
             "teamName": "Sweetwater All Stars",
             "playerName": "Jacory Croskey-Merritt",
             "position": "RB",
-            "nflTeam": "WAS"
+            "nflTeam": "WAS",
+            "isKeeper": false
           },
           {
             "round": 10,
@@ -5745,7 +6034,8 @@
             "teamName": "Obi Wan Caproni",
             "playerName": "Kyler Murray",
             "position": "QB",
-            "nflTeam": "ARI"
+            "nflTeam": "ARI",
+            "isKeeper": false
           },
           {
             "round": 10,
@@ -5755,7 +6045,8 @@
             "teamName": "Dan Flashes",
             "playerName": "Tank Bigsby",
             "position": "RB",
-            "nflTeam": "JAX"
+            "nflTeam": "JAX",
+            "isKeeper": false
           },
           {
             "round": 10,
@@ -5765,7 +6056,8 @@
             "teamName": "Huy Phung’s Dung Dynasty",
             "playerName": "Bucky Irving",
             "position": "RB",
-            "nflTeam": "TB"
+            "nflTeam": "TB",
+            "isKeeper": false
           },
           {
             "round": 10,
@@ -5775,7 +6067,8 @@
             "teamName": "PAFL Schefter",
             "playerName": "Nick Chubb",
             "position": "RB",
-            "nflTeam": "HOU"
+            "nflTeam": "HOU",
+            "isKeeper": false
           },
           {
             "round": 10,
@@ -5785,7 +6078,8 @@
             "teamName": "Tedmastaflex",
             "playerName": "Justin Herbert",
             "position": "QB",
-            "nflTeam": "LAC"
+            "nflTeam": "LAC",
+            "isKeeper": false
           },
           {
             "round": 10,
@@ -5795,7 +6089,8 @@
             "teamName": "JSimsRL",
             "playerName": "Keenan Allen",
             "position": "WR",
-            "nflTeam": "LAC"
+            "nflTeam": "LAC",
+            "isKeeper": false
           },
           {
             "round": 10,
@@ -5805,7 +6100,8 @@
             "teamName": "kenwinhamjr",
             "playerName": "Keon Coleman",
             "position": "WR",
-            "nflTeam": "BUF"
+            "nflTeam": "BUF",
+            "isKeeper": false
           },
           {
             "round": 10,
@@ -5815,7 +6111,8 @@
             "teamName": "Tsar Putin",
             "playerName": "Jerome Ford",
             "position": "RB",
-            "nflTeam": "CLE"
+            "nflTeam": "CLE",
+            "isKeeper": false
           },
           {
             "round": 10,
@@ -5825,7 +6122,8 @@
             "teamName": "The Buka Buka Tribe",
             "playerName": "Dalton Kincaid",
             "position": "TE",
-            "nflTeam": "BUF"
+            "nflTeam": "BUF",
+            "isKeeper": false
           },
           {
             "round": 10,
@@ -5835,7 +6133,8 @@
             "teamName": "Chop Shop",
             "playerName": "Rashod Bateman",
             "position": "WR",
-            "nflTeam": "BAL"
+            "nflTeam": "BAL",
+            "isKeeper": false
           },
           {
             "round": 10,
@@ -5845,7 +6144,8 @@
             "teamName": "BoatBoyz",
             "playerName": "Tyrone Tracy",
             "position": "RB",
-            "nflTeam": "NYG"
+            "nflTeam": "NYG",
+            "isKeeper": false
           },
           {
             "round": 11,
@@ -5855,7 +6155,8 @@
             "teamName": "BoatBoyz",
             "playerName": "Marvin Mims",
             "position": "WR",
-            "nflTeam": "DEN"
+            "nflTeam": "DEN",
+            "isKeeper": false
           },
           {
             "round": 11,
@@ -5865,7 +6166,8 @@
             "teamName": "Chop Shop",
             "playerName": "Josh Downs",
             "position": "WR",
-            "nflTeam": "IND"
+            "nflTeam": "IND",
+            "isKeeper": false
           },
           {
             "round": 11,
@@ -5875,7 +6177,8 @@
             "teamName": "The Buka Buka Tribe",
             "playerName": "Jayden Higgins",
             "position": "WR",
-            "nflTeam": "HOU"
+            "nflTeam": "HOU",
+            "isKeeper": false
           },
           {
             "round": 11,
@@ -5885,7 +6188,8 @@
             "teamName": "Tsar Putin",
             "playerName": "Jake Ferguson",
             "position": "TE",
-            "nflTeam": "DAL"
+            "nflTeam": "DAL",
+            "isKeeper": false
           },
           {
             "round": 11,
@@ -5895,7 +6199,8 @@
             "teamName": "kenwinhamjr",
             "playerName": "Philadelphia Eagles",
             "position": "DEF",
-            "nflTeam": "PHI"
+            "nflTeam": "PHI",
+            "isKeeper": false
           },
           {
             "round": 11,
@@ -5905,7 +6210,8 @@
             "teamName": "JSimsRL",
             "playerName": "Najee Harris",
             "position": "RB",
-            "nflTeam": "LAC"
+            "nflTeam": "LAC",
+            "isKeeper": false
           },
           {
             "round": 11,
@@ -5915,7 +6221,8 @@
             "teamName": "Tedmastaflex",
             "playerName": "Rashid Shaheed",
             "position": "WR",
-            "nflTeam": "NO"
+            "nflTeam": "NO",
+            "isKeeper": false
           },
           {
             "round": 11,
@@ -5925,7 +6232,8 @@
             "teamName": "PAFL Schefter",
             "playerName": "Darnell Mooney",
             "position": "WR",
-            "nflTeam": "ATL"
+            "nflTeam": "ATL",
+            "isKeeper": false
           },
           {
             "round": 11,
@@ -5935,7 +6243,8 @@
             "teamName": "Huy Phung’s Dung Dynasty",
             "playerName": "Luther Burden",
             "position": "WR",
-            "nflTeam": "CHI"
+            "nflTeam": "CHI",
+            "isKeeper": false
           },
           {
             "round": 11,
@@ -5945,7 +6254,8 @@
             "teamName": "Dan Flashes",
             "playerName": "Rachaad White",
             "position": "RB",
-            "nflTeam": "TB"
+            "nflTeam": "TB",
+            "isKeeper": false
           },
           {
             "round": 11,
@@ -5955,7 +6265,8 @@
             "teamName": "Obi Wan Caproni",
             "playerName": "Brandon Aiyuk",
             "position": "WR",
-            "nflTeam": "SF"
+            "nflTeam": "SF",
+            "isKeeper": false
           },
           {
             "round": 11,
@@ -5965,7 +6276,8 @@
             "teamName": "Sweetwater All Stars",
             "playerName": "Jayden Reed",
             "position": "WR",
-            "nflTeam": "GB"
+            "nflTeam": "GB",
+            "isKeeper": false
           },
           {
             "round": 12,
@@ -5975,7 +6287,8 @@
             "teamName": "Sweetwater All Stars",
             "playerName": "Bhayshul Tuten",
             "position": "RB",
-            "nflTeam": "JAX"
+            "nflTeam": "JAX",
+            "isKeeper": false
           },
           {
             "round": 12,
@@ -5985,7 +6298,8 @@
             "teamName": "Obi Wan Caproni",
             "playerName": "Denver Broncos",
             "position": "DEF",
-            "nflTeam": "DEN"
+            "nflTeam": "DEN",
+            "isKeeper": false
           },
           {
             "round": 12,
@@ -5995,7 +6309,8 @@
             "teamName": "Dan Flashes",
             "playerName": "Dak Prescott",
             "position": "QB",
-            "nflTeam": "DAL"
+            "nflTeam": "DAL",
+            "isKeeper": false
           },
           {
             "round": 12,
@@ -6005,7 +6320,8 @@
             "teamName": "Huy Phung’s Dung Dynasty",
             "playerName": "Isaiah Likely",
             "position": "TE",
-            "nflTeam": "BAL"
+            "nflTeam": "BAL",
+            "isKeeper": false
           },
           {
             "round": 12,
@@ -6015,7 +6331,8 @@
             "teamName": "PAFL Schefter",
             "playerName": "Ollie Gordon",
             "position": "RB",
-            "nflTeam": "MIA"
+            "nflTeam": "MIA",
+            "isKeeper": false
           },
           {
             "round": 12,
@@ -6025,7 +6342,8 @@
             "teamName": "Tedmastaflex",
             "playerName": "Baltimore Ravens",
             "position": "DEF",
-            "nflTeam": "BAL"
+            "nflTeam": "BAL",
+            "isKeeper": false
           },
           {
             "round": 12,
@@ -6035,7 +6353,8 @@
             "teamName": "JSimsRL",
             "playerName": "J.J. McCarthy",
             "position": "QB",
-            "nflTeam": "MIN"
+            "nflTeam": "MIN",
+            "isKeeper": false
           },
           {
             "round": 12,
@@ -6045,7 +6364,8 @@
             "teamName": "kenwinhamjr",
             "playerName": "Dallas Goedert",
             "position": "TE",
-            "nflTeam": "PHI"
+            "nflTeam": "PHI",
+            "isKeeper": false
           },
           {
             "round": 12,
@@ -6055,7 +6375,8 @@
             "teamName": "Tsar Putin",
             "playerName": "Christian Kirk",
             "position": "WR",
-            "nflTeam": "HOU"
+            "nflTeam": "HOU",
+            "isKeeper": false
           },
           {
             "round": 12,
@@ -6065,7 +6386,8 @@
             "teamName": "The Buka Buka Tribe",
             "playerName": "Pittsburgh Steelers",
             "position": "DEF",
-            "nflTeam": "PIT"
+            "nflTeam": "PIT",
+            "isKeeper": false
           },
           {
             "round": 12,
@@ -6075,7 +6397,8 @@
             "teamName": "Chop Shop",
             "playerName": "Trey Benson",
             "position": "RB",
-            "nflTeam": "ARI"
+            "nflTeam": "ARI",
+            "isKeeper": false
           },
           {
             "round": 12,
@@ -6085,7 +6408,8 @@
             "teamName": "BoatBoyz",
             "playerName": "Ray Davis",
             "position": "RB",
-            "nflTeam": "BUF"
+            "nflTeam": "BUF",
+            "isKeeper": false
           },
           {
             "round": 13,
@@ -6095,7 +6419,8 @@
             "teamName": "BoatBoyz",
             "playerName": "Buffalo Bills",
             "position": "DEF",
-            "nflTeam": "BUF"
+            "nflTeam": "BUF",
+            "isKeeper": false
           },
           {
             "round": 13,
@@ -6105,7 +6430,8 @@
             "teamName": "Chop Shop",
             "playerName": "Justin Fields",
             "position": "QB",
-            "nflTeam": "NYJ"
+            "nflTeam": "NYJ",
+            "isKeeper": false
           },
           {
             "round": 13,
@@ -6115,7 +6441,8 @@
             "teamName": "The Buka Buka Tribe",
             "playerName": "Dylan Sampson",
             "position": "RB",
-            "nflTeam": "CLE"
+            "nflTeam": "CLE",
+            "isKeeper": false
           },
           {
             "round": 13,
@@ -6125,7 +6452,8 @@
             "teamName": "Tsar Putin",
             "playerName": "Minnesota Vikings",
             "position": "DEF",
-            "nflTeam": "MIN"
+            "nflTeam": "MIN",
+            "isKeeper": false
           },
           {
             "round": 13,
@@ -6135,7 +6463,8 @@
             "teamName": "kenwinhamjr",
             "playerName": "Xavier Legette",
             "position": "WR",
-            "nflTeam": "CAR"
+            "nflTeam": "CAR",
+            "isKeeper": false
           },
           {
             "round": 13,
@@ -6145,7 +6474,8 @@
             "teamName": "JSimsRL",
             "playerName": "Tyler Allgeier",
             "position": "RB",
-            "nflTeam": "ATL"
+            "nflTeam": "ATL",
+            "isKeeper": false
           },
           {
             "round": 13,
@@ -6155,7 +6485,8 @@
             "teamName": "Tedmastaflex",
             "playerName": "Hollywood Brown",
             "position": "WR",
-            "nflTeam": "KC"
+            "nflTeam": "KC",
+            "isKeeper": false
           },
           {
             "round": 13,
@@ -6165,7 +6496,8 @@
             "teamName": "PAFL Schefter",
             "playerName": "Wan'Dale Robinson",
             "position": "WR",
-            "nflTeam": "NYG"
+            "nflTeam": "NYG",
+            "isKeeper": false
           },
           {
             "round": 13,
@@ -6175,7 +6507,8 @@
             "teamName": "Huy Phung’s Dung Dynasty",
             "playerName": "Caleb Williams",
             "position": "QB",
-            "nflTeam": "CHI"
+            "nflTeam": "CHI",
+            "isKeeper": false
           },
           {
             "round": 13,
@@ -6185,7 +6518,8 @@
             "teamName": "Dan Flashes",
             "playerName": "Hunter Henry",
             "position": "TE",
-            "nflTeam": "NE"
+            "nflTeam": "NE",
+            "isKeeper": false
           },
           {
             "round": 13,
@@ -6195,7 +6529,8 @@
             "teamName": "Obi Wan Caproni",
             "playerName": "Brenton Strange",
             "position": "TE",
-            "nflTeam": "JAX"
+            "nflTeam": "JAX",
+            "isKeeper": false
           },
           {
             "round": 13,
@@ -6205,7 +6540,8 @@
             "teamName": "Sweetwater All Stars",
             "playerName": "Woody Marks",
             "position": "RB",
-            "nflTeam": "HOU"
+            "nflTeam": "HOU",
+            "isKeeper": false
           },
           {
             "round": 14,
@@ -6215,7 +6551,8 @@
             "teamName": "Sweetwater All Stars",
             "playerName": "DeMario Douglas",
             "position": "WR",
-            "nflTeam": "NE"
+            "nflTeam": "NE",
+            "isKeeper": false
           },
           {
             "round": 14,
@@ -6225,7 +6562,8 @@
             "teamName": "Obi Wan Caproni",
             "playerName": "Dont'e Thornton",
             "position": "WR",
-            "nflTeam": "LV"
+            "nflTeam": "LV",
+            "isKeeper": false
           },
           {
             "round": 14,
@@ -6235,7 +6573,8 @@
             "teamName": "Dan Flashes",
             "playerName": "Houston Texans",
             "position": "DEF",
-            "nflTeam": "HOU"
+            "nflTeam": "HOU",
+            "isKeeper": false
           },
           {
             "round": 14,
@@ -6245,7 +6584,8 @@
             "teamName": "Huy Phung’s Dung Dynasty",
             "playerName": "Green Bay Packers",
             "position": "DEF",
-            "nflTeam": "GB"
+            "nflTeam": "GB",
+            "isKeeper": false
           },
           {
             "round": 14,
@@ -6255,7 +6595,8 @@
             "teamName": "PAFL Schefter",
             "playerName": "Adam Thielen",
             "position": "WR",
-            "nflTeam": "MIN"
+            "nflTeam": "MIN",
+            "isKeeper": false
           },
           {
             "round": 14,
@@ -6265,7 +6606,8 @@
             "teamName": "Tedmastaflex",
             "playerName": "Kareem Hunt",
             "position": "RB",
-            "nflTeam": "KC"
+            "nflTeam": "KC",
+            "isKeeper": false
           },
           {
             "round": 14,
@@ -6275,7 +6617,8 @@
             "teamName": "JSimsRL",
             "playerName": "Bo Nix",
             "position": "QB",
-            "nflTeam": "DEN"
+            "nflTeam": "DEN",
+            "isKeeper": false
           },
           {
             "round": 14,
@@ -6285,7 +6628,8 @@
             "teamName": "kenwinhamjr",
             "playerName": "C.J. Stroud",
             "position": "QB",
-            "nflTeam": "HOU"
+            "nflTeam": "HOU",
+            "isKeeper": false
           },
           {
             "round": 14,
@@ -6295,7 +6639,8 @@
             "teamName": "Tsar Putin",
             "playerName": "Kyle Williams",
             "position": "WR",
-            "nflTeam": "NE"
+            "nflTeam": "NE",
+            "isKeeper": false
           },
           {
             "round": 14,
@@ -6305,7 +6650,8 @@
             "teamName": "The Buka Buka Tribe",
             "playerName": "Braelon Allen",
             "position": "RB",
-            "nflTeam": "NYJ"
+            "nflTeam": "NYJ",
+            "isKeeper": false
           },
           {
             "round": 14,
@@ -6315,7 +6661,8 @@
             "teamName": "Chop Shop",
             "playerName": "Detroit Lions",
             "position": "DEF",
-            "nflTeam": "DET"
+            "nflTeam": "DET",
+            "isKeeper": false
           },
           {
             "round": 14,
@@ -6325,7 +6672,8 @@
             "teamName": "BoatBoyz",
             "playerName": "Will Shipley",
             "position": "RB",
-            "nflTeam": "PHI"
+            "nflTeam": "PHI",
+            "isKeeper": false
           },
           {
             "round": 15,
@@ -6335,7 +6683,8 @@
             "teamName": "BoatBoyz",
             "playerName": "Isaac TeSlaa",
             "position": "WR",
-            "nflTeam": "DET"
+            "nflTeam": "DET",
+            "isKeeper": false
           },
           {
             "round": 15,
@@ -6345,7 +6694,8 @@
             "teamName": "Sweetwater All Stars",
             "playerName": "Tory Horton",
             "position": "WR",
-            "nflTeam": "SEA"
+            "nflTeam": "SEA",
+            "isKeeper": false
           },
           {
             "round": 15,
@@ -6355,7 +6705,8 @@
             "teamName": "The Buka Buka Tribe",
             "playerName": "Cedric Tillman",
             "position": "WR",
-            "nflTeam": "CLE"
+            "nflTeam": "CLE",
+            "isKeeper": false
           },
           {
             "round": 15,
@@ -6365,7 +6716,8 @@
             "teamName": "Sweetwater All Stars",
             "playerName": "Chris Rodriguez",
             "position": "RB",
-            "nflTeam": "WAS"
+            "nflTeam": "WAS",
+            "isKeeper": false
           },
           {
             "round": 15,
@@ -6375,7 +6727,8 @@
             "teamName": "kenwinhamjr",
             "playerName": "Tyjae Spears",
             "position": "RB",
-            "nflTeam": "TEN"
+            "nflTeam": "TEN",
+            "isKeeper": false
           },
           {
             "round": 15,
@@ -6385,7 +6738,8 @@
             "teamName": "PAFL Schefter",
             "playerName": "Elic Ayomanor",
             "position": "WR",
-            "nflTeam": "TEN"
+            "nflTeam": "TEN",
+            "isKeeper": false
           },
           {
             "round": 15,
@@ -6395,7 +6749,8 @@
             "teamName": "Tedmastaflex",
             "playerName": "Zach Ertz",
             "position": "TE",
-            "nflTeam": "WAS"
+            "nflTeam": "WAS",
+            "isKeeper": false
           },
           {
             "round": 15,
@@ -6405,7 +6760,8 @@
             "teamName": "PAFL Schefter",
             "playerName": "Washington Commanders",
             "position": "DEF",
-            "nflTeam": "WAS"
+            "nflTeam": "WAS",
+            "isKeeper": false
           },
           {
             "round": 15,
@@ -6415,7 +6771,8 @@
             "teamName": "Obi Wan Caproni",
             "playerName": "Cam Ward",
             "position": "QB",
-            "nflTeam": "TEN"
+            "nflTeam": "TEN",
+            "isKeeper": false
           },
           {
             "round": 15,
@@ -6425,7 +6782,8 @@
             "teamName": "Dan Flashes",
             "playerName": "Drake Maye",
             "position": "QB",
-            "nflTeam": "NE"
+            "nflTeam": "NE",
+            "isKeeper": false
           },
           {
             "round": 15,
@@ -6435,7 +6793,8 @@
             "teamName": "Obi Wan Caproni",
             "playerName": "Isaac Guerendo",
             "position": "RB",
-            "nflTeam": "SF"
+            "nflTeam": "SF",
+            "isKeeper": false
           },
           {
             "round": 15,
@@ -6445,7 +6804,8 @@
             "teamName": "Sweetwater All Stars",
             "playerName": "Arizona Cardinals",
             "position": "DEF",
-            "nflTeam": "ARI"
+            "nflTeam": "ARI",
+            "isKeeper": false
           }
         ]
       }
