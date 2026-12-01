@@ -50,7 +50,11 @@
       if (banner) content.appendChild(banner);
 
       const records = data.allTime?.records;
-      if (!records || Object.values(records).every((v) => !v)) {
+      const currentRecords = data.currentSeasonRecords;
+      const hasAnyAllTime = records && Object.values(records).some((v) => !!v);
+      const hasAnyCurrent = currentRecords && Object.values(currentRecords).some((v) => v && typeof v === "object");
+
+      if (!hasAnyAllTime && !hasAnyCurrent) {
         content.appendChild(
           emptyState([
             "No records yet. Once game-by-game data is imported (from Sleeper or your Excel history), ",
@@ -60,87 +64,109 @@
         return;
       }
 
-      const tiles = [];
-
-      if (records.mostPointsGame) {
-        const r = records.mostPointsGame;
-        tiles.push(
-          recordTile("Most Points, Single Game", `${r.points.toFixed(2)} pts`, [
-            managerLink(r.ownerId, r.teamName),
-            ` — Week ${r.week}, ${r.year} vs ${r.opponentTeamName}`,
+      if (currentRecords) {
+        content.appendChild(
+          el("div", { class: "card" }, [
+            el("h2", {}, `📅 ${currentRecords.year} Season Records`),
+            hasAnyCurrent
+              ? el("div", { class: "record-tiles" }, buildRecordTiles(currentRecords))
+              : emptyState(["No games played yet this season — check back once Week 1 is in the books."]),
           ])
         );
       }
 
-      if (records.fewestPointsGame) {
-        const r = records.fewestPointsGame;
-        tiles.push(
-          recordTile("Fewest Points, Single Game 💩", `${r.points.toFixed(2)} pts`, [
-            managerLink(r.ownerId, r.teamName),
-            ` — Week ${r.week}, ${r.year} vs ${r.opponentTeamName}`,
-          ])
-        );
-      }
-
-      if (records.mostPointsSeason) {
-        const r = records.mostPointsSeason;
-        tiles.push(
-          recordTile("Most Points, Single Season", `${r.points.toFixed(2)} pts`, [
-            managerLink(r.ownerId, r.teamName),
-            ` — ${r.year}`,
-          ])
-        );
-      }
-
-      if (records.fewestPointsSeason) {
-        const r = records.fewestPointsSeason;
-        tiles.push(
-          recordTile("Fewest Points, Single Season", `${r.points.toFixed(2)} pts`, [
-            managerLink(r.ownerId, r.teamName),
-            ` — ${r.year}`,
-          ])
-        );
-      }
-
-      if (records.biggestBlowout) {
-        const r = records.biggestBlowout;
-        tiles.push(
-          recordTile("Biggest Blowout", `${r.margin.toFixed(2)} pt margin`, [
-            managerLink(r.winner.ownerId, r.winner.teamName),
-            ` (${r.winner.score.toFixed(2)}) def. `,
-            managerLink(r.loser.ownerId, r.loser.teamName),
-            ` (${r.loser.score.toFixed(2)}) — Week ${r.week}, ${r.year}`,
-          ])
-        );
-      }
-
-      if (records.closestGame) {
-        const r = records.closestGame;
-        tiles.push(
-          recordTile("Closest Game", `${r.margin.toFixed(2)} pt margin`, [
-            managerLink(r.teamA.ownerId, r.teamA.teamName),
-            ` (${r.teamA.score.toFixed(2)}) vs `,
-            managerLink(r.teamB.ownerId, r.teamB.teamName),
-            ` (${r.teamB.score.toFixed(2)}) — Week ${r.week}, ${r.year}`,
-          ])
-        );
-      }
-
-      if (records.longestWinStreak) {
-        const r = records.longestWinStreak;
-        tiles.push(
-          recordTile("Longest Win Streak", `${r.length} games`, [
-            managerLink(r.ownerId, r.teamName),
-            ` — ${r.start.year} Wk${r.start.week} through ${r.end.year} Wk${r.end.week}`,
-          ])
-        );
-      }
-
-      content.appendChild(el("div", { class: "record-tiles" }, tiles));
+      content.appendChild(
+        el("div", { class: "card" }, [
+          el("h2", {}, "🏆 All-Time Records"),
+          hasAnyAllTime
+            ? el("div", { class: "record-tiles" }, buildRecordTiles(records))
+            : emptyState(["No all-time records yet."]),
+        ])
+      );
     } catch (err) {
       content.innerHTML = "";
       content.appendChild(emptyState(`Couldn't load league data: ${err.message}`));
     }
+  }
+
+  function buildRecordTiles(records) {
+    const tiles = [];
+
+    if (records.mostPointsGame) {
+      const r = records.mostPointsGame;
+      tiles.push(
+        recordTile("Most Points, Single Game", `${r.points.toFixed(2)} pts`, [
+          managerLink(r.ownerId, r.teamName),
+          ` — Week ${r.week}, ${r.year} vs ${r.opponentTeamName}`,
+        ])
+      );
+    }
+
+    if (records.fewestPointsGame) {
+      const r = records.fewestPointsGame;
+      tiles.push(
+        recordTile("Fewest Points, Single Game 💩", `${r.points.toFixed(2)} pts`, [
+          managerLink(r.ownerId, r.teamName),
+          ` — Week ${r.week}, ${r.year} vs ${r.opponentTeamName}`,
+        ])
+      );
+    }
+
+    if (records.mostPointsSeason) {
+      const r = records.mostPointsSeason;
+      tiles.push(
+        recordTile("Most Points, Single Season", `${r.points.toFixed(2)} pts`, [
+          managerLink(r.ownerId, r.teamName),
+          ` — ${r.year}`,
+        ])
+      );
+    }
+
+    if (records.fewestPointsSeason) {
+      const r = records.fewestPointsSeason;
+      tiles.push(
+        recordTile("Fewest Points, Single Season", `${r.points.toFixed(2)} pts`, [
+          managerLink(r.ownerId, r.teamName),
+          ` — ${r.year}`,
+        ])
+      );
+    }
+
+    if (records.biggestBlowout) {
+      const r = records.biggestBlowout;
+      tiles.push(
+        recordTile("Biggest Blowout", `${r.margin.toFixed(2)} pt margin`, [
+          managerLink(r.winner.ownerId, r.winner.teamName),
+          ` (${r.winner.score.toFixed(2)}) def. `,
+          managerLink(r.loser.ownerId, r.loser.teamName),
+          ` (${r.loser.score.toFixed(2)}) — Week ${r.week}, ${r.year}`,
+        ])
+      );
+    }
+
+    if (records.closestGame) {
+      const r = records.closestGame;
+      tiles.push(
+        recordTile("Closest Game", `${r.margin.toFixed(2)} pt margin`, [
+          managerLink(r.teamA.ownerId, r.teamA.teamName),
+          ` (${r.teamA.score.toFixed(2)}) vs `,
+          managerLink(r.teamB.ownerId, r.teamB.teamName),
+          ` (${r.teamB.score.toFixed(2)}) — Week ${r.week}, ${r.year}`,
+        ])
+      );
+    }
+
+    if (records.longestWinStreak) {
+      const r = records.longestWinStreak;
+      tiles.push(
+        recordTile("Longest Win Streak", `${r.length} games`, [
+          managerLink(r.ownerId, r.teamName),
+          ` — ${r.start.year} Wk${r.start.week} through ${r.end.year} Wk${r.end.week}`,
+        ])
+      );
+    }
+
+    return tiles;
   }
 
   function recordTile(label, value, detailParts) {

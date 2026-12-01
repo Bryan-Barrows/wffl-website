@@ -24,7 +24,7 @@
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { computeAggregates, computeWeekAwards } from "./lib/aggregate.mjs";
+import { computeAggregates, computeWeekAwards, computeCareerStandings, computeRecords } from "./lib/aggregate.mjs";
 import {
   loadManagerMap,
   resolveBySleeperIdentity,
@@ -116,13 +116,23 @@ async function fetchGames(leagueId, rosterMeta, playoffWeekStart) {
     for (const pair of byMatchupId.values()) {
       if (pair.length !== 2) continue; // skip byes / malformed groups
       const [m1, m2] = pair;
+      const scoreA = Number((m1.points || 0).toFixed(2));
+      const scoreB = Number((m2.points || 0).toFixed(2));
+      // Sleeper pre-generates matchup pairings for the entire season before
+      // it's played, so a future (or not-yet-started) week shows up here
+      // too -- just with 0 points on both sides. A real matchup scoring
+      // exactly 0.00-0.00 essentially never happens (some player always
+      // scores something), so this is a reliable "hasn't been played yet"
+      // signal. Skipping it here, rather than filtering it out later, keeps
+      // every downstream record/streak/head-to-head computation clean.
+      if (scoreA === 0 && scoreB === 0) continue;
       const meta1 = rosterMeta.get(m1.roster_id);
       const meta2 = rosterMeta.get(m2.roster_id);
       games.push({
         week,
         isPlayoff: playoffWeekStart ? week >= playoffWeekStart : false,
-        teamA: { ownerId: meta1?.ownerId ?? null, teamName: meta1?.teamName ?? "Unknown", score: Number((m1.points || 0).toFixed(2)) },
-        teamB: { ownerId: meta2?.ownerId ?? null, teamName: meta2?.teamName ?? "Unknown", score: Number((m2.points || 0).toFixed(2)) },
+        teamA: { ownerId: meta1?.ownerId ?? null, teamName: meta1?.teamName ?? "Unknown", score: scoreA },
+        teamB: { ownerId: meta2?.ownerId ?? null, teamName: meta2?.teamName ?? "Unknown", score: scoreB },
       });
     }
   }
@@ -446,6 +456,18 @@ async function main() {
   const currentSeason = seasons.find((s) => s.leagueId === startLeagueId);
   const logoPath = await downloadLeagueLogo(currentSeason?.avatar);
 
+  // Records page shows a "this season" section above the all-time one —
+  // same categories (most/fewest points, biggest blowout, closest game,
+  // longest win streak), just scoped to the current season's own games
+  // instead of the whole league's history. Re-running computeRecords with
+  // a single-season array does exactly that for free. Look the season back
+  // up in allSeasons (rather than using `currentSeason` directly) so it
+  // picks up the post-merge, name-normalized version.
+  const currentSeasonMerged = currentSeason ? allSeasons.find((s) => s.year === currentSeason.year) : null;
+  const currentSeasonRecords = currentSeasonMerged
+    ? { year: currentSeasonMerged.year, ...computeRecords([currentSeasonMerged], computeCareerStandings(allSeasons)) }
+    : null;
+
   // Weekly awards (most/fewest points, biggest margin, top individual
   // player performance) for the most recently completed week of the
   // current season. Never fatal if any part of this fails — we just fall
@@ -495,6 +517,7 @@ async function main() {
     weeklyAwards: weeklyAwards || existing.weeklyAwards || null,
     draftCentral,
     allTime,
+    currentSeasonRecords,
     notes: existing.notes || [],
   };
 

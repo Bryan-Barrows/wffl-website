@@ -58,7 +58,7 @@ export function computeWeekAwards(games, week) {
   return { week, mostPoints, fewestPoints, biggestMargin };
 }
 
-function computeCareerStandings(seasons) {
+export function computeCareerStandings(seasons) {
   const byOwner = new Map();
 
   for (const season of seasons) {
@@ -154,7 +154,7 @@ function flattenGames(seasons) {
   return games;
 }
 
-function computeRecords(seasons, careerByOwner) {
+export function computeRecords(seasons, careerByOwner) {
   const games = flattenGames(seasons);
   const nameFor = (ownerId) => {
     const c = careerByOwner.get(ownerId);

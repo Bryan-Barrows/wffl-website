@@ -44,7 +44,7 @@ import { readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import XLSX from "xlsx";
-import { computeAggregates } from "./lib/aggregate.mjs";
+import { computeAggregates, computeCareerStandings, computeRecords } from "./lib/aggregate.mjs";
 import { loadManagerMap, resolveByExcelName, applyCurrentTeamNames } from "./lib/manager-map.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -308,6 +308,15 @@ async function main() {
 
   const allTime = computeAggregates(allSeasons);
 
+  // Same "current season" records section the fetch script computes —
+  // keep it in sync here too so an Excel re-import (which can run after a
+  // Sleeper fetch) doesn't blank it out. "Current" is just the most recent
+  // year on file, same ordering allSeasons is already sorted by.
+  const latestSeason = allSeasons[0] || null;
+  const currentSeasonRecords = latestSeason
+    ? { year: latestSeason.year, ...computeRecords([latestSeason], computeCareerStandings(allSeasons)) }
+    : null;
+
   // Everything fabricated by the sample-data generator (logo, constitution
   // text, weekly awards, draft info) references sample manager IDs that no
   // longer exist once real seasons replace the sample ones — carrying it
@@ -323,6 +332,7 @@ async function main() {
     lastUpdated: new Date().toISOString(),
     seasons: allSeasons,
     allTime,
+    currentSeasonRecords,
     logoPath: wasSample ? null : existing.logoPath || null,
     // Both retired in favor of standalone Markdown files (data/constitution.md,
     // data/proposed-changes.md); drops any leftover value from before that move.
