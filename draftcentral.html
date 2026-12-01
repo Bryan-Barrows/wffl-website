@@ -198,7 +198,7 @@
         // extra pick in that same round (e.g. two 1st-rounders) can have more
         // than one -- stack every one of them in the cell rather than only
         // showing the first and silently dropping the rest.
-        const picksHere = board.picks.filter((p) => p.round === round && p.slot === col.slot);
+        const picksHere = board.picks.filter((p) => p.round === round && p.ownerId === col.ownerId);
         if (picksHere.length === 0) {
           cells.push(el("td", {}, "—"));
           return;

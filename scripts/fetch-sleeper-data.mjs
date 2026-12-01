@@ -379,15 +379,18 @@ async function fetchDraftBoard(leagueId, rosterMeta) {
   }
   if (!picks || picks.length === 0) return null; // nothing drafted yet
 
-  // draft_slot is each roster's fixed column for the whole draft (unlike
-  // pick_no, which snakes back and forth round to round) -- exactly the key
-  // a grid needs.
-  const slotToTeam = new Map();
+  // p.roster_id reflects who actually ended up with this pick (the real
+  // drafter), which already accounts for any trade -- but p.draft_slot is
+  // that roster's *original* fixed column and does NOT move when a pick is
+  // traded. Grouping cells by draft_slot would file a traded pick under the
+  // original owner's column while labeling it with the actual drafter's
+  // name -- a real mismatch, not just a display quirk. Group by ownerId
+  // (the real drafter) instead, everywhere, so a cell's column and its
+  // label always agree.
   const pickRows = picks.map((p) => {
     const meta = rosterMeta.get(p.roster_id);
     const teamName = meta?.teamName ?? "Unknown";
     const ownerId = meta?.ownerId ?? null;
-    if (!slotToTeam.has(p.draft_slot)) slotToTeam.set(p.draft_slot, { ownerId, teamName });
     // Sleeper includes the drafted player's bio directly on the pick's
     // metadata, so there's no need for the full (~5MB) players directory
     // just to label a draft board.
@@ -397,7 +400,6 @@ async function fetchDraftBoard(leagueId, rosterMeta) {
     return {
       round: p.round,
       pick: p.pick_no,
-      slot: p.draft_slot,
       ownerId,
       teamName,
       playerName,
@@ -411,7 +413,24 @@ async function fetchDraftBoard(leagueId, rosterMeta) {
     };
   });
 
-  const columns = [...slotToTeam.entries()].sort((a, b) => a[0] - b[0]).map(([slot, team]) => ({ slot, ...team }));
+  // Column (left-to-right) order: first-appearance order among round 1
+  // picks sorted by pick number -- the natural draft order before any
+  // snake-round reversal complicates it. Purely cosmetic ordering; the
+  // actual grouping key is ownerId, not position.
+  const columns = [];
+  const seenOwners = new Set();
+  const byPickNo = (a, b) => a.pick - b.pick;
+  for (const r of [...pickRows.filter((r) => r.round === 1)].sort(byPickNo)) {
+    if (r.ownerId == null || seenOwners.has(r.ownerId)) continue;
+    seenOwners.add(r.ownerId);
+    columns.push({ ownerId: r.ownerId, teamName: r.teamName });
+  }
+  for (const r of pickRows) {
+    if (r.ownerId != null && !seenOwners.has(r.ownerId)) {
+      seenOwners.add(r.ownerId);
+      columns.push({ ownerId: r.ownerId, teamName: r.teamName });
+    }
+  }
   const rounds = [...new Set(pickRows.map((r) => r.round))].sort((a, b) => a - b);
 
   return { draftId: draft.draft_id, status: draft.status, columns, rounds, picks: pickRows };
