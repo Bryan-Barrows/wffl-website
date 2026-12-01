@@ -3,7 +3,7 @@
   "platform": "sleeper",
   "currentLeagueId": "1378040940861607936",
   "isSampleData": false,
-  "lastUpdated": "2026-12-01T14:24:43.101Z",
+  "lastUpdated": "2026-12-01T14:33:32.891Z",
   "seasons": [
     {
       "year": 2026,
@@ -1167,510 +1167,6 @@
             "ownerId": "p6",
             "teamName": "Obi Wan Caproni",
             "score": 145.6
-          }
-        },
-        {
-          "week": 13,
-          "isPlayoff": false,
-          "teamA": {
-            "ownerId": "p1",
-            "teamName": "Sweetwater All Stars",
-            "score": 0
-          },
-          "teamB": {
-            "ownerId": "p6",
-            "teamName": "Obi Wan Caproni",
-            "score": 0
-          }
-        },
-        {
-          "week": 13,
-          "isPlayoff": false,
-          "teamA": {
-            "ownerId": "p7",
-            "teamName": "Tsar Putin",
-            "score": 0
-          },
-          "teamB": {
-            "ownerId": "p10",
-            "teamName": "Dan Flashes",
-            "score": 0
-          }
-        },
-        {
-          "week": 13,
-          "isPlayoff": false,
-          "teamA": {
-            "ownerId": "p2",
-            "teamName": "PAFL Schefter",
-            "score": 0
-          },
-          "teamB": {
-            "ownerId": "p12",
-            "teamName": "Huy Phung’s Dung Dynasty",
-            "score": 0
-          }
-        },
-        {
-          "week": 13,
-          "isPlayoff": false,
-          "teamA": {
-            "ownerId": "p8",
-            "teamName": "The Buka Buka Tribe",
-            "score": 0
-          },
-          "teamB": {
-            "ownerId": "p5",
-            "teamName": "BoatBoyz",
-            "score": 0
-          }
-        },
-        {
-          "week": 13,
-          "isPlayoff": false,
-          "teamA": {
-            "ownerId": "p3",
-            "teamName": "kenwinhamjr",
-            "score": 0
-          },
-          "teamB": {
-            "ownerId": "p11",
-            "teamName": "Chop Shop",
-            "score": 0
-          }
-        },
-        {
-          "week": 13,
-          "isPlayoff": false,
-          "teamA": {
-            "ownerId": "p4",
-            "teamName": "Tedmastaflex",
-            "score": 0
-          },
-          "teamB": {
-            "ownerId": "p9",
-            "teamName": "JSimsRL",
-            "score": 0
-          }
-        },
-        {
-          "week": 14,
-          "isPlayoff": false,
-          "teamA": {
-            "ownerId": "p1",
-            "teamName": "Sweetwater All Stars",
-            "score": 0
-          },
-          "teamB": {
-            "ownerId": "p7",
-            "teamName": "Tsar Putin",
-            "score": 0
-          }
-        },
-        {
-          "week": 14,
-          "isPlayoff": false,
-          "teamA": {
-            "ownerId": "p2",
-            "teamName": "PAFL Schefter",
-            "score": 0
-          },
-          "teamB": {
-            "ownerId": "p4",
-            "teamName": "Tedmastaflex",
-            "score": 0
-          }
-        },
-        {
-          "week": 14,
-          "isPlayoff": false,
-          "teamA": {
-            "ownerId": "p8",
-            "teamName": "The Buka Buka Tribe",
-            "score": 0
-          },
-          "teamB": {
-            "ownerId": "p9",
-            "teamName": "JSimsRL",
-            "score": 0
-          }
-        },
-        {
-          "week": 14,
-          "isPlayoff": false,
-          "teamA": {
-            "ownerId": "p3",
-            "teamName": "kenwinhamjr",
-            "score": 0
-          },
-          "teamB": {
-            "ownerId": "p5",
-            "teamName": "BoatBoyz",
-            "score": 0
-          }
-        },
-        {
-          "week": 14,
-          "isPlayoff": false,
-          "teamA": {
-            "ownerId": "p12",
-            "teamName": "Huy Phung’s Dung Dynasty",
-            "score": 0
-          },
-          "teamB": {
-            "ownerId": "p11",
-            "teamName": "Chop Shop",
-            "score": 0
-          }
-        },
-        {
-          "week": 14,
-          "isPlayoff": false,
-          "teamA": {
-            "ownerId": "p10",
-            "teamName": "Dan Flashes",
-            "score": 0
-          },
-          "teamB": {
-            "ownerId": "p6",
-            "teamName": "Obi Wan Caproni",
-            "score": 0
-          }
-        },
-        {
-          "week": 15,
-          "isPlayoff": true,
-          "teamA": {
-            "ownerId": "p1",
-            "teamName": "Sweetwater All Stars",
-            "score": 0
-          },
-          "teamB": {
-            "ownerId": "p5",
-            "teamName": "BoatBoyz",
-            "score": 0
-          }
-        },
-        {
-          "week": 15,
-          "isPlayoff": true,
-          "teamA": {
-            "ownerId": "p7",
-            "teamName": "Tsar Putin",
-            "score": 0
-          },
-          "teamB": {
-            "ownerId": "p8",
-            "teamName": "The Buka Buka Tribe",
-            "score": 0
-          }
-        },
-        {
-          "week": 15,
-          "isPlayoff": true,
-          "teamA": {
-            "ownerId": "p2",
-            "teamName": "PAFL Schefter",
-            "score": 0
-          },
-          "teamB": {
-            "ownerId": "p6",
-            "teamName": "Obi Wan Caproni",
-            "score": 0
-          }
-        },
-        {
-          "week": 15,
-          "isPlayoff": true,
-          "teamA": {
-            "ownerId": "p3",
-            "teamName": "kenwinhamjr",
-            "score": 0
-          },
-          "teamB": {
-            "ownerId": "p4",
-            "teamName": "Tedmastaflex",
-            "score": 0
-          }
-        },
-        {
-          "week": 15,
-          "isPlayoff": true,
-          "teamA": {
-            "ownerId": "p12",
-            "teamName": "Huy Phung’s Dung Dynasty",
-            "score": 0
-          },
-          "teamB": {
-            "ownerId": "p10",
-            "teamName": "Dan Flashes",
-            "score": 0
-          }
-        },
-        {
-          "week": 15,
-          "isPlayoff": true,
-          "teamA": {
-            "ownerId": "p9",
-            "teamName": "JSimsRL",
-            "score": 0
-          },
-          "teamB": {
-            "ownerId": "p11",
-            "teamName": "Chop Shop",
-            "score": 0
-          }
-        },
-        {
-          "week": 16,
-          "isPlayoff": true,
-          "teamA": {
-            "ownerId": "p1",
-            "teamName": "Sweetwater All Stars",
-            "score": 0
-          },
-          "teamB": {
-            "ownerId": "p3",
-            "teamName": "kenwinhamjr",
-            "score": 0
-          }
-        },
-        {
-          "week": 16,
-          "isPlayoff": true,
-          "teamA": {
-            "ownerId": "p7",
-            "teamName": "Tsar Putin",
-            "score": 0
-          },
-          "teamB": {
-            "ownerId": "p9",
-            "teamName": "JSimsRL",
-            "score": 0
-          }
-        },
-        {
-          "week": 16,
-          "isPlayoff": true,
-          "teamA": {
-            "ownerId": "p2",
-            "teamName": "PAFL Schefter",
-            "score": 0
-          },
-          "teamB": {
-            "ownerId": "p5",
-            "teamName": "BoatBoyz",
-            "score": 0
-          }
-        },
-        {
-          "week": 16,
-          "isPlayoff": true,
-          "teamA": {
-            "ownerId": "p8",
-            "teamName": "The Buka Buka Tribe",
-            "score": 0
-          },
-          "teamB": {
-            "ownerId": "p10",
-            "teamName": "Dan Flashes",
-            "score": 0
-          }
-        },
-        {
-          "week": 16,
-          "isPlayoff": true,
-          "teamA": {
-            "ownerId": "p12",
-            "teamName": "Huy Phung’s Dung Dynasty",
-            "score": 0
-          },
-          "teamB": {
-            "ownerId": "p11",
-            "teamName": "Chop Shop",
-            "score": 0
-          }
-        },
-        {
-          "week": 16,
-          "isPlayoff": true,
-          "teamA": {
-            "ownerId": "p4",
-            "teamName": "Tedmastaflex",
-            "score": 0
-          },
-          "teamB": {
-            "ownerId": "p6",
-            "teamName": "Obi Wan Caproni",
-            "score": 0
-          }
-        },
-        {
-          "week": 17,
-          "isPlayoff": true,
-          "teamA": {
-            "ownerId": "p1",
-            "teamName": "Sweetwater All Stars",
-            "score": 0
-          },
-          "teamB": {
-            "ownerId": "p9",
-            "teamName": "JSimsRL",
-            "score": 0
-          }
-        },
-        {
-          "week": 17,
-          "isPlayoff": true,
-          "teamA": {
-            "ownerId": "p7",
-            "teamName": "Tsar Putin",
-            "score": 0
-          },
-          "teamB": {
-            "ownerId": "p3",
-            "teamName": "kenwinhamjr",
-            "score": 0
-          }
-        },
-        {
-          "week": 17,
-          "isPlayoff": true,
-          "teamA": {
-            "ownerId": "p2",
-            "teamName": "PAFL Schefter",
-            "score": 0
-          },
-          "teamB": {
-            "ownerId": "p12",
-            "teamName": "Huy Phung’s Dung Dynasty",
-            "score": 0
-          }
-        },
-        {
-          "week": 17,
-          "isPlayoff": true,
-          "teamA": {
-            "ownerId": "p8",
-            "teamName": "The Buka Buka Tribe",
-            "score": 0
-          },
-          "teamB": {
-            "ownerId": "p4",
-            "teamName": "Tedmastaflex",
-            "score": 0
-          }
-        },
-        {
-          "week": 17,
-          "isPlayoff": true,
-          "teamA": {
-            "ownerId": "p5",
-            "teamName": "BoatBoyz",
-            "score": 0
-          },
-          "teamB": {
-            "ownerId": "p11",
-            "teamName": "Chop Shop",
-            "score": 0
-          }
-        },
-        {
-          "week": 17,
-          "isPlayoff": true,
-          "teamA": {
-            "ownerId": "p10",
-            "teamName": "Dan Flashes",
-            "score": 0
-          },
-          "teamB": {
-            "ownerId": "p6",
-            "teamName": "Obi Wan Caproni",
-            "score": 0
-          }
-        },
-        {
-          "week": 18,
-          "isPlayoff": true,
-          "teamA": {
-            "ownerId": "p1",
-            "teamName": "Sweetwater All Stars",
-            "score": 0
-          },
-          "teamB": {
-            "ownerId": "p8",
-            "teamName": "The Buka Buka Tribe",
-            "score": 0
-          }
-        },
-        {
-          "week": 18,
-          "isPlayoff": true,
-          "teamA": {
-            "ownerId": "p7",
-            "teamName": "Tsar Putin",
-            "score": 0
-          },
-          "teamB": {
-            "ownerId": "p2",
-            "teamName": "PAFL Schefter",
-            "score": 0
-          }
-        },
-        {
-          "week": 18,
-          "isPlayoff": true,
-          "teamA": {
-            "ownerId": "p3",
-            "teamName": "kenwinhamjr",
-            "score": 0
-          },
-          "teamB": {
-            "ownerId": "p12",
-            "teamName": "Huy Phung’s Dung Dynasty",
-            "score": 0
-          }
-        },
-        {
-          "week": 18,
-          "isPlayoff": true,
-          "teamA": {
-            "ownerId": "p4",
-            "teamName": "Tedmastaflex",
-            "score": 0
-          },
-          "teamB": {
-            "ownerId": "p9",
-            "teamName": "JSimsRL",
-            "score": 0
-          }
-        },
-        {
-          "week": 18,
-          "isPlayoff": true,
-          "teamA": {
-            "ownerId": "p5",
-            "teamName": "BoatBoyz",
-            "score": 0
-          },
-          "teamB": {
-            "ownerId": "p10",
-            "teamName": "Dan Flashes",
-            "score": 0
-          }
-        },
-        {
-          "week": 18,
-          "isPlayoff": true,
-          "teamA": {
-            "ownerId": "p6",
-            "teamName": "Obi Wan Caproni",
-            "score": 0
-          },
-          "teamB": {
-            "ownerId": "p11",
-            "teamName": "Chop Shop",
-            "score": 0
           }
         }
       ],
@@ -21123,28 +20619,40 @@
   "logoPath": null,
   "weeklyAwards": {
     "year": 2026,
-    "week": 18,
+    "week": 12,
     "mostPoints": {
       "ownerId": "p1",
       "teamName": "Sweetwater All Stars",
-      "points": 0,
-      "opponentTeamName": "The Buka Buka Tribe"
+      "points": 197.25,
+      "opponentTeamName": "JSimsRL"
     },
     "fewestPoints": {
-      "ownerId": "p1",
-      "teamName": "Sweetwater All Stars",
-      "points": 0,
-      "opponentTeamName": "The Buka Buka Tribe"
+      "ownerId": "p10",
+      "teamName": "Dan Flashes",
+      "points": 50.91,
+      "opponentTeamName": "kenwinhamjr"
     },
-    "biggestMargin": null,
+    "biggestMargin": {
+      "margin": 105.15,
+      "winner": {
+        "ownerId": "p1",
+        "teamName": "Sweetwater All Stars",
+        "score": 197.25
+      },
+      "loser": {
+        "ownerId": "p9",
+        "teamName": "JSimsRL",
+        "score": 92.1
+      }
+    },
     "topPlayer": {
-      "playerId": "11566",
-      "playerName": "Jayden Daniels",
-      "position": "QB",
-      "nflTeam": "WAS",
-      "points": 0,
-      "fantasyTeamName": "Sweetwater All Stars",
-      "fantasyOwnerId": "p1"
+      "playerId": "9221",
+      "playerName": "Jahmyr Gibbs",
+      "position": "RB",
+      "nflTeam": "DET",
+      "points": 49.2,
+      "fantasyTeamName": "kenwinhamjr",
+      "fantasyOwnerId": "p3"
     }
   },
   "draftCentral": {
@@ -22190,12 +21698,12 @@
         "opponentTeamName": "Tsar Putin"
       },
       "fewestPointsGame": {
-        "year": 2026,
-        "week": 13,
-        "ownerId": "p1",
-        "teamName": "Sweetwater All Stars",
-        "points": 0,
-        "opponentTeamName": "Obi Wan Caproni"
+        "year": 2018,
+        "week": 16,
+        "ownerId": "p11",
+        "teamName": "Chop Shop",
+        "points": 32,
+        "opponentTeamName": "Tedmastaflex"
       },
       "mostPointsSeason": {
         "year": 2022,
@@ -22268,8 +21776,8 @@
           "p1": 15,
           "p8": 8
         },
-        "ties": 2,
-        "meetings": 25,
+        "ties": 1,
+        "meetings": 24,
         "pointsBy": {
           "p1": 3150.86,
           "p8": 2767.99
@@ -22316,8 +21824,8 @@
           "p3": 9,
           "p12": 8
         },
-        "ties": 1,
-        "meetings": 18,
+        "ties": 0,
+        "meetings": 17,
         "pointsBy": {
           "p3": 1905.49,
           "p12": 1944.02
@@ -22332,8 +21840,8 @@
           "p4": 6,
           "p6": 11
         },
-        "ties": 1,
-        "meetings": 18,
+        "ties": 0,
+        "meetings": 17,
         "pointsBy": {
           "p4": 1872.06,
           "p6": 2051.79
@@ -22348,8 +21856,8 @@
           "p5": 7,
           "p10": 9
         },
-        "ties": 1,
-        "meetings": 17,
+        "ties": 0,
+        "meetings": 16,
         "pointsBy": {
           "p5": 1824.82,
           "p10": 1878.52
@@ -22380,8 +21888,8 @@
           "p7": 7,
           "p2": 10
         },
-        "ties": 1,
-        "meetings": 18,
+        "ties": 0,
+        "meetings": 17,
         "pointsBy": {
           "p7": 1899.3,
           "p2": 1834.3099999999997
@@ -22396,8 +21904,8 @@
           "p8": 9,
           "p10": 7
         },
-        "ties": 1,
-        "meetings": 17,
+        "ties": 0,
+        "meetings": 16,
         "pointsBy": {
           "p8": 1884.6100000000001,
           "p10": 1645.3400000000001
@@ -22444,8 +21952,8 @@
           "p6": 13,
           "p11": 12
         },
-        "ties": 1,
-        "meetings": 26,
+        "ties": 0,
+        "meetings": 25,
         "pointsBy": {
           "p6": 2870.0200000000004,
           "p11": 3014.8
@@ -22460,8 +21968,8 @@
           "p1": 14,
           "p7": 5
         },
-        "ties": 1,
-        "meetings": 20,
+        "ties": 0,
+        "meetings": 19,
         "pointsBy": {
           "p1": 2358.7,
           "p7": 2045.69
@@ -22508,8 +22016,8 @@
           "p3": 9,
           "p4": 12
         },
-        "ties": 1,
-        "meetings": 22,
+        "ties": 0,
+        "meetings": 21,
         "pointsBy": {
           "p3": 2373.98,
           "p4": 2517.92
@@ -22572,8 +22080,8 @@
           "p7": 11,
           "p3": 12
         },
-        "ties": 1,
-        "meetings": 24,
+        "ties": 0,
+        "meetings": 23,
         "pointsBy": {
           "p7": 2756.3900000000003,
           "p3": 2681.75
@@ -22604,8 +22112,8 @@
           "p12": 6,
           "p10": 11
         },
-        "ties": 1,
-        "meetings": 18,
+        "ties": 0,
+        "meetings": 17,
         "pointsBy": {
           "p12": 1926.49,
           "p10": 1956.57
@@ -22636,8 +22144,8 @@
           "p1": 9,
           "p5": 8
         },
-        "ties": 1,
-        "meetings": 18,
+        "ties": 0,
+        "meetings": 17,
         "pointsBy": {
           "p1": 2070.3,
           "p5": 1993.4599999999998
@@ -22700,8 +22208,8 @@
           "p9": 10,
           "p11": 14
         },
-        "ties": 1,
-        "meetings": 25,
+        "ties": 0,
+        "meetings": 24,
         "pointsBy": {
           "p9": 2772.3900000000003,
           "p11": 2843.71
@@ -22716,8 +22224,8 @@
           "p10": 6,
           "p6": 6
         },
-        "ties": 2,
-        "meetings": 14,
+        "ties": 0,
+        "meetings": 12,
         "pointsBy": {
           "p10": 1372.1599999999999,
           "p6": 1424.06
@@ -22780,8 +22288,8 @@
           "p3": 7,
           "p5": 7
         },
-        "ties": 1,
-        "meetings": 15,
+        "ties": 0,
+        "meetings": 14,
         "pointsBy": {
           "p3": 1523.5500000000002,
           "p5": 1605.18
@@ -22812,8 +22320,8 @@
           "p1": 11,
           "p3": 5
         },
-        "ties": 1,
-        "meetings": 17,
+        "ties": 0,
+        "meetings": 16,
         "pointsBy": {
           "p1": 1994.54,
           "p3": 1751.1
@@ -22860,8 +22368,8 @@
           "p8": 12,
           "p9": 10
         },
-        "ties": 2,
-        "meetings": 24,
+        "ties": 1,
+        "meetings": 23,
         "pointsBy": {
           "p8": 2555.4,
           "p9": 2521.76
@@ -23004,8 +22512,8 @@
           "p2": 9,
           "p6": 5
         },
-        "ties": 1,
-        "meetings": 15,
+        "ties": 0,
+        "meetings": 14,
         "pointsBy": {
           "p2": 1691.41,
           "p6": 1594.85
@@ -23020,8 +22528,8 @@
           "p8": 9,
           "p4": 8
         },
-        "ties": 1,
-        "meetings": 18,
+        "ties": 0,
+        "meetings": 17,
         "pointsBy": {
           "p8": 1860.05,
           "p4": 1873.33
@@ -23052,8 +22560,8 @@
           "p5": 5,
           "p11": 12
         },
-        "ties": 1,
-        "meetings": 18,
+        "ties": 0,
+        "meetings": 17,
         "pointsBy": {
           "p5": 1900.15,
           "p11": 1902.49
@@ -23084,8 +22592,8 @@
           "p7": 10,
           "p9": 11
         },
-        "ties": 1,
-        "meetings": 22,
+        "ties": 0,
+        "meetings": 21,
         "pointsBy": {
           "p7": 2373.46,
           "p9": 2394.13
@@ -23100,8 +22608,8 @@
           "p2": 9,
           "p5": 9
         },
-        "ties": 1,
-        "meetings": 19,
+        "ties": 0,
+        "meetings": 18,
         "pointsBy": {
           "p2": 1989.77,
           "p5": 2072.59
@@ -23132,8 +22640,8 @@
           "p1": 11,
           "p9": 6
         },
-        "ties": 1,
-        "meetings": 18,
+        "ties": 0,
+        "meetings": 17,
         "pointsBy": {
           "p1": 2177.66,
           "p9": 1989.4499999999998
@@ -23148,8 +22656,8 @@
           "p7": 9,
           "p8": 8
         },
-        "ties": 1,
-        "meetings": 18,
+        "ties": 0,
+        "meetings": 17,
         "pointsBy": {
           "p7": 1985.39,
           "p8": 1992.3899999999999
@@ -23164,8 +22672,8 @@
           "p2": 10,
           "p4": 8
         },
-        "ties": 2,
-        "meetings": 20,
+        "ties": 1,
+        "meetings": 19,
         "pointsBy": {
           "p2": 2093.9700000000003,
           "p4": 2017.9499999999998
@@ -23196,8 +22704,8 @@
           "p12": 6,
           "p11": 10
         },
-        "ties": 2,
-        "meetings": 18,
+        "ties": 0,
+        "meetings": 16,
         "pointsBy": {
           "p12": 1871.06,
           "p11": 2067.6099999999997
@@ -23221,34 +22729,18 @@
       },
       {
         "ownerIds": [
-          "p1",
-          "p6"
+          "p5",
+          "p8"
         ],
         "wins": {
-          "p1": 10,
-          "p6": 8
+          "p8": 10,
+          "p5": 9
         },
-        "ties": 1,
+        "ties": 0,
         "meetings": 19,
         "pointsBy": {
-          "p1": 2324.71,
-          "p6": 2107.1499999999996
-        }
-      },
-      {
-        "ownerIds": [
-          "p10",
-          "p7"
-        ],
-        "wins": {
-          "p7": 6,
-          "p10": 6
-        },
-        "ties": 1,
-        "meetings": 13,
-        "pointsBy": {
-          "p7": 1450.9099999999999,
-          "p10": 1483.66
+          "p8": 2199.94,
+          "p5": 2289.63
         }
       },
       {
@@ -23260,27 +22752,11 @@
           "p2": 5,
           "p12": 11
         },
-        "ties": 2,
-        "meetings": 18,
+        "ties": 0,
+        "meetings": 16,
         "pointsBy": {
           "p2": 1715.04,
           "p12": 1849.97
-        }
-      },
-      {
-        "ownerIds": [
-          "p5",
-          "p8"
-        ],
-        "wins": {
-          "p8": 10,
-          "p5": 9
-        },
-        "ties": 1,
-        "meetings": 20,
-        "pointsBy": {
-          "p8": 2199.94,
-          "p5": 2289.63
         }
       },
       {
@@ -23292,11 +22768,43 @@
           "p3": 8,
           "p11": 5
         },
-        "ties": 1,
-        "meetings": 14,
+        "ties": 0,
+        "meetings": 13,
         "pointsBy": {
           "p3": 1543.56,
           "p11": 1512.38
+        }
+      },
+      {
+        "ownerIds": [
+          "p10",
+          "p7"
+        ],
+        "wins": {
+          "p7": 6,
+          "p10": 6
+        },
+        "ties": 0,
+        "meetings": 12,
+        "pointsBy": {
+          "p7": 1450.9099999999999,
+          "p10": 1483.66
+        }
+      },
+      {
+        "ownerIds": [
+          "p1",
+          "p6"
+        ],
+        "wins": {
+          "p1": 10,
+          "p6": 8
+        },
+        "ties": 0,
+        "meetings": 18,
+        "pointsBy": {
+          "p1": 2324.71,
+          "p6": 2107.1499999999996
         }
       },
       {
@@ -23308,8 +22816,8 @@
           "p4": 13,
           "p9": 2
         },
-        "ties": 2,
-        "meetings": 17,
+        "ties": 0,
+        "meetings": 15,
         "pointsBy": {
           "p4": 1854.4699999999998,
           "p9": 1533.67
@@ -23684,6 +23192,85 @@
         }
       }
     ]
+  },
+  "currentSeasonRecords": {
+    "year": 2026,
+    "mostPointsGame": {
+      "year": 2026,
+      "week": 12,
+      "ownerId": "p1",
+      "teamName": "Sweetwater All Stars",
+      "points": 197.25,
+      "opponentTeamName": "JSimsRL"
+    },
+    "fewestPointsGame": {
+      "year": 2026,
+      "week": 12,
+      "ownerId": "p10",
+      "teamName": "Dan Flashes",
+      "points": 50.91,
+      "opponentTeamName": "kenwinhamjr"
+    },
+    "mostPointsSeason": {
+      "year": 2026,
+      "ownerId": "p8",
+      "teamName": "The Buka Buka Tribe",
+      "managerName": "Mark",
+      "points": 1620.45
+    },
+    "fewestPointsSeason": {
+      "year": 2026,
+      "ownerId": "p10",
+      "teamName": "Dan Flashes",
+      "managerName": "Lefty",
+      "points": 1024.69
+    },
+    "biggestBlowout": {
+      "year": 2026,
+      "week": 12,
+      "margin": 105.15,
+      "winner": {
+        "ownerId": "p1",
+        "teamName": "Sweetwater All Stars",
+        "score": 197.25
+      },
+      "loser": {
+        "ownerId": "p9",
+        "teamName": "JSimsRL",
+        "score": 92.1
+      }
+    },
+    "closestGame": {
+      "year": 2026,
+      "week": 2,
+      "margin": 2.81,
+      "teamA": {
+        "ownerId": "p3",
+        "teamName": "kenwinhamjr",
+        "score": 103.78
+      },
+      "teamB": {
+        "ownerId": "p9",
+        "teamName": "JSimsRL",
+        "score": 100.97
+      }
+    },
+    "longestWinStreak": {
+      "ownerId": "p8",
+      "length": 7,
+      "start": {
+        "year": 2026,
+        "week": 6,
+        "win": true
+      },
+      "end": {
+        "year": 2026,
+        "week": 12,
+        "win": true
+      },
+      "managerName": "Mark",
+      "teamName": "The Buka Buka Tribe"
+    }
   },
   "notes": [
     "This is fabricated SAMPLE data for previewing the site's design and features.",
