@@ -125,6 +125,55 @@ function parseNamedSections(md) {
   return sections;
 }
 
+// A small, dependency-free CSV parser for hand-editable data files (e.g.
+// data/keepers.csv) — handles quoted fields (so a value can contain a comma)
+// with "" as an escaped quote, same as a spreadsheet would write it. Returns
+// an array of objects keyed by the header row; every value is a trimmed
+// string (callers convert to numbers themselves where needed).
+function parseCsv(text) {
+  if (!text) return [];
+  const lines = text.replace(/\r\n/g, "\n").split("\n").filter((l) => l.trim() !== "");
+  if (lines.length === 0) return [];
+
+  function parseLine(line) {
+    const fields = [];
+    let cur = "";
+    let inQuotes = false;
+    for (let i = 0; i < line.length; i++) {
+      const ch = line[i];
+      if (inQuotes) {
+        if (ch === '"') {
+          if (line[i + 1] === '"') {
+            cur += '"';
+            i++;
+          } else {
+            inQuotes = false;
+          }
+        } else {
+          cur += ch;
+        }
+      } else if (ch === '"') {
+        inQuotes = true;
+      } else if (ch === ",") {
+        fields.push(cur);
+        cur = "";
+      } else {
+        cur += ch;
+      }
+    }
+    fields.push(cur);
+    return fields;
+  }
+
+  const headers = parseLine(lines[0]).map((h) => h.trim());
+  return lines.slice(1).map((line) => {
+    const values = parseLine(line);
+    const row = {};
+    headers.forEach((h, i) => (row[h] = (values[i] ?? "").trim()));
+    return row;
+  });
+}
+
 function careerStanding(data, ownerId) {
   return (data.allTime?.standings || []).find((s) => s.ownerId === ownerId) || null;
 }

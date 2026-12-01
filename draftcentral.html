@@ -51,7 +51,22 @@
       const banner = sampleBanner(data);
       if (banner) content.appendChild(banner);
 
-      content.appendChild(buildDraftBoardCard(data));
+      // Keepers live in their own hand-editable file (same pattern as
+      // constitution.md) rather than buried in league-data.json -- a plain
+      // CSV with one row per keeper, including which year it was for, so
+      // it's a straightforward GitHub web-edit and builds up real history
+      // (old years' rows stay, new ones just get added) instead of being
+      // overwritten every season.
+      const keepersCsv = await fetchTextFile("data/keepers.csv");
+      const keepers = parseCsv(keepersCsv).map((row) => ({
+        year: Number(row.year),
+        ownerId: row.ownerId,
+        playerName: row.playerName,
+        round: row.round === "" || row.round == null ? null : Number(row.round),
+        notes: row.notes || "",
+      }));
+
+      content.appendChild(buildDraftBoardCard(data, keepers));
 
       const dc = data.draftCentral;
       if (!dc) {
@@ -78,13 +93,19 @@
         );
       }
 
-      const keepers = dc.keepers || [];
+      const currentYearKeepers = keepers.filter((k) => k.year === dc.year);
       content.appendChild(
         el("div", { class: "card" }, [
           el("h2", {}, "Keepers"),
-          keepers.length > 0
-            ? el("div", { class: "table-scroll" }, buildKeepersTable(keepers, data))
-            : emptyState(["No keepers entered yet. Keepers aren't tracked by Sleeper, so add them by hand to ", el("code", {}, "data/league-data.json"), " under ", el("code", {}, "draftCentral.keepers"), "."]),
+          currentYearKeepers.length > 0
+            ? el("div", { class: "table-scroll" }, buildKeepersTable(currentYearKeepers, data))
+            : emptyState([
+                "No keepers entered yet for ",
+                String(dc.year),
+                ". Add them by hand to ",
+                el("code", {}, "data/keepers.csv"),
+                ".",
+              ]),
         ])
       );
 
@@ -107,7 +128,7 @@
   // completed (or in-progress) draft -- separate from the Draft Order
   // table below, which only shows the *upcoming* draft's planned slot
   // order before anyone's picked anything.
-  function buildDraftBoardCard(data) {
+  function buildDraftBoardCard(data, keepers) {
     const seasonsWithBoards = (data.seasons || [])
       .filter((s) => s.draftBoard && s.draftBoard.picks && s.draftBoard.picks.length > 0)
       .sort((a, b) => b.year - a.year);
@@ -126,20 +147,19 @@
       seasonsWithBoards.map((s) => el("option", { value: String(s.year) }, String(s.year)))
     );
 
-    // Keepers are tracked purely by hand (draftCentral.keepers) and only for
-    // whichever draft is currently upcoming/just happened (draftCentral.year)
-    // -- there's no historical keeper list for older years, so only that one
-    // board gets cross-referenced and highlighted.
-    const keeperYear = data.draftCentral?.year ?? null;
-    const keeperKeys = new Set(
-      (data.draftCentral?.keepers || []).map((k) => keeperKey(k.ownerId, k.playerName))
-    );
+    const keeperKeysByYear = new Map();
+    for (const k of keepers) {
+      if (k.year == null || Number.isNaN(k.year)) continue;
+      if (!keeperKeysByYear.has(k.year)) keeperKeysByYear.set(k.year, new Set());
+      keeperKeysByYear.get(k.year).add(keeperKey(k.ownerId, k.playerName));
+    }
 
     const legend = el("p", { class: "site-subtitle" }, "");
 
     function renderBoard(year) {
       const season = seasonsWithBoards.find((s) => s.year === Number(year));
-      const appliesHere = season.year === keeperYear && keeperKeys.size > 0;
+      const keeperKeys = keeperKeysByYear.get(season.year);
+      const appliesHere = keeperKeys && keeperKeys.size > 0;
       gridContainer.innerHTML = "";
       gridContainer.appendChild(buildDraftBoardGrid(season.draftBoard, appliesHere ? keeperKeys : null));
       legend.textContent = appliesHere ? "🔒 green = kept player" : "";

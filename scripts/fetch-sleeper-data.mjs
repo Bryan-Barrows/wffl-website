@@ -577,19 +577,22 @@ async function main() {
     }
   }
 
-  // Draft Central: countdown/order/traded-picks come from Sleeper; keepers
-  // are purely manual and simply carried forward from whatever was there.
+  // Draft Central: countdown/order/traded-picks come from Sleeper. Keepers
+  // used to be carried here as a manual `keepers` field, but now live
+  // entirely in the standalone data/keepers.csv (same pattern as
+  // constitution.md) -- drop any leftover value from before that move.
   let draftCentral = existing.draftCentral || null;
   if (currentSeason && currentRosterMeta && currentOwnerMetaByUserId) {
     try {
       const fetched = await fetchDraftCentral(startLeagueId, currentRosterMeta, currentOwnerMetaByUserId, currentSeason.year);
       if (fetched) {
-        draftCentral = { ...fetched, keepers: existing.draftCentral?.keepers || [] };
+        draftCentral = fetched;
       }
     } catch (err) {
       console.warn(`  Failed to fetch Draft Central data: ${err.message}`);
     }
   }
+  if (draftCentral) draftCentral = { ...draftCentral, keepers: undefined };
 
   const output = {
     leagueName: existing.leagueName || "Fantasy Football League",
