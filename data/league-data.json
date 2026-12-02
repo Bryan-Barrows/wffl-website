@@ -23532,253 +23532,11 @@
           11,
           12,
           13,
-          14,
-          15,
-          16
+          14
         ],
         "picks": [
           {
             "round": 1,
-            "pick": 1,
-            "ownerId": "p6",
-            "teamName": "Steve",
-            "playerName": "Mike Evans",
-            "position": "WR",
-            "nflTeam": null,
-            "isKeeper": false
-          },
-          {
-            "round": 1,
-            "pick": 2,
-            "ownerId": "p9",
-            "teamName": "Justin",
-            "playerName": "Aaron Jones",
-            "position": "RB",
-            "nflTeam": null,
-            "isKeeper": false
-          },
-          {
-            "round": 1,
-            "pick": 3,
-            "ownerId": "p3",
-            "teamName": "Ken",
-            "playerName": "Tarik Cohen",
-            "position": "RB",
-            "nflTeam": null,
-            "isKeeper": false
-          },
-          {
-            "round": 1,
-            "pick": 4,
-            "ownerId": "p12",
-            "teamName": "Lou",
-            "playerName": "Patrick Mahomes",
-            "position": "QB",
-            "nflTeam": null,
-            "isKeeper": false
-          },
-          {
-            "round": 1,
-            "pick": 5,
-            "ownerId": "p5",
-            "teamName": "Luke",
-            "playerName": "James Conner",
-            "position": "RB",
-            "nflTeam": null,
-            "isKeeper": false
-          },
-          {
-            "round": 1,
-            "pick": 6,
-            "ownerId": "p2",
-            "teamName": "Brendan",
-            "playerName": "Baker Mayfield",
-            "position": "QB",
-            "nflTeam": null,
-            "isKeeper": false
-          },
-          {
-            "round": 1,
-            "pick": 7,
-            "ownerId": "p7",
-            "teamName": "Tim",
-            "playerName": "Michael Thomas",
-            "position": "WR",
-            "nflTeam": null,
-            "isKeeper": false
-          },
-          {
-            "round": 1,
-            "pick": 8,
-            "ownerId": "p10",
-            "teamName": "Lefty",
-            "playerName": "James White",
-            "position": "RB",
-            "nflTeam": null,
-            "isKeeper": false
-          },
-          {
-            "round": 1,
-            "pick": 9,
-            "ownerId": "p11",
-            "teamName": "Dave",
-            "playerName": "Tyreek Hill",
-            "position": "WR",
-            "nflTeam": null,
-            "isKeeper": false
-          },
-          {
-            "round": 1,
-            "pick": 10,
-            "ownerId": "p4",
-            "teamName": "Ted",
-            "playerName": "Adam Thielen",
-            "position": "WR",
-            "nflTeam": null,
-            "isKeeper": false
-          },
-          {
-            "round": 1,
-            "pick": 11,
-            "ownerId": "p8",
-            "teamName": "Mark",
-            "playerName": "Travis Kelce",
-            "position": "TE",
-            "nflTeam": null,
-            "isKeeper": false
-          },
-          {
-            "round": 1,
-            "pick": 12,
-            "ownerId": "p1",
-            "teamName": "Bryan",
-            "playerName": "Zach Ertz",
-            "position": "TE",
-            "nflTeam": null,
-            "isKeeper": false
-          },
-          {
-            "round": 2,
-            "pick": 13,
-            "ownerId": "p6",
-            "teamName": "Steve",
-            "playerName": "George Kittle",
-            "position": "TE",
-            "nflTeam": null,
-            "isKeeper": false
-          },
-          {
-            "round": 2,
-            "pick": 14,
-            "ownerId": "p9",
-            "teamName": "Justin",
-            "playerName": "Marlon Mack",
-            "position": "RB",
-            "nflTeam": null,
-            "isKeeper": false
-          },
-          {
-            "round": 2,
-            "pick": 15,
-            "ownerId": "p3",
-            "teamName": "Ken",
-            "playerName": "DeAndre Hopkins",
-            "position": "WR",
-            "nflTeam": null,
-            "isKeeper": false
-          },
-          {
-            "round": 2,
-            "pick": 16,
-            "ownerId": "p12",
-            "teamName": "Lou",
-            "playerName": "Dalvin Cook",
-            "position": "RB",
-            "nflTeam": null,
-            "isKeeper": false
-          },
-          {
-            "round": 2,
-            "pick": 17,
-            "ownerId": "p5",
-            "teamName": "Luke",
-            "playerName": "Nick Chubb",
-            "position": "RB",
-            "nflTeam": null,
-            "isKeeper": false
-          },
-          {
-            "round": 2,
-            "pick": 18,
-            "ownerId": "p2",
-            "teamName": "Brendan",
-            "playerName": "Julian Edelman",
-            "position": "WR",
-            "nflTeam": null,
-            "isKeeper": false
-          },
-          {
-            "round": 2,
-            "pick": 19,
-            "ownerId": "p7",
-            "teamName": "Tim",
-            "playerName": "Saquon Barkley",
-            "position": "RB",
-            "nflTeam": null,
-            "isKeeper": false
-          },
-          {
-            "round": 2,
-            "pick": 20,
-            "ownerId": "p10",
-            "teamName": "Lefty",
-            "playerName": "Kerryon Johnson",
-            "position": "RB",
-            "nflTeam": null,
-            "isKeeper": false
-          },
-          {
-            "round": 2,
-            "pick": 21,
-            "ownerId": "p11",
-            "teamName": "Dave",
-            "playerName": "Brandin Cooks",
-            "position": "WR",
-            "nflTeam": null,
-            "isKeeper": false
-          },
-          {
-            "round": 2,
-            "pick": 22,
-            "ownerId": "p4",
-            "teamName": "Ted",
-            "playerName": "Adam Humphries",
-            "position": "WR",
-            "nflTeam": null,
-            "isKeeper": false
-          },
-          {
-            "round": 2,
-            "pick": 23,
-            "ownerId": "p8",
-            "teamName": "Mark",
-            "playerName": "Stefon Diggs",
-            "position": "WR",
-            "nflTeam": null,
-            "isKeeper": false
-          },
-          {
-            "round": 2,
-            "pick": 24,
-            "ownerId": "p1",
-            "teamName": "Bryan",
-            "playerName": "Odell Beckham",
-            "position": "WR",
-            "nflTeam": null,
-            "isKeeper": false
-          },
-          {
-            "round": 3,
             "pick": 25,
             "ownerId": "p6",
             "teamName": "Steve",
@@ -23788,7 +23546,7 @@
             "isKeeper": false
           },
           {
-            "round": 3,
+            "round": 1,
             "pick": 26,
             "ownerId": "p9",
             "teamName": "Justin",
@@ -23798,7 +23556,7 @@
             "isKeeper": false
           },
           {
-            "round": 3,
+            "round": 1,
             "pick": 27,
             "ownerId": "p3",
             "teamName": "Ken",
@@ -23808,7 +23566,7 @@
             "isKeeper": false
           },
           {
-            "round": 3,
+            "round": 1,
             "pick": 28,
             "ownerId": "p12",
             "teamName": "Lou",
@@ -23818,7 +23576,7 @@
             "isKeeper": false
           },
           {
-            "round": 3,
+            "round": 1,
             "pick": 29,
             "ownerId": "p5",
             "teamName": "Luke",
@@ -23828,7 +23586,7 @@
             "isKeeper": false
           },
           {
-            "round": 3,
+            "round": 1,
             "pick": 30,
             "ownerId": "p2",
             "teamName": "Brendan",
@@ -23838,7 +23596,7 @@
             "isKeeper": false
           },
           {
-            "round": 3,
+            "round": 1,
             "pick": 31,
             "ownerId": "p7",
             "teamName": "Tim",
@@ -23848,7 +23606,7 @@
             "isKeeper": false
           },
           {
-            "round": 3,
+            "round": 1,
             "pick": 32,
             "ownerId": "p10",
             "teamName": "Lefty",
@@ -23858,7 +23616,7 @@
             "isKeeper": false
           },
           {
-            "round": 3,
+            "round": 1,
             "pick": 33,
             "ownerId": "p11",
             "teamName": "Dave",
@@ -23868,7 +23626,7 @@
             "isKeeper": false
           },
           {
-            "round": 3,
+            "round": 1,
             "pick": 34,
             "ownerId": "p4",
             "teamName": "Ted",
@@ -23878,7 +23636,7 @@
             "isKeeper": false
           },
           {
-            "round": 3,
+            "round": 1,
             "pick": 35,
             "ownerId": "p8",
             "teamName": "Mark",
@@ -23888,7 +23646,7 @@
             "isKeeper": false
           },
           {
-            "round": 3,
+            "round": 1,
             "pick": 36,
             "ownerId": "p1",
             "teamName": "Bryan",
@@ -23898,7 +23656,7 @@
             "isKeeper": false
           },
           {
-            "round": 4,
+            "round": 2,
             "pick": 48,
             "ownerId": "p6",
             "teamName": "Steve",
@@ -23908,7 +23666,7 @@
             "isKeeper": false
           },
           {
-            "round": 4,
+            "round": 2,
             "pick": 47,
             "ownerId": "p9",
             "teamName": "Justin",
@@ -23918,7 +23676,7 @@
             "isKeeper": false
           },
           {
-            "round": 4,
+            "round": 2,
             "pick": 46,
             "ownerId": "p3",
             "teamName": "Ken",
@@ -23928,7 +23686,7 @@
             "isKeeper": false
           },
           {
-            "round": 4,
+            "round": 2,
             "pick": 45,
             "ownerId": "p12",
             "teamName": "Lou",
@@ -23938,7 +23696,7 @@
             "isKeeper": false
           },
           {
-            "round": 4,
+            "round": 2,
             "pick": 44,
             "ownerId": "p5",
             "teamName": "Luke",
@@ -23948,7 +23706,7 @@
             "isKeeper": false
           },
           {
-            "round": 4,
+            "round": 2,
             "pick": 43,
             "ownerId": "p2",
             "teamName": "Brendan",
@@ -23958,7 +23716,7 @@
             "isKeeper": false
           },
           {
-            "round": 4,
+            "round": 2,
             "pick": 42,
             "ownerId": "p7",
             "teamName": "Tim",
@@ -23968,7 +23726,7 @@
             "isKeeper": false
           },
           {
-            "round": 4,
+            "round": 2,
             "pick": 41,
             "ownerId": "p10",
             "teamName": "Lefty",
@@ -23978,7 +23736,7 @@
             "isKeeper": false
           },
           {
-            "round": 4,
+            "round": 2,
             "pick": 40,
             "ownerId": "p11",
             "teamName": "Dave",
@@ -23988,7 +23746,7 @@
             "isKeeper": false
           },
           {
-            "round": 4,
+            "round": 2,
             "pick": 39,
             "ownerId": "p4",
             "teamName": "Ted",
@@ -23998,7 +23756,7 @@
             "isKeeper": false
           },
           {
-            "round": 4,
+            "round": 2,
             "pick": 38,
             "ownerId": "p8",
             "teamName": "Mark",
@@ -24008,7 +23766,7 @@
             "isKeeper": false
           },
           {
-            "round": 4,
+            "round": 2,
             "pick": 37,
             "ownerId": "p1",
             "teamName": "Bryan",
@@ -24018,7 +23776,7 @@
             "isKeeper": false
           },
           {
-            "round": 5,
+            "round": 3,
             "pick": 49,
             "ownerId": "p6",
             "teamName": "Steve",
@@ -24028,7 +23786,7 @@
             "isKeeper": false
           },
           {
-            "round": 5,
+            "round": 3,
             "pick": 50,
             "ownerId": "p9",
             "teamName": "Justin",
@@ -24038,7 +23796,7 @@
             "isKeeper": false
           },
           {
-            "round": 5,
+            "round": 3,
             "pick": 51,
             "ownerId": "p3",
             "teamName": "Ken",
@@ -24048,7 +23806,7 @@
             "isKeeper": false
           },
           {
-            "round": 5,
+            "round": 3,
             "pick": 52,
             "ownerId": "p12",
             "teamName": "Lou",
@@ -24058,7 +23816,7 @@
             "isKeeper": false
           },
           {
-            "round": 5,
+            "round": 3,
             "pick": 53,
             "ownerId": "p5",
             "teamName": "Luke",
@@ -24068,7 +23826,7 @@
             "isKeeper": false
           },
           {
-            "round": 5,
+            "round": 3,
             "pick": 54,
             "ownerId": "p2",
             "teamName": "Brendan",
@@ -24078,7 +23836,7 @@
             "isKeeper": false
           },
           {
-            "round": 5,
+            "round": 3,
             "pick": 55,
             "ownerId": "p7",
             "teamName": "Tim",
@@ -24088,7 +23846,7 @@
             "isKeeper": false
           },
           {
-            "round": 5,
+            "round": 3,
             "pick": 56,
             "ownerId": "p10",
             "teamName": "Lefty",
@@ -24098,7 +23856,7 @@
             "isKeeper": false
           },
           {
-            "round": 5,
+            "round": 3,
             "pick": 57,
             "ownerId": "p11",
             "teamName": "Dave",
@@ -24108,7 +23866,7 @@
             "isKeeper": false
           },
           {
-            "round": 5,
+            "round": 3,
             "pick": 58,
             "ownerId": "p4",
             "teamName": "Ted",
@@ -24118,7 +23876,7 @@
             "isKeeper": false
           },
           {
-            "round": 5,
+            "round": 3,
             "pick": 59,
             "ownerId": "p8",
             "teamName": "Mark",
@@ -24128,7 +23886,7 @@
             "isKeeper": false
           },
           {
-            "round": 5,
+            "round": 3,
             "pick": 60,
             "ownerId": "p1",
             "teamName": "Bryan",
@@ -24138,7 +23896,7 @@
             "isKeeper": false
           },
           {
-            "round": 6,
+            "round": 4,
             "pick": 72,
             "ownerId": "p6",
             "teamName": "Steve",
@@ -24148,7 +23906,7 @@
             "isKeeper": false
           },
           {
-            "round": 6,
+            "round": 4,
             "pick": 71,
             "ownerId": "p9",
             "teamName": "Justin",
@@ -24158,7 +23916,7 @@
             "isKeeper": false
           },
           {
-            "round": 6,
+            "round": 4,
             "pick": 70,
             "ownerId": "p3",
             "teamName": "Ken",
@@ -24168,7 +23926,7 @@
             "isKeeper": false
           },
           {
-            "round": 6,
+            "round": 4,
             "pick": 69,
             "ownerId": "p12",
             "teamName": "Lou",
@@ -24178,7 +23936,7 @@
             "isKeeper": false
           },
           {
-            "round": 6,
+            "round": 4,
             "pick": 68,
             "ownerId": "p5",
             "teamName": "Luke",
@@ -24188,7 +23946,7 @@
             "isKeeper": false
           },
           {
-            "round": 6,
+            "round": 4,
             "pick": 67,
             "ownerId": "p2",
             "teamName": "Brendan",
@@ -24198,7 +23956,7 @@
             "isKeeper": false
           },
           {
-            "round": 6,
+            "round": 4,
             "pick": 66,
             "ownerId": "p7",
             "teamName": "Tim",
@@ -24208,7 +23966,7 @@
             "isKeeper": false
           },
           {
-            "round": 6,
+            "round": 4,
             "pick": 65,
             "ownerId": "p10",
             "teamName": "Lefty",
@@ -24218,7 +23976,7 @@
             "isKeeper": false
           },
           {
-            "round": 6,
+            "round": 4,
             "pick": 64,
             "ownerId": "p11",
             "teamName": "Dave",
@@ -24228,7 +23986,7 @@
             "isKeeper": false
           },
           {
-            "round": 6,
+            "round": 4,
             "pick": 63,
             "ownerId": "p4",
             "teamName": "Ted",
@@ -24238,7 +23996,7 @@
             "isKeeper": false
           },
           {
-            "round": 6,
+            "round": 4,
             "pick": 62,
             "ownerId": "p8",
             "teamName": "Mark",
@@ -24248,7 +24006,7 @@
             "isKeeper": false
           },
           {
-            "round": 6,
+            "round": 4,
             "pick": 61,
             "ownerId": "p1",
             "teamName": "Bryan",
@@ -24258,7 +24016,7 @@
             "isKeeper": false
           },
           {
-            "round": 7,
+            "round": 5,
             "pick": 73,
             "ownerId": "p6",
             "teamName": "Steve",
@@ -24268,7 +24026,7 @@
             "isKeeper": false
           },
           {
-            "round": 7,
+            "round": 5,
             "pick": 74,
             "ownerId": "p9",
             "teamName": "Justin",
@@ -24278,7 +24036,7 @@
             "isKeeper": false
           },
           {
-            "round": 7,
+            "round": 5,
             "pick": 75,
             "ownerId": "p3",
             "teamName": "Ken",
@@ -24288,7 +24046,7 @@
             "isKeeper": false
           },
           {
-            "round": 7,
+            "round": 5,
             "pick": 76,
             "ownerId": "p12",
             "teamName": "Lou",
@@ -24298,7 +24056,7 @@
             "isKeeper": false
           },
           {
-            "round": 7,
+            "round": 5,
             "pick": 77,
             "ownerId": "p5",
             "teamName": "Luke",
@@ -24308,7 +24066,7 @@
             "isKeeper": false
           },
           {
-            "round": 7,
+            "round": 5,
             "pick": 78,
             "ownerId": "p2",
             "teamName": "Brendan",
@@ -24318,7 +24076,7 @@
             "isKeeper": false
           },
           {
-            "round": 7,
+            "round": 5,
             "pick": 79,
             "ownerId": "p7",
             "teamName": "Tim",
@@ -24328,7 +24086,7 @@
             "isKeeper": false
           },
           {
-            "round": 7,
+            "round": 5,
             "pick": 80,
             "ownerId": "p10",
             "teamName": "Lefty",
@@ -24338,7 +24096,7 @@
             "isKeeper": false
           },
           {
-            "round": 7,
+            "round": 5,
             "pick": 81,
             "ownerId": "p11",
             "teamName": "Dave",
@@ -24348,7 +24106,7 @@
             "isKeeper": false
           },
           {
-            "round": 7,
+            "round": 5,
             "pick": 82,
             "ownerId": "p4",
             "teamName": "Ted",
@@ -24358,7 +24116,7 @@
             "isKeeper": false
           },
           {
-            "round": 7,
+            "round": 5,
             "pick": 83,
             "ownerId": "p8",
             "teamName": "Mark",
@@ -24368,7 +24126,7 @@
             "isKeeper": false
           },
           {
-            "round": 7,
+            "round": 5,
             "pick": 84,
             "ownerId": "p1",
             "teamName": "Bryan",
@@ -24378,7 +24136,7 @@
             "isKeeper": false
           },
           {
-            "round": 8,
+            "round": 6,
             "pick": 96,
             "ownerId": "p6",
             "teamName": "Steve",
@@ -24388,7 +24146,7 @@
             "isKeeper": false
           },
           {
-            "round": 8,
+            "round": 6,
             "pick": 95,
             "ownerId": "p9",
             "teamName": "Justin",
@@ -24398,7 +24156,7 @@
             "isKeeper": false
           },
           {
-            "round": 8,
+            "round": 6,
             "pick": 94,
             "ownerId": "p3",
             "teamName": "Ken",
@@ -24408,7 +24166,7 @@
             "isKeeper": false
           },
           {
-            "round": 8,
+            "round": 6,
             "pick": 93,
             "ownerId": "p12",
             "teamName": "Lou",
@@ -24418,7 +24176,7 @@
             "isKeeper": false
           },
           {
-            "round": 8,
+            "round": 6,
             "pick": 92,
             "ownerId": "p5",
             "teamName": "Luke",
@@ -24428,7 +24186,7 @@
             "isKeeper": false
           },
           {
-            "round": 8,
+            "round": 6,
             "pick": 91,
             "ownerId": "p2",
             "teamName": "Brendan",
@@ -24438,7 +24196,7 @@
             "isKeeper": false
           },
           {
-            "round": 8,
+            "round": 6,
             "pick": 90,
             "ownerId": "p7",
             "teamName": "Tim",
@@ -24448,7 +24206,7 @@
             "isKeeper": false
           },
           {
-            "round": 8,
+            "round": 6,
             "pick": 89,
             "ownerId": "p10",
             "teamName": "Lefty",
@@ -24458,7 +24216,7 @@
             "isKeeper": false
           },
           {
-            "round": 8,
+            "round": 6,
             "pick": 88,
             "ownerId": "p11",
             "teamName": "Dave",
@@ -24468,7 +24226,7 @@
             "isKeeper": false
           },
           {
-            "round": 8,
+            "round": 6,
             "pick": 87,
             "ownerId": "p4",
             "teamName": "Ted",
@@ -24478,7 +24236,7 @@
             "isKeeper": false
           },
           {
-            "round": 8,
+            "round": 6,
             "pick": 86,
             "ownerId": "p8",
             "teamName": "Mark",
@@ -24488,7 +24246,7 @@
             "isKeeper": false
           },
           {
-            "round": 8,
+            "round": 6,
             "pick": 85,
             "ownerId": "p1",
             "teamName": "Bryan",
@@ -24498,7 +24256,7 @@
             "isKeeper": false
           },
           {
-            "round": 9,
+            "round": 7,
             "pick": 97,
             "ownerId": "p6",
             "teamName": "Steve",
@@ -24508,7 +24266,7 @@
             "isKeeper": false
           },
           {
-            "round": 9,
+            "round": 7,
             "pick": 98,
             "ownerId": "p9",
             "teamName": "Justin",
@@ -24518,7 +24276,7 @@
             "isKeeper": false
           },
           {
-            "round": 9,
+            "round": 7,
             "pick": 99,
             "ownerId": "p3",
             "teamName": "Ken",
@@ -24528,7 +24286,7 @@
             "isKeeper": false
           },
           {
-            "round": 9,
+            "round": 7,
             "pick": 100,
             "ownerId": "p12",
             "teamName": "Lou",
@@ -24538,7 +24296,7 @@
             "isKeeper": false
           },
           {
-            "round": 9,
+            "round": 7,
             "pick": 101,
             "ownerId": "p5",
             "teamName": "Luke",
@@ -24548,7 +24306,7 @@
             "isKeeper": false
           },
           {
-            "round": 9,
+            "round": 7,
             "pick": 102,
             "ownerId": "p2",
             "teamName": "Brendan",
@@ -24558,7 +24316,7 @@
             "isKeeper": false
           },
           {
-            "round": 9,
+            "round": 7,
             "pick": 103,
             "ownerId": "p7",
             "teamName": "Tim",
@@ -24568,7 +24326,7 @@
             "isKeeper": false
           },
           {
-            "round": 9,
+            "round": 7,
             "pick": 104,
             "ownerId": "p10",
             "teamName": "Lefty",
@@ -24578,7 +24336,7 @@
             "isKeeper": false
           },
           {
-            "round": 9,
+            "round": 7,
             "pick": 105,
             "ownerId": "p11",
             "teamName": "Dave",
@@ -24588,7 +24346,7 @@
             "isKeeper": false
           },
           {
-            "round": 9,
+            "round": 7,
             "pick": 106,
             "ownerId": "p4",
             "teamName": "Ted",
@@ -24598,7 +24356,7 @@
             "isKeeper": false
           },
           {
-            "round": 9,
+            "round": 7,
             "pick": 107,
             "ownerId": "p8",
             "teamName": "Mark",
@@ -24608,7 +24366,7 @@
             "isKeeper": false
           },
           {
-            "round": 9,
+            "round": 7,
             "pick": 108,
             "ownerId": "p1",
             "teamName": "Bryan",
@@ -24618,7 +24376,7 @@
             "isKeeper": false
           },
           {
-            "round": 10,
+            "round": 8,
             "pick": 120,
             "ownerId": "p6",
             "teamName": "Steve",
@@ -24628,7 +24386,7 @@
             "isKeeper": false
           },
           {
-            "round": 10,
+            "round": 8,
             "pick": 119,
             "ownerId": "p9",
             "teamName": "Justin",
@@ -24638,7 +24396,7 @@
             "isKeeper": false
           },
           {
-            "round": 10,
+            "round": 8,
             "pick": 118,
             "ownerId": "p3",
             "teamName": "Ken",
@@ -24648,7 +24406,7 @@
             "isKeeper": false
           },
           {
-            "round": 10,
+            "round": 8,
             "pick": 117,
             "ownerId": "p12",
             "teamName": "Lou",
@@ -24658,7 +24416,7 @@
             "isKeeper": false
           },
           {
-            "round": 10,
+            "round": 8,
             "pick": 116,
             "ownerId": "p5",
             "teamName": "Luke",
@@ -24668,7 +24426,7 @@
             "isKeeper": false
           },
           {
-            "round": 10,
+            "round": 8,
             "pick": 115,
             "ownerId": "p2",
             "teamName": "Brendan",
@@ -24678,7 +24436,7 @@
             "isKeeper": false
           },
           {
-            "round": 10,
+            "round": 8,
             "pick": 114,
             "ownerId": "p7",
             "teamName": "Tim",
@@ -24688,7 +24446,7 @@
             "isKeeper": false
           },
           {
-            "round": 10,
+            "round": 8,
             "pick": 113,
             "ownerId": "p10",
             "teamName": "Lefty",
@@ -24698,7 +24456,7 @@
             "isKeeper": false
           },
           {
-            "round": 10,
+            "round": 8,
             "pick": 112,
             "ownerId": "p11",
             "teamName": "Dave",
@@ -24708,7 +24466,7 @@
             "isKeeper": false
           },
           {
-            "round": 10,
+            "round": 8,
             "pick": 111,
             "ownerId": "p4",
             "teamName": "Ted",
@@ -24718,7 +24476,7 @@
             "isKeeper": false
           },
           {
-            "round": 10,
+            "round": 8,
             "pick": 110,
             "ownerId": "p8",
             "teamName": "Mark",
@@ -24728,7 +24486,7 @@
             "isKeeper": false
           },
           {
-            "round": 10,
+            "round": 8,
             "pick": 109,
             "ownerId": "p1",
             "teamName": "Bryan",
@@ -24738,7 +24496,7 @@
             "isKeeper": false
           },
           {
-            "round": 11,
+            "round": 9,
             "pick": 121,
             "ownerId": "p6",
             "teamName": "Steve",
@@ -24748,7 +24506,7 @@
             "isKeeper": false
           },
           {
-            "round": 11,
+            "round": 9,
             "pick": 122,
             "ownerId": "p9",
             "teamName": "Justin",
@@ -24758,7 +24516,7 @@
             "isKeeper": false
           },
           {
-            "round": 11,
+            "round": 9,
             "pick": 123,
             "ownerId": "p3",
             "teamName": "Ken",
@@ -24768,7 +24526,7 @@
             "isKeeper": false
           },
           {
-            "round": 11,
+            "round": 9,
             "pick": 124,
             "ownerId": "p12",
             "teamName": "Lou",
@@ -24778,7 +24536,7 @@
             "isKeeper": false
           },
           {
-            "round": 11,
+            "round": 9,
             "pick": 125,
             "ownerId": "p5",
             "teamName": "Luke",
@@ -24788,7 +24546,7 @@
             "isKeeper": false
           },
           {
-            "round": 11,
+            "round": 9,
             "pick": 126,
             "ownerId": "p2",
             "teamName": "Brendan",
@@ -24798,7 +24556,7 @@
             "isKeeper": false
           },
           {
-            "round": 11,
+            "round": 9,
             "pick": 127,
             "ownerId": "p7",
             "teamName": "Tim",
@@ -24808,7 +24566,7 @@
             "isKeeper": false
           },
           {
-            "round": 11,
+            "round": 9,
             "pick": 128,
             "ownerId": "p10",
             "teamName": "Lefty",
@@ -24818,7 +24576,7 @@
             "isKeeper": false
           },
           {
-            "round": 11,
+            "round": 9,
             "pick": 129,
             "ownerId": "p11",
             "teamName": "Dave",
@@ -24828,7 +24586,7 @@
             "isKeeper": false
           },
           {
-            "round": 11,
+            "round": 9,
             "pick": 130,
             "ownerId": "p4",
             "teamName": "Ted",
@@ -24838,7 +24596,7 @@
             "isKeeper": false
           },
           {
-            "round": 11,
+            "round": 9,
             "pick": 131,
             "ownerId": "p8",
             "teamName": "Mark",
@@ -24848,7 +24606,7 @@
             "isKeeper": false
           },
           {
-            "round": 11,
+            "round": 9,
             "pick": 132,
             "ownerId": "p1",
             "teamName": "Bryan",
@@ -24858,7 +24616,7 @@
             "isKeeper": false
           },
           {
-            "round": 12,
+            "round": 10,
             "pick": 144,
             "ownerId": "p6",
             "teamName": "Steve",
@@ -24868,7 +24626,7 @@
             "isKeeper": false
           },
           {
-            "round": 12,
+            "round": 10,
             "pick": 143,
             "ownerId": "p9",
             "teamName": "Justin",
@@ -24878,7 +24636,7 @@
             "isKeeper": false
           },
           {
-            "round": 12,
+            "round": 10,
             "pick": 142,
             "ownerId": "p3",
             "teamName": "Ken",
@@ -24888,7 +24646,7 @@
             "isKeeper": false
           },
           {
-            "round": 12,
+            "round": 10,
             "pick": 141,
             "ownerId": "p12",
             "teamName": "Lou",
@@ -24898,7 +24656,7 @@
             "isKeeper": false
           },
           {
-            "round": 12,
+            "round": 10,
             "pick": 140,
             "ownerId": "p5",
             "teamName": "Luke",
@@ -24908,7 +24666,7 @@
             "isKeeper": false
           },
           {
-            "round": 12,
+            "round": 10,
             "pick": 139,
             "ownerId": "p2",
             "teamName": "Brendan",
@@ -24918,7 +24676,7 @@
             "isKeeper": false
           },
           {
-            "round": 12,
+            "round": 10,
             "pick": 138,
             "ownerId": "p7",
             "teamName": "Tim",
@@ -24928,7 +24686,7 @@
             "isKeeper": false
           },
           {
-            "round": 12,
+            "round": 10,
             "pick": 137,
             "ownerId": "p10",
             "teamName": "Lefty",
@@ -24938,7 +24696,7 @@
             "isKeeper": false
           },
           {
-            "round": 12,
+            "round": 10,
             "pick": 136,
             "ownerId": "p11",
             "teamName": "Dave",
@@ -24948,7 +24706,7 @@
             "isKeeper": false
           },
           {
-            "round": 12,
+            "round": 10,
             "pick": 135,
             "ownerId": "p4",
             "teamName": "Ted",
@@ -24958,7 +24716,7 @@
             "isKeeper": false
           },
           {
-            "round": 12,
+            "round": 10,
             "pick": 134,
             "ownerId": "p8",
             "teamName": "Mark",
@@ -24968,7 +24726,7 @@
             "isKeeper": false
           },
           {
-            "round": 12,
+            "round": 10,
             "pick": 133,
             "ownerId": "p1",
             "teamName": "Bryan",
@@ -24978,7 +24736,7 @@
             "isKeeper": false
           },
           {
-            "round": 13,
+            "round": 11,
             "pick": 145,
             "ownerId": "p6",
             "teamName": "Steve",
@@ -24988,7 +24746,7 @@
             "isKeeper": false
           },
           {
-            "round": 13,
+            "round": 11,
             "pick": 146,
             "ownerId": "p9",
             "teamName": "Justin",
@@ -24998,7 +24756,7 @@
             "isKeeper": false
           },
           {
-            "round": 13,
+            "round": 11,
             "pick": 147,
             "ownerId": "p3",
             "teamName": "Ken",
@@ -25008,7 +24766,7 @@
             "isKeeper": false
           },
           {
-            "round": 13,
+            "round": 11,
             "pick": 148,
             "ownerId": "p12",
             "teamName": "Lou",
@@ -25018,7 +24776,7 @@
             "isKeeper": false
           },
           {
-            "round": 13,
+            "round": 11,
             "pick": 149,
             "ownerId": "p5",
             "teamName": "Luke",
@@ -25028,7 +24786,7 @@
             "isKeeper": false
           },
           {
-            "round": 13,
+            "round": 11,
             "pick": 150,
             "ownerId": "p2",
             "teamName": "Brendan",
@@ -25038,7 +24796,7 @@
             "isKeeper": false
           },
           {
-            "round": 13,
+            "round": 11,
             "pick": 151,
             "ownerId": "p7",
             "teamName": "Tim",
@@ -25048,7 +24806,7 @@
             "isKeeper": false
           },
           {
-            "round": 13,
+            "round": 11,
             "pick": 152,
             "ownerId": "p10",
             "teamName": "Lefty",
@@ -25058,7 +24816,7 @@
             "isKeeper": false
           },
           {
-            "round": 13,
+            "round": 11,
             "pick": 153,
             "ownerId": "p11",
             "teamName": "Dave",
@@ -25068,7 +24826,7 @@
             "isKeeper": false
           },
           {
-            "round": 13,
+            "round": 11,
             "pick": 154,
             "ownerId": "p4",
             "teamName": "Ted",
@@ -25078,7 +24836,7 @@
             "isKeeper": false
           },
           {
-            "round": 13,
+            "round": 11,
             "pick": 155,
             "ownerId": "p8",
             "teamName": "Mark",
@@ -25088,7 +24846,7 @@
             "isKeeper": false
           },
           {
-            "round": 13,
+            "round": 11,
             "pick": 156,
             "ownerId": "p1",
             "teamName": "Bryan",
@@ -25098,7 +24856,7 @@
             "isKeeper": false
           },
           {
-            "round": 14,
+            "round": 12,
             "pick": 168,
             "ownerId": "p6",
             "teamName": "Steve",
@@ -25108,7 +24866,7 @@
             "isKeeper": false
           },
           {
-            "round": 14,
+            "round": 12,
             "pick": 167,
             "ownerId": "p9",
             "teamName": "Justin",
@@ -25118,7 +24876,7 @@
             "isKeeper": false
           },
           {
-            "round": 14,
+            "round": 12,
             "pick": 166,
             "ownerId": "p3",
             "teamName": "Ken",
@@ -25128,7 +24886,7 @@
             "isKeeper": false
           },
           {
-            "round": 14,
+            "round": 12,
             "pick": 165,
             "ownerId": "p12",
             "teamName": "Lou",
@@ -25138,7 +24896,7 @@
             "isKeeper": false
           },
           {
-            "round": 14,
+            "round": 12,
             "pick": 164,
             "ownerId": "p5",
             "teamName": "Luke",
@@ -25148,7 +24906,7 @@
             "isKeeper": false
           },
           {
-            "round": 14,
+            "round": 12,
             "pick": 163,
             "ownerId": "p2",
             "teamName": "Brendan",
@@ -25158,7 +24916,7 @@
             "isKeeper": false
           },
           {
-            "round": 14,
+            "round": 12,
             "pick": 162,
             "ownerId": "p7",
             "teamName": "Tim",
@@ -25168,7 +24926,7 @@
             "isKeeper": false
           },
           {
-            "round": 14,
+            "round": 12,
             "pick": 161,
             "ownerId": "p10",
             "teamName": "Lefty",
@@ -25178,7 +24936,7 @@
             "isKeeper": false
           },
           {
-            "round": 14,
+            "round": 12,
             "pick": 160,
             "ownerId": "p11",
             "teamName": "Dave",
@@ -25188,7 +24946,7 @@
             "isKeeper": false
           },
           {
-            "round": 14,
+            "round": 12,
             "pick": 159,
             "ownerId": "p4",
             "teamName": "Ted",
@@ -25198,7 +24956,7 @@
             "isKeeper": false
           },
           {
-            "round": 14,
+            "round": 12,
             "pick": 158,
             "ownerId": "p8",
             "teamName": "Mark",
@@ -25208,7 +24966,7 @@
             "isKeeper": false
           },
           {
-            "round": 14,
+            "round": 12,
             "pick": 157,
             "ownerId": "p1",
             "teamName": "Bryan",
@@ -25218,7 +24976,7 @@
             "isKeeper": false
           },
           {
-            "round": 15,
+            "round": 13,
             "pick": 169,
             "ownerId": "p6",
             "teamName": "Steve",
@@ -25228,7 +24986,7 @@
             "isKeeper": false
           },
           {
-            "round": 15,
+            "round": 13,
             "pick": 170,
             "ownerId": "p9",
             "teamName": "Justin",
@@ -25238,7 +24996,7 @@
             "isKeeper": false
           },
           {
-            "round": 15,
+            "round": 13,
             "pick": 171,
             "ownerId": "p3",
             "teamName": "Ken",
@@ -25248,7 +25006,7 @@
             "isKeeper": false
           },
           {
-            "round": 15,
+            "round": 13,
             "pick": 172,
             "ownerId": "p12",
             "teamName": "Lou",
@@ -25258,7 +25016,7 @@
             "isKeeper": false
           },
           {
-            "round": 15,
+            "round": 13,
             "pick": 173,
             "ownerId": "p5",
             "teamName": "Luke",
@@ -25268,7 +25026,7 @@
             "isKeeper": false
           },
           {
-            "round": 15,
+            "round": 13,
             "pick": 174,
             "ownerId": "p2",
             "teamName": "Brendan",
@@ -25278,7 +25036,7 @@
             "isKeeper": false
           },
           {
-            "round": 15,
+            "round": 13,
             "pick": 175,
             "ownerId": "p7",
             "teamName": "Tim",
@@ -25288,7 +25046,7 @@
             "isKeeper": false
           },
           {
-            "round": 15,
+            "round": 13,
             "pick": 176,
             "ownerId": "p10",
             "teamName": "Lefty",
@@ -25298,7 +25056,7 @@
             "isKeeper": false
           },
           {
-            "round": 15,
+            "round": 13,
             "pick": 177,
             "ownerId": "p11",
             "teamName": "Dave",
@@ -25308,7 +25066,7 @@
             "isKeeper": false
           },
           {
-            "round": 15,
+            "round": 13,
             "pick": 178,
             "ownerId": "p4",
             "teamName": "Ted",
@@ -25318,7 +25076,7 @@
             "isKeeper": false
           },
           {
-            "round": 15,
+            "round": 13,
             "pick": 179,
             "ownerId": "p8",
             "teamName": "Mark",
@@ -25328,7 +25086,7 @@
             "isKeeper": false
           },
           {
-            "round": 15,
+            "round": 13,
             "pick": 180,
             "ownerId": "p1",
             "teamName": "Bryan",
@@ -25338,7 +25096,7 @@
             "isKeeper": false
           },
           {
-            "round": 16,
+            "round": 14,
             "pick": 192,
             "ownerId": "p6",
             "teamName": "Steve",
@@ -25348,7 +25106,7 @@
             "isKeeper": false
           },
           {
-            "round": 16,
+            "round": 14,
             "pick": 191,
             "ownerId": "p9",
             "teamName": "Justin",
@@ -25358,7 +25116,7 @@
             "isKeeper": false
           },
           {
-            "round": 16,
+            "round": 14,
             "pick": 190,
             "ownerId": "p3",
             "teamName": "Ken",
@@ -25368,7 +25126,7 @@
             "isKeeper": false
           },
           {
-            "round": 16,
+            "round": 14,
             "pick": 189,
             "ownerId": "p12",
             "teamName": "Lou",
@@ -25378,7 +25136,7 @@
             "isKeeper": false
           },
           {
-            "round": 16,
+            "round": 14,
             "pick": 188,
             "ownerId": "p5",
             "teamName": "Luke",
@@ -25388,7 +25146,7 @@
             "isKeeper": false
           },
           {
-            "round": 16,
+            "round": 14,
             "pick": 187,
             "ownerId": "p2",
             "teamName": "Brendan",
@@ -25398,7 +25156,7 @@
             "isKeeper": false
           },
           {
-            "round": 16,
+            "round": 14,
             "pick": 186,
             "ownerId": "p7",
             "teamName": "Tim",
@@ -25408,7 +25166,7 @@
             "isKeeper": false
           },
           {
-            "round": 16,
+            "round": 14,
             "pick": 185,
             "ownerId": "p10",
             "teamName": "Lefty",
@@ -25418,7 +25176,7 @@
             "isKeeper": false
           },
           {
-            "round": 16,
+            "round": 14,
             "pick": 184,
             "ownerId": "p11",
             "teamName": "Dave",
@@ -25428,7 +25186,7 @@
             "isKeeper": false
           },
           {
-            "round": 16,
+            "round": 14,
             "pick": 183,
             "ownerId": "p4",
             "teamName": "Ted",
@@ -25438,7 +25196,7 @@
             "isKeeper": false
           },
           {
-            "round": 16,
+            "round": 14,
             "pick": 182,
             "ownerId": "p8",
             "teamName": "Mark",
@@ -25448,7 +25206,7 @@
             "isKeeper": false
           },
           {
-            "round": 16,
+            "round": 14,
             "pick": 181,
             "ownerId": "p1",
             "teamName": "Bryan",
@@ -26869,253 +26627,11 @@
           11,
           12,
           13,
-          14,
-          15,
-          16
+          14
         ],
         "picks": [
           {
             "round": 1,
-            "pick": 1,
-            "ownerId": "p6",
-            "teamName": "Steve",
-            "playerName": "A.J. Green",
-            "position": "WR",
-            "nflTeam": null,
-            "isKeeper": false
-          },
-          {
-            "round": 1,
-            "pick": 2,
-            "ownerId": "p12",
-            "teamName": "Lou",
-            "playerName": "Antonio Brown",
-            "position": "WR",
-            "nflTeam": null,
-            "isKeeper": false
-          },
-          {
-            "round": 1,
-            "pick": 3,
-            "ownerId": "p2",
-            "teamName": "Brendan",
-            "playerName": "David Johnson",
-            "position": "RB",
-            "nflTeam": null,
-            "isKeeper": false
-          },
-          {
-            "round": 1,
-            "pick": 4,
-            "ownerId": "p11",
-            "teamName": "Dave",
-            "playerName": "Joe Mixon",
-            "position": "RB",
-            "nflTeam": null,
-            "isKeeper": false
-          },
-          {
-            "round": 1,
-            "pick": 5,
-            "ownerId": "p3",
-            "teamName": "Ken",
-            "playerName": "Melvin Gordon",
-            "position": "RB",
-            "nflTeam": null,
-            "isKeeper": false
-          },
-          {
-            "round": 1,
-            "pick": 6,
-            "ownerId": "p7",
-            "teamName": "Tim",
-            "playerName": "Le'Veon Bell",
-            "position": "RB",
-            "nflTeam": null,
-            "isKeeper": false
-          },
-          {
-            "round": 1,
-            "pick": 7,
-            "ownerId": "p8",
-            "teamName": "Mark",
-            "playerName": "Ezekiel Elliott",
-            "position": "RB",
-            "nflTeam": null,
-            "isKeeper": false
-          },
-          {
-            "round": 1,
-            "pick": 8,
-            "ownerId": "p5",
-            "teamName": "Luke",
-            "playerName": "Devonta Freeman",
-            "position": "RB",
-            "nflTeam": null,
-            "isKeeper": false
-          },
-          {
-            "round": 1,
-            "pick": 9,
-            "ownerId": "p10",
-            "teamName": "Lefty",
-            "playerName": "Keenan Allen",
-            "position": "WR",
-            "nflTeam": null,
-            "isKeeper": false
-          },
-          {
-            "round": 1,
-            "pick": 10,
-            "ownerId": "p1",
-            "teamName": "Bryan",
-            "playerName": "Alvin Kamara",
-            "position": "RB",
-            "nflTeam": null,
-            "isKeeper": false
-          },
-          {
-            "round": 1,
-            "pick": 11,
-            "ownerId": "p9",
-            "teamName": "Justin",
-            "playerName": "Leonard Fournette",
-            "position": "RB",
-            "nflTeam": null,
-            "isKeeper": false
-          },
-          {
-            "round": 1,
-            "pick": 12,
-            "ownerId": "p4",
-            "teamName": "Ted",
-            "playerName": "Todd Gurley",
-            "position": "RB",
-            "nflTeam": null,
-            "isKeeper": false
-          },
-          {
-            "round": 2,
-            "pick": 13,
-            "ownerId": "p6",
-            "teamName": "Steve",
-            "playerName": "Jimmy Graham",
-            "position": "TE",
-            "nflTeam": null,
-            "isKeeper": false
-          },
-          {
-            "round": 2,
-            "pick": 14,
-            "ownerId": "p12",
-            "teamName": "Lou",
-            "playerName": "JuJu Smith-Schuster",
-            "position": "WR",
-            "nflTeam": null,
-            "isKeeper": false
-          },
-          {
-            "round": 2,
-            "pick": 15,
-            "ownerId": "p2",
-            "teamName": "Brendan",
-            "playerName": "Julio Jones",
-            "position": "WR",
-            "nflTeam": null,
-            "isKeeper": false
-          },
-          {
-            "round": 2,
-            "pick": 16,
-            "ownerId": "p11",
-            "teamName": "Dave",
-            "playerName": "Lamar Miller",
-            "position": "RB",
-            "nflTeam": null,
-            "isKeeper": false
-          },
-          {
-            "round": 2,
-            "pick": 17,
-            "ownerId": "p3",
-            "teamName": "Ken",
-            "playerName": "Carlos Hyde",
-            "position": "RB",
-            "nflTeam": null,
-            "isKeeper": false
-          },
-          {
-            "round": 2,
-            "pick": 18,
-            "ownerId": "p7",
-            "teamName": "Tim",
-            "playerName": "Derrick Henry",
-            "position": "RB",
-            "nflTeam": null,
-            "isKeeper": false
-          },
-          {
-            "round": 2,
-            "pick": 19,
-            "ownerId": "p8",
-            "teamName": "Mark",
-            "playerName": "Deshaun Watson",
-            "position": "QB",
-            "nflTeam": null,
-            "isKeeper": false
-          },
-          {
-            "round": 2,
-            "pick": 20,
-            "ownerId": "p5",
-            "teamName": "Luke",
-            "playerName": "Larry Fitzgerald",
-            "position": "WR",
-            "nflTeam": null,
-            "isKeeper": false
-          },
-          {
-            "round": 2,
-            "pick": 21,
-            "ownerId": "p10",
-            "teamName": "Lefty",
-            "playerName": "Christian McCaffrey",
-            "position": "RB",
-            "nflTeam": null,
-            "isKeeper": false
-          },
-          {
-            "round": 2,
-            "pick": 22,
-            "ownerId": "p1",
-            "teamName": "Bryan",
-            "playerName": "Kareem Hunt",
-            "position": "RB",
-            "nflTeam": null,
-            "isKeeper": false
-          },
-          {
-            "round": 2,
-            "pick": 23,
-            "ownerId": "p9",
-            "teamName": "Justin",
-            "playerName": "Rob Gronkowski",
-            "position": "TE",
-            "nflTeam": null,
-            "isKeeper": false
-          },
-          {
-            "round": 2,
-            "pick": 24,
-            "ownerId": "p4",
-            "teamName": "Ted",
-            "playerName": "Davante Adams",
-            "position": "WR",
-            "nflTeam": null,
-            "isKeeper": false
-          },
-          {
-            "round": 3,
             "pick": 25,
             "ownerId": "p6",
             "teamName": "Steve",
@@ -27125,7 +26641,7 @@
             "isKeeper": false
           },
           {
-            "round": 3,
+            "round": 1,
             "pick": 26,
             "ownerId": "p12",
             "teamName": "Lou",
@@ -27135,7 +26651,7 @@
             "isKeeper": false
           },
           {
-            "round": 3,
+            "round": 1,
             "pick": 27,
             "ownerId": "p2",
             "teamName": "Brendan",
@@ -27145,7 +26661,7 @@
             "isKeeper": false
           },
           {
-            "round": 3,
+            "round": 1,
             "pick": 28,
             "ownerId": "p11",
             "teamName": "Dave",
@@ -27155,7 +26671,7 @@
             "isKeeper": false
           },
           {
-            "round": 3,
+            "round": 1,
             "pick": 29,
             "ownerId": "p3",
             "teamName": "Ken",
@@ -27165,7 +26681,7 @@
             "isKeeper": false
           },
           {
-            "round": 3,
+            "round": 1,
             "pick": 30,
             "ownerId": "p7",
             "teamName": "Tim",
@@ -27175,7 +26691,7 @@
             "isKeeper": false
           },
           {
-            "round": 3,
+            "round": 1,
             "pick": 31,
             "ownerId": "p8",
             "teamName": "Mark",
@@ -27185,7 +26701,7 @@
             "isKeeper": false
           },
           {
-            "round": 3,
+            "round": 1,
             "pick": 32,
             "ownerId": "p5",
             "teamName": "Luke",
@@ -27195,7 +26711,7 @@
             "isKeeper": false
           },
           {
-            "round": 3,
+            "round": 1,
             "pick": 33,
             "ownerId": "p10",
             "teamName": "Lefty",
@@ -27205,7 +26721,7 @@
             "isKeeper": false
           },
           {
-            "round": 3,
+            "round": 1,
             "pick": 34,
             "ownerId": "p1",
             "teamName": "Bryan",
@@ -27215,7 +26731,7 @@
             "isKeeper": false
           },
           {
-            "round": 3,
+            "round": 1,
             "pick": 35,
             "ownerId": "p9",
             "teamName": "Justin",
@@ -27225,7 +26741,7 @@
             "isKeeper": false
           },
           {
-            "round": 3,
+            "round": 1,
             "pick": 36,
             "ownerId": "p4",
             "teamName": "Ted",
@@ -27235,7 +26751,7 @@
             "isKeeper": false
           },
           {
-            "round": 4,
+            "round": 2,
             "pick": 48,
             "ownerId": "p6",
             "teamName": "Steve",
@@ -27245,7 +26761,7 @@
             "isKeeper": false
           },
           {
-            "round": 4,
+            "round": 2,
             "pick": 47,
             "ownerId": "p12",
             "teamName": "Lou",
@@ -27255,7 +26771,7 @@
             "isKeeper": false
           },
           {
-            "round": 4,
+            "round": 2,
             "pick": 46,
             "ownerId": "p2",
             "teamName": "Brendan",
@@ -27265,7 +26781,7 @@
             "isKeeper": false
           },
           {
-            "round": 4,
+            "round": 2,
             "pick": 45,
             "ownerId": "p11",
             "teamName": "Dave",
@@ -27275,7 +26791,7 @@
             "isKeeper": false
           },
           {
-            "round": 4,
+            "round": 2,
             "pick": 44,
             "ownerId": "p3",
             "teamName": "Ken",
@@ -27285,7 +26801,7 @@
             "isKeeper": false
           },
           {
-            "round": 4,
+            "round": 2,
             "pick": 43,
             "ownerId": "p7",
             "teamName": "Tim",
@@ -27295,7 +26811,7 @@
             "isKeeper": false
           },
           {
-            "round": 4,
+            "round": 2,
             "pick": 42,
             "ownerId": "p8",
             "teamName": "Mark",
@@ -27305,7 +26821,7 @@
             "isKeeper": false
           },
           {
-            "round": 4,
+            "round": 2,
             "pick": 41,
             "ownerId": "p5",
             "teamName": "Luke",
@@ -27315,7 +26831,7 @@
             "isKeeper": false
           },
           {
-            "round": 4,
+            "round": 2,
             "pick": 40,
             "ownerId": "p10",
             "teamName": "Lefty",
@@ -27325,7 +26841,7 @@
             "isKeeper": false
           },
           {
-            "round": 4,
+            "round": 2,
             "pick": 39,
             "ownerId": "p1",
             "teamName": "Bryan",
@@ -27335,7 +26851,7 @@
             "isKeeper": false
           },
           {
-            "round": 4,
+            "round": 2,
             "pick": 38,
             "ownerId": "p9",
             "teamName": "Justin",
@@ -27345,7 +26861,7 @@
             "isKeeper": false
           },
           {
-            "round": 4,
+            "round": 2,
             "pick": 37,
             "ownerId": "p4",
             "teamName": "Ted",
@@ -27355,7 +26871,7 @@
             "isKeeper": false
           },
           {
-            "round": 5,
+            "round": 3,
             "pick": 49,
             "ownerId": "p6",
             "teamName": "Steve",
@@ -27365,7 +26881,7 @@
             "isKeeper": false
           },
           {
-            "round": 5,
+            "round": 3,
             "pick": 50,
             "ownerId": "p12",
             "teamName": "Lou",
@@ -27375,7 +26891,7 @@
             "isKeeper": false
           },
           {
-            "round": 5,
+            "round": 3,
             "pick": 51,
             "ownerId": "p2",
             "teamName": "Brendan",
@@ -27385,7 +26901,7 @@
             "isKeeper": false
           },
           {
-            "round": 5,
+            "round": 3,
             "pick": 52,
             "ownerId": "p11",
             "teamName": "Dave",
@@ -27395,7 +26911,7 @@
             "isKeeper": false
           },
           {
-            "round": 5,
+            "round": 3,
             "pick": 53,
             "ownerId": "p3",
             "teamName": "Ken",
@@ -27405,7 +26921,7 @@
             "isKeeper": false
           },
           {
-            "round": 5,
+            "round": 3,
             "pick": 54,
             "ownerId": "p7",
             "teamName": "Tim",
@@ -27415,7 +26931,7 @@
             "isKeeper": false
           },
           {
-            "round": 5,
+            "round": 3,
             "pick": 55,
             "ownerId": "p8",
             "teamName": "Mark",
@@ -27425,7 +26941,7 @@
             "isKeeper": false
           },
           {
-            "round": 5,
+            "round": 3,
             "pick": 56,
             "ownerId": "p5",
             "teamName": "Luke",
@@ -27435,7 +26951,7 @@
             "isKeeper": false
           },
           {
-            "round": 5,
+            "round": 3,
             "pick": 57,
             "ownerId": "p10",
             "teamName": "Lefty",
@@ -27445,7 +26961,7 @@
             "isKeeper": false
           },
           {
-            "round": 5,
+            "round": 3,
             "pick": 58,
             "ownerId": "p1",
             "teamName": "Bryan",
@@ -27455,7 +26971,7 @@
             "isKeeper": false
           },
           {
-            "round": 5,
+            "round": 3,
             "pick": 59,
             "ownerId": "p9",
             "teamName": "Justin",
@@ -27465,7 +26981,7 @@
             "isKeeper": false
           },
           {
-            "round": 5,
+            "round": 3,
             "pick": 60,
             "ownerId": "p4",
             "teamName": "Ted",
@@ -27475,7 +26991,7 @@
             "isKeeper": false
           },
           {
-            "round": 6,
+            "round": 4,
             "pick": 72,
             "ownerId": "p6",
             "teamName": "Steve",
@@ -27485,7 +27001,7 @@
             "isKeeper": false
           },
           {
-            "round": 6,
+            "round": 4,
             "pick": 71,
             "ownerId": "p12",
             "teamName": "Lou",
@@ -27495,7 +27011,7 @@
             "isKeeper": false
           },
           {
-            "round": 6,
+            "round": 4,
             "pick": 70,
             "ownerId": "p2",
             "teamName": "Brendan",
@@ -27505,7 +27021,7 @@
             "isKeeper": false
           },
           {
-            "round": 6,
+            "round": 4,
             "pick": 69,
             "ownerId": "p11",
             "teamName": "Dave",
@@ -27515,7 +27031,7 @@
             "isKeeper": false
           },
           {
-            "round": 6,
+            "round": 4,
             "pick": 68,
             "ownerId": "p3",
             "teamName": "Ken",
@@ -27525,7 +27041,7 @@
             "isKeeper": false
           },
           {
-            "round": 6,
+            "round": 4,
             "pick": 67,
             "ownerId": "p7",
             "teamName": "Tim",
@@ -27535,7 +27051,7 @@
             "isKeeper": false
           },
           {
-            "round": 6,
+            "round": 4,
             "pick": 66,
             "ownerId": "p8",
             "teamName": "Mark",
@@ -27545,7 +27061,7 @@
             "isKeeper": false
           },
           {
-            "round": 6,
+            "round": 4,
             "pick": 65,
             "ownerId": "p5",
             "teamName": "Luke",
@@ -27555,7 +27071,7 @@
             "isKeeper": false
           },
           {
-            "round": 6,
+            "round": 4,
             "pick": 64,
             "ownerId": "p10",
             "teamName": "Lefty",
@@ -27565,7 +27081,7 @@
             "isKeeper": false
           },
           {
-            "round": 6,
+            "round": 4,
             "pick": 63,
             "ownerId": "p1",
             "teamName": "Bryan",
@@ -27575,7 +27091,7 @@
             "isKeeper": false
           },
           {
-            "round": 6,
+            "round": 4,
             "pick": 62,
             "ownerId": "p9",
             "teamName": "Justin",
@@ -27585,7 +27101,7 @@
             "isKeeper": false
           },
           {
-            "round": 6,
+            "round": 4,
             "pick": 61,
             "ownerId": "p4",
             "teamName": "Ted",
@@ -27595,7 +27111,7 @@
             "isKeeper": false
           },
           {
-            "round": 7,
+            "round": 5,
             "pick": 73,
             "ownerId": "p6",
             "teamName": "Steve",
@@ -27605,7 +27121,7 @@
             "isKeeper": false
           },
           {
-            "round": 7,
+            "round": 5,
             "pick": 74,
             "ownerId": "p12",
             "teamName": "Lou",
@@ -27615,7 +27131,7 @@
             "isKeeper": false
           },
           {
-            "round": 7,
+            "round": 5,
             "pick": 75,
             "ownerId": "p2",
             "teamName": "Brendan",
@@ -27625,7 +27141,7 @@
             "isKeeper": false
           },
           {
-            "round": 7,
+            "round": 5,
             "pick": 76,
             "ownerId": "p11",
             "teamName": "Dave",
@@ -27635,7 +27151,7 @@
             "isKeeper": false
           },
           {
-            "round": 7,
+            "round": 5,
             "pick": 77,
             "ownerId": "p3",
             "teamName": "Ken",
@@ -27645,7 +27161,7 @@
             "isKeeper": false
           },
           {
-            "round": 7,
+            "round": 5,
             "pick": 78,
             "ownerId": "p7",
             "teamName": "Tim",
@@ -27655,7 +27171,7 @@
             "isKeeper": false
           },
           {
-            "round": 7,
+            "round": 5,
             "pick": 79,
             "ownerId": "p8",
             "teamName": "Mark",
@@ -27665,7 +27181,7 @@
             "isKeeper": false
           },
           {
-            "round": 7,
+            "round": 5,
             "pick": 80,
             "ownerId": "p5",
             "teamName": "Luke",
@@ -27675,7 +27191,7 @@
             "isKeeper": false
           },
           {
-            "round": 7,
+            "round": 5,
             "pick": 81,
             "ownerId": "p10",
             "teamName": "Lefty",
@@ -27685,7 +27201,7 @@
             "isKeeper": false
           },
           {
-            "round": 7,
+            "round": 5,
             "pick": 82,
             "ownerId": "p1",
             "teamName": "Bryan",
@@ -27695,7 +27211,7 @@
             "isKeeper": false
           },
           {
-            "round": 7,
+            "round": 5,
             "pick": 83,
             "ownerId": "p9",
             "teamName": "Justin",
@@ -27705,7 +27221,7 @@
             "isKeeper": false
           },
           {
-            "round": 7,
+            "round": 5,
             "pick": 84,
             "ownerId": "p4",
             "teamName": "Ted",
@@ -27715,7 +27231,7 @@
             "isKeeper": false
           },
           {
-            "round": 8,
+            "round": 6,
             "pick": 96,
             "ownerId": "p6",
             "teamName": "Steve",
@@ -27725,7 +27241,7 @@
             "isKeeper": false
           },
           {
-            "round": 8,
+            "round": 6,
             "pick": 95,
             "ownerId": "p12",
             "teamName": "Lou",
@@ -27735,7 +27251,7 @@
             "isKeeper": false
           },
           {
-            "round": 8,
+            "round": 6,
             "pick": 94,
             "ownerId": "p2",
             "teamName": "Brendan",
@@ -27745,7 +27261,7 @@
             "isKeeper": false
           },
           {
-            "round": 8,
+            "round": 6,
             "pick": 93,
             "ownerId": "p11",
             "teamName": "Dave",
@@ -27755,7 +27271,7 @@
             "isKeeper": false
           },
           {
-            "round": 8,
+            "round": 6,
             "pick": 92,
             "ownerId": "p3",
             "teamName": "Ken",
@@ -27765,7 +27281,7 @@
             "isKeeper": false
           },
           {
-            "round": 8,
+            "round": 6,
             "pick": 91,
             "ownerId": "p7",
             "teamName": "Tim",
@@ -27775,7 +27291,7 @@
             "isKeeper": false
           },
           {
-            "round": 8,
+            "round": 6,
             "pick": 90,
             "ownerId": "p8",
             "teamName": "Mark",
@@ -27785,7 +27301,7 @@
             "isKeeper": false
           },
           {
-            "round": 8,
+            "round": 6,
             "pick": 89,
             "ownerId": "p5",
             "teamName": "Luke",
@@ -27795,7 +27311,7 @@
             "isKeeper": false
           },
           {
-            "round": 8,
+            "round": 6,
             "pick": 88,
             "ownerId": "p10",
             "teamName": "Lefty",
@@ -27805,7 +27321,7 @@
             "isKeeper": false
           },
           {
-            "round": 8,
+            "round": 6,
             "pick": 87,
             "ownerId": "p1",
             "teamName": "Bryan",
@@ -27815,7 +27331,7 @@
             "isKeeper": false
           },
           {
-            "round": 8,
+            "round": 6,
             "pick": 86,
             "ownerId": "p9",
             "teamName": "Justin",
@@ -27825,7 +27341,7 @@
             "isKeeper": false
           },
           {
-            "round": 8,
+            "round": 6,
             "pick": 85,
             "ownerId": "p4",
             "teamName": "Ted",
@@ -27835,7 +27351,7 @@
             "isKeeper": false
           },
           {
-            "round": 9,
+            "round": 7,
             "pick": 97,
             "ownerId": "p6",
             "teamName": "Steve",
@@ -27845,7 +27361,7 @@
             "isKeeper": false
           },
           {
-            "round": 9,
+            "round": 7,
             "pick": 98,
             "ownerId": "p12",
             "teamName": "Lou",
@@ -27855,7 +27371,7 @@
             "isKeeper": false
           },
           {
-            "round": 9,
+            "round": 7,
             "pick": 99,
             "ownerId": "p2",
             "teamName": "Brendan",
@@ -27865,7 +27381,7 @@
             "isKeeper": false
           },
           {
-            "round": 9,
+            "round": 7,
             "pick": 100,
             "ownerId": "p11",
             "teamName": "Dave",
@@ -27875,7 +27391,7 @@
             "isKeeper": false
           },
           {
-            "round": 9,
+            "round": 7,
             "pick": 101,
             "ownerId": "p3",
             "teamName": "Ken",
@@ -27885,7 +27401,7 @@
             "isKeeper": false
           },
           {
-            "round": 9,
+            "round": 7,
             "pick": 102,
             "ownerId": "p7",
             "teamName": "Tim",
@@ -27895,7 +27411,7 @@
             "isKeeper": false
           },
           {
-            "round": 9,
+            "round": 7,
             "pick": 103,
             "ownerId": "p8",
             "teamName": "Mark",
@@ -27905,7 +27421,7 @@
             "isKeeper": false
           },
           {
-            "round": 9,
+            "round": 7,
             "pick": 104,
             "ownerId": "p5",
             "teamName": "Luke",
@@ -27915,7 +27431,7 @@
             "isKeeper": false
           },
           {
-            "round": 9,
+            "round": 7,
             "pick": 105,
             "ownerId": "p10",
             "teamName": "Lefty",
@@ -27925,7 +27441,7 @@
             "isKeeper": false
           },
           {
-            "round": 9,
+            "round": 7,
             "pick": 106,
             "ownerId": "p1",
             "teamName": "Bryan",
@@ -27935,7 +27451,7 @@
             "isKeeper": false
           },
           {
-            "round": 9,
+            "round": 7,
             "pick": 107,
             "ownerId": "p9",
             "teamName": "Justin",
@@ -27945,7 +27461,7 @@
             "isKeeper": false
           },
           {
-            "round": 9,
+            "round": 7,
             "pick": 108,
             "ownerId": "p4",
             "teamName": "Ted",
@@ -27955,7 +27471,7 @@
             "isKeeper": false
           },
           {
-            "round": 10,
+            "round": 8,
             "pick": 120,
             "ownerId": "p6",
             "teamName": "Steve",
@@ -27965,7 +27481,7 @@
             "isKeeper": false
           },
           {
-            "round": 10,
+            "round": 8,
             "pick": 119,
             "ownerId": "p12",
             "teamName": "Lou",
@@ -27975,7 +27491,7 @@
             "isKeeper": false
           },
           {
-            "round": 10,
+            "round": 8,
             "pick": 118,
             "ownerId": "p2",
             "teamName": "Brendan",
@@ -27985,7 +27501,7 @@
             "isKeeper": false
           },
           {
-            "round": 10,
+            "round": 8,
             "pick": 117,
             "ownerId": "p11",
             "teamName": "Dave",
@@ -27995,7 +27511,7 @@
             "isKeeper": false
           },
           {
-            "round": 10,
+            "round": 8,
             "pick": 116,
             "ownerId": "p3",
             "teamName": "Ken",
@@ -28005,7 +27521,7 @@
             "isKeeper": false
           },
           {
-            "round": 10,
+            "round": 8,
             "pick": 115,
             "ownerId": "p7",
             "teamName": "Tim",
@@ -28015,7 +27531,7 @@
             "isKeeper": false
           },
           {
-            "round": 10,
+            "round": 8,
             "pick": 114,
             "ownerId": "p8",
             "teamName": "Mark",
@@ -28025,7 +27541,7 @@
             "isKeeper": false
           },
           {
-            "round": 10,
+            "round": 8,
             "pick": 113,
             "ownerId": "p5",
             "teamName": "Luke",
@@ -28035,7 +27551,7 @@
             "isKeeper": false
           },
           {
-            "round": 10,
+            "round": 8,
             "pick": 112,
             "ownerId": "p10",
             "teamName": "Lefty",
@@ -28045,7 +27561,7 @@
             "isKeeper": false
           },
           {
-            "round": 10,
+            "round": 8,
             "pick": 111,
             "ownerId": "p1",
             "teamName": "Bryan",
@@ -28055,7 +27571,7 @@
             "isKeeper": false
           },
           {
-            "round": 10,
+            "round": 8,
             "pick": 110,
             "ownerId": "p9",
             "teamName": "Justin",
@@ -28065,7 +27581,7 @@
             "isKeeper": false
           },
           {
-            "round": 10,
+            "round": 8,
             "pick": 109,
             "ownerId": "p4",
             "teamName": "Ted",
@@ -28075,7 +27591,7 @@
             "isKeeper": false
           },
           {
-            "round": 11,
+            "round": 9,
             "pick": 121,
             "ownerId": "p6",
             "teamName": "Steve",
@@ -28085,7 +27601,7 @@
             "isKeeper": false
           },
           {
-            "round": 11,
+            "round": 9,
             "pick": 122,
             "ownerId": "p12",
             "teamName": "Lou",
@@ -28095,7 +27611,7 @@
             "isKeeper": false
           },
           {
-            "round": 11,
+            "round": 9,
             "pick": 123,
             "ownerId": "p2",
             "teamName": "Brendan",
@@ -28105,7 +27621,7 @@
             "isKeeper": false
           },
           {
-            "round": 11,
+            "round": 9,
             "pick": 124,
             "ownerId": "p11",
             "teamName": "Dave",
@@ -28115,7 +27631,7 @@
             "isKeeper": false
           },
           {
-            "round": 11,
+            "round": 9,
             "pick": 125,
             "ownerId": "p3",
             "teamName": "Ken",
@@ -28125,7 +27641,7 @@
             "isKeeper": false
           },
           {
-            "round": 11,
+            "round": 9,
             "pick": 126,
             "ownerId": "p7",
             "teamName": "Tim",
@@ -28135,7 +27651,7 @@
             "isKeeper": false
           },
           {
-            "round": 11,
+            "round": 9,
             "pick": 127,
             "ownerId": "p8",
             "teamName": "Mark",
@@ -28145,7 +27661,7 @@
             "isKeeper": false
           },
           {
-            "round": 11,
+            "round": 9,
             "pick": 128,
             "ownerId": "p5",
             "teamName": "Luke",
@@ -28155,7 +27671,7 @@
             "isKeeper": false
           },
           {
-            "round": 11,
+            "round": 9,
             "pick": 129,
             "ownerId": "p10",
             "teamName": "Lefty",
@@ -28165,7 +27681,7 @@
             "isKeeper": false
           },
           {
-            "round": 11,
+            "round": 9,
             "pick": 130,
             "ownerId": "p1",
             "teamName": "Bryan",
@@ -28175,7 +27691,7 @@
             "isKeeper": false
           },
           {
-            "round": 11,
+            "round": 9,
             "pick": 131,
             "ownerId": "p9",
             "teamName": "Justin",
@@ -28185,7 +27701,7 @@
             "isKeeper": false
           },
           {
-            "round": 11,
+            "round": 9,
             "pick": 132,
             "ownerId": "p4",
             "teamName": "Ted",
@@ -28195,7 +27711,7 @@
             "isKeeper": false
           },
           {
-            "round": 12,
+            "round": 10,
             "pick": 144,
             "ownerId": "p6",
             "teamName": "Steve",
@@ -28205,7 +27721,7 @@
             "isKeeper": false
           },
           {
-            "round": 12,
+            "round": 10,
             "pick": 143,
             "ownerId": "p12",
             "teamName": "Lou",
@@ -28215,7 +27731,7 @@
             "isKeeper": false
           },
           {
-            "round": 12,
+            "round": 10,
             "pick": 142,
             "ownerId": "p2",
             "teamName": "Brendan",
@@ -28225,7 +27741,7 @@
             "isKeeper": false
           },
           {
-            "round": 12,
+            "round": 10,
             "pick": 141,
             "ownerId": "p11",
             "teamName": "Dave",
@@ -28235,7 +27751,7 @@
             "isKeeper": false
           },
           {
-            "round": 12,
+            "round": 10,
             "pick": 140,
             "ownerId": "p3",
             "teamName": "Ken",
@@ -28245,7 +27761,7 @@
             "isKeeper": false
           },
           {
-            "round": 12,
+            "round": 10,
             "pick": 139,
             "ownerId": "p7",
             "teamName": "Tim",
@@ -28255,7 +27771,7 @@
             "isKeeper": false
           },
           {
-            "round": 12,
+            "round": 10,
             "pick": 138,
             "ownerId": "p8",
             "teamName": "Mark",
@@ -28265,7 +27781,7 @@
             "isKeeper": false
           },
           {
-            "round": 12,
+            "round": 10,
             "pick": 137,
             "ownerId": "p5",
             "teamName": "Luke",
@@ -28275,7 +27791,7 @@
             "isKeeper": false
           },
           {
-            "round": 12,
+            "round": 10,
             "pick": 136,
             "ownerId": "p10",
             "teamName": "Lefty",
@@ -28285,7 +27801,7 @@
             "isKeeper": false
           },
           {
-            "round": 12,
+            "round": 10,
             "pick": 135,
             "ownerId": "p1",
             "teamName": "Bryan",
@@ -28295,7 +27811,7 @@
             "isKeeper": false
           },
           {
-            "round": 12,
+            "round": 10,
             "pick": 134,
             "ownerId": "p9",
             "teamName": "Justin",
@@ -28305,7 +27821,7 @@
             "isKeeper": false
           },
           {
-            "round": 12,
+            "round": 10,
             "pick": 133,
             "ownerId": "p4",
             "teamName": "Ted",
@@ -28315,7 +27831,7 @@
             "isKeeper": false
           },
           {
-            "round": 13,
+            "round": 11,
             "pick": 145,
             "ownerId": "p6",
             "teamName": "Steve",
@@ -28325,7 +27841,7 @@
             "isKeeper": false
           },
           {
-            "round": 13,
+            "round": 11,
             "pick": 146,
             "ownerId": "p12",
             "teamName": "Lou",
@@ -28335,7 +27851,7 @@
             "isKeeper": false
           },
           {
-            "round": 13,
+            "round": 11,
             "pick": 147,
             "ownerId": "p2",
             "teamName": "Brendan",
@@ -28345,7 +27861,7 @@
             "isKeeper": false
           },
           {
-            "round": 13,
+            "round": 11,
             "pick": 148,
             "ownerId": "p11",
             "teamName": "Dave",
@@ -28355,7 +27871,7 @@
             "isKeeper": false
           },
           {
-            "round": 13,
+            "round": 11,
             "pick": 149,
             "ownerId": "p3",
             "teamName": "Ken",
@@ -28365,7 +27881,7 @@
             "isKeeper": false
           },
           {
-            "round": 13,
+            "round": 11,
             "pick": 150,
             "ownerId": "p7",
             "teamName": "Tim",
@@ -28375,7 +27891,7 @@
             "isKeeper": false
           },
           {
-            "round": 13,
+            "round": 11,
             "pick": 151,
             "ownerId": "p8",
             "teamName": "Mark",
@@ -28385,7 +27901,7 @@
             "isKeeper": false
           },
           {
-            "round": 13,
+            "round": 11,
             "pick": 152,
             "ownerId": "p5",
             "teamName": "Luke",
@@ -28395,7 +27911,7 @@
             "isKeeper": false
           },
           {
-            "round": 13,
+            "round": 11,
             "pick": 153,
             "ownerId": "p10",
             "teamName": "Lefty",
@@ -28405,7 +27921,7 @@
             "isKeeper": false
           },
           {
-            "round": 13,
+            "round": 11,
             "pick": 154,
             "ownerId": "p1",
             "teamName": "Bryan",
@@ -28415,7 +27931,7 @@
             "isKeeper": false
           },
           {
-            "round": 13,
+            "round": 11,
             "pick": 155,
             "ownerId": "p9",
             "teamName": "Justin",
@@ -28425,7 +27941,7 @@
             "isKeeper": false
           },
           {
-            "round": 13,
+            "round": 11,
             "pick": 156,
             "ownerId": "p4",
             "teamName": "Ted",
@@ -28435,7 +27951,7 @@
             "isKeeper": false
           },
           {
-            "round": 14,
+            "round": 12,
             "pick": 168,
             "ownerId": "p6",
             "teamName": "Steve",
@@ -28445,7 +27961,7 @@
             "isKeeper": false
           },
           {
-            "round": 14,
+            "round": 12,
             "pick": 167,
             "ownerId": "p12",
             "teamName": "Lou",
@@ -28455,7 +27971,7 @@
             "isKeeper": false
           },
           {
-            "round": 14,
+            "round": 12,
             "pick": 166,
             "ownerId": "p2",
             "teamName": "Brendan",
@@ -28465,7 +27981,7 @@
             "isKeeper": false
           },
           {
-            "round": 14,
+            "round": 12,
             "pick": 165,
             "ownerId": "p11",
             "teamName": "Dave",
@@ -28475,7 +27991,7 @@
             "isKeeper": false
           },
           {
-            "round": 14,
+            "round": 12,
             "pick": 164,
             "ownerId": "p3",
             "teamName": "Ken",
@@ -28485,7 +28001,7 @@
             "isKeeper": false
           },
           {
-            "round": 14,
+            "round": 12,
             "pick": 163,
             "ownerId": "p7",
             "teamName": "Tim",
@@ -28495,7 +28011,7 @@
             "isKeeper": false
           },
           {
-            "round": 14,
+            "round": 12,
             "pick": 162,
             "ownerId": "p8",
             "teamName": "Mark",
@@ -28505,7 +28021,7 @@
             "isKeeper": false
           },
           {
-            "round": 14,
+            "round": 12,
             "pick": 161,
             "ownerId": "p5",
             "teamName": "Luke",
@@ -28515,7 +28031,7 @@
             "isKeeper": false
           },
           {
-            "round": 14,
+            "round": 12,
             "pick": 160,
             "ownerId": "p10",
             "teamName": "Lefty",
@@ -28525,7 +28041,7 @@
             "isKeeper": false
           },
           {
-            "round": 14,
+            "round": 12,
             "pick": 159,
             "ownerId": "p1",
             "teamName": "Bryan",
@@ -28535,7 +28051,7 @@
             "isKeeper": false
           },
           {
-            "round": 14,
+            "round": 12,
             "pick": 158,
             "ownerId": "p9",
             "teamName": "Justin",
@@ -28545,7 +28061,7 @@
             "isKeeper": false
           },
           {
-            "round": 14,
+            "round": 12,
             "pick": 157,
             "ownerId": "p4",
             "teamName": "Ted",
@@ -28555,7 +28071,7 @@
             "isKeeper": false
           },
           {
-            "round": 15,
+            "round": 13,
             "pick": 169,
             "ownerId": "p6",
             "teamName": "Steve",
@@ -28565,7 +28081,7 @@
             "isKeeper": false
           },
           {
-            "round": 15,
+            "round": 13,
             "pick": 170,
             "ownerId": "p12",
             "teamName": "Lou",
@@ -28575,7 +28091,7 @@
             "isKeeper": false
           },
           {
-            "round": 15,
+            "round": 13,
             "pick": 171,
             "ownerId": "p2",
             "teamName": "Brendan",
@@ -28585,7 +28101,7 @@
             "isKeeper": false
           },
           {
-            "round": 15,
+            "round": 13,
             "pick": 172,
             "ownerId": "p11",
             "teamName": "Dave",
@@ -28595,7 +28111,7 @@
             "isKeeper": false
           },
           {
-            "round": 15,
+            "round": 13,
             "pick": 173,
             "ownerId": "p3",
             "teamName": "Ken",
@@ -28605,7 +28121,7 @@
             "isKeeper": false
           },
           {
-            "round": 15,
+            "round": 13,
             "pick": 174,
             "ownerId": "p7",
             "teamName": "Tim",
@@ -28615,7 +28131,7 @@
             "isKeeper": false
           },
           {
-            "round": 15,
+            "round": 13,
             "pick": 175,
             "ownerId": "p8",
             "teamName": "Mark",
@@ -28625,7 +28141,7 @@
             "isKeeper": false
           },
           {
-            "round": 15,
+            "round": 13,
             "pick": 176,
             "ownerId": "p5",
             "teamName": "Luke",
@@ -28635,7 +28151,7 @@
             "isKeeper": false
           },
           {
-            "round": 15,
+            "round": 13,
             "pick": 177,
             "ownerId": "p10",
             "teamName": "Lefty",
@@ -28645,7 +28161,7 @@
             "isKeeper": false
           },
           {
-            "round": 15,
+            "round": 13,
             "pick": 178,
             "ownerId": "p1",
             "teamName": "Bryan",
@@ -28655,7 +28171,7 @@
             "isKeeper": false
           },
           {
-            "round": 15,
+            "round": 13,
             "pick": 179,
             "ownerId": "p9",
             "teamName": "Justin",
@@ -28665,7 +28181,7 @@
             "isKeeper": false
           },
           {
-            "round": 15,
+            "round": 13,
             "pick": 180,
             "ownerId": "p4",
             "teamName": "Ted",
@@ -28675,7 +28191,7 @@
             "isKeeper": false
           },
           {
-            "round": 16,
+            "round": 14,
             "pick": 192,
             "ownerId": "p6",
             "teamName": "Steve",
@@ -28685,7 +28201,7 @@
             "isKeeper": false
           },
           {
-            "round": 16,
+            "round": 14,
             "pick": 191,
             "ownerId": "p12",
             "teamName": "Lou",
@@ -28695,7 +28211,7 @@
             "isKeeper": false
           },
           {
-            "round": 16,
+            "round": 14,
             "pick": 190,
             "ownerId": "p2",
             "teamName": "Brendan",
@@ -28705,7 +28221,7 @@
             "isKeeper": false
           },
           {
-            "round": 16,
+            "round": 14,
             "pick": 189,
             "ownerId": "p11",
             "teamName": "Dave",
@@ -28715,7 +28231,7 @@
             "isKeeper": false
           },
           {
-            "round": 16,
+            "round": 14,
             "pick": 188,
             "ownerId": "p3",
             "teamName": "Ken",
@@ -28725,7 +28241,7 @@
             "isKeeper": false
           },
           {
-            "round": 16,
+            "round": 14,
             "pick": 187,
             "ownerId": "p7",
             "teamName": "Tim",
@@ -28735,7 +28251,7 @@
             "isKeeper": false
           },
           {
-            "round": 16,
+            "round": 14,
             "pick": 185,
             "ownerId": "p5",
             "teamName": "Luke",
@@ -28745,7 +28261,7 @@
             "isKeeper": false
           },
           {
-            "round": 16,
+            "round": 14,
             "pick": 184,
             "ownerId": "p10",
             "teamName": "Lefty",
@@ -28755,7 +28271,7 @@
             "isKeeper": false
           },
           {
-            "round": 16,
+            "round": 14,
             "pick": 183,
             "ownerId": "p1",
             "teamName": "Bryan",
@@ -28765,7 +28281,7 @@
             "isKeeper": false
           },
           {
-            "round": 16,
+            "round": 14,
             "pick": 182,
             "ownerId": "p9",
             "teamName": "Justin",
@@ -28775,7 +28291,7 @@
             "isKeeper": false
           },
           {
-            "round": 16,
+            "round": 14,
             "pick": 181,
             "ownerId": "p4",
             "teamName": "Ted",
