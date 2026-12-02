@@ -9369,7 +9369,7 @@
             "playerName": "Christian McCaffrey",
             "position": "RB",
             "nflTeam": "SF",
-            "isKeeper": true
+            "isKeeper": false
           },
           {
             "round": 1,
@@ -9409,7 +9409,7 @@
             "playerName": "Patrick Mahomes",
             "position": "QB",
             "nflTeam": "KC",
-            "isKeeper": true
+            "isKeeper": false
           },
           {
             "round": 1,
@@ -9419,7 +9419,7 @@
             "playerName": "Amon-Ra St. Brown",
             "position": "WR",
             "nflTeam": "DET",
-            "isKeeper": true
+            "isKeeper": false
           },
           {
             "round": 1,
@@ -9449,7 +9449,7 @@
             "playerName": "Joe Mixon",
             "position": "RB",
             "nflTeam": "FA",
-            "isKeeper": true
+            "isKeeper": false
           },
           {
             "round": 1,
@@ -9459,7 +9459,7 @@
             "playerName": "Jahmyr Gibbs",
             "position": "RB",
             "nflTeam": "DET",
-            "isKeeper": true
+            "isKeeper": false
           },
           {
             "round": 1,
@@ -9499,7 +9499,7 @@
             "playerName": "Deebo Samuel",
             "position": "WR",
             "nflTeam": "SF",
-            "isKeeper": true
+            "isKeeper": false
           },
           {
             "round": 2,
@@ -9509,7 +9509,7 @@
             "playerName": "Josh Allen",
             "position": "QB",
             "nflTeam": "BUF",
-            "isKeeper": true
+            "isKeeper": false
           },
           {
             "round": 2,
@@ -9519,7 +9519,7 @@
             "playerName": "Cooper Kupp",
             "position": "WR",
             "nflTeam": "SEA",
-            "isKeeper": true
+            "isKeeper": false
           },
           {
             "round": 2,
@@ -9529,7 +9529,7 @@
             "playerName": "Kenneth Walker",
             "position": "RB",
             "nflTeam": "KC",
-            "isKeeper": true
+            "isKeeper": false
           },
           {
             "round": 2,
@@ -9569,7 +9569,7 @@
             "playerName": "Aaron Jones",
             "position": "RB",
             "nflTeam": "MIN",
-            "isKeeper": true
+            "isKeeper": false
           },
           {
             "round": 2,
@@ -9579,7 +9579,7 @@
             "playerName": "Travis Etienne",
             "position": "RB",
             "nflTeam": "NO",
-            "isKeeper": true
+            "isKeeper": false
           },
           {
             "round": 2,
@@ -9609,7 +9609,7 @@
             "playerName": "Lamar Jackson",
             "position": "QB",
             "nflTeam": "BAL",
-            "isKeeper": true
+            "isKeeper": false
           },
           {
             "round": 3,
@@ -9619,7 +9619,7 @@
             "playerName": "Joe Burrow",
             "position": "QB",
             "nflTeam": "CIN",
-            "isKeeper": true
+            "isKeeper": false
           },
           {
             "round": 3,
@@ -9759,7 +9759,7 @@
             "playerName": "Isiah Pacheco",
             "position": "RB",
             "nflTeam": "DET",
-            "isKeeper": true
+            "isKeeper": false
           },
           {
             "round": 4,
@@ -9869,7 +9869,7 @@
             "playerName": "George Kittle",
             "position": "TE",
             "nflTeam": "SF",
-            "isKeeper": true
+            "isKeeper": false
           },
           {
             "round": 5,
@@ -9899,7 +9899,7 @@
             "playerName": "Alvin Kamara",
             "position": "RB",
             "nflTeam": "NO",
-            "isKeeper": true
+            "isKeeper": false
           },
           {
             "round": 5,
@@ -10099,7 +10099,7 @@
             "playerName": "Jaxon Smith-Njigba",
             "position": "WR",
             "nflTeam": "SEA",
-            "isKeeper": true
+            "isKeeper": false
           },
           {
             "round": 7,
@@ -10929,7 +10929,7 @@
             "playerName": "Sam LaPorta",
             "position": "TE",
             "nflTeam": "DET",
-            "isKeeper": true
+            "isKeeper": false
           },
           {
             "round": 14,

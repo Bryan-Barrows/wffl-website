@@ -237,10 +237,16 @@
         // than one -- stack every one of them in the cell rather than only
         // showing the first and silently dropping the rest. For pre-2025
         // boards, keepers already have their own K row above, so leaving
-        // them in their FleaFlicker-recorded round slot too would just show
-        // the same player twice.
+        // them in their recorded round slot too would just show the same
+        // player twice. Matching is against data/keepers.csv (keeperKeys),
+        // not each pick's own isKeeper flag -- some import sources (e.g.
+        // FleaFlicker) flag keepers unreliably, so the CSV is the only
+        // source of truth for which picks were actually kept.
         const picksHere = board.picks.filter(
-          (p) => p.round === round && p.ownerId === col.ownerId && !(oldRuleKeepers && p.isKeeper)
+          (p) =>
+            p.round === round &&
+            p.ownerId === col.ownerId &&
+            !(oldRuleKeepers && keeperKeys && keeperKeys.has(keeperKey(p.ownerId, p.playerName)))
         );
         if (picksHere.length === 0) {
           cells.push(el("td", {}, "—"));
