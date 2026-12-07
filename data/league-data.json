@@ -3,7 +3,7 @@
   "platform": "sleeper",
   "currentLeagueId": "1378040940861607936",
   "isSampleData": false,
-  "lastUpdated": "2026-12-06T17:32:54.915Z",
+  "lastUpdated": "2026-12-07T22:16:36.057Z",
   "seasons": [
     {
       "year": 2026,
@@ -1175,12 +1175,26 @@
           "teamA": {
             "ownerId": "p1",
             "teamName": "Sweetwater All Stars",
-            "score": 13
+            "score": 91.6
           },
           "teamB": {
             "ownerId": "p6",
             "teamName": "Obi Wan Caproni",
-            "score": 6
+            "score": 81.15
+          }
+        },
+        {
+          "week": 13,
+          "isPlayoff": false,
+          "teamA": {
+            "ownerId": "p7",
+            "teamName": "Tsar Putin",
+            "score": 112.05
+          },
+          "teamB": {
+            "ownerId": "p10",
+            "teamName": "Dan Flashes",
+            "score": 82.22
           }
         },
         {
@@ -1189,12 +1203,12 @@
           "teamA": {
             "ownerId": "p2",
             "teamName": "PAFL Schefter",
-            "score": 2.5
+            "score": 71.55
           },
           "teamB": {
             "ownerId": "p12",
             "teamName": "Huy Phung’s Dung Dynasty",
-            "score": 16.6
+            "score": 107.04
           }
         },
         {
@@ -1203,12 +1217,12 @@
           "teamA": {
             "ownerId": "p8",
             "teamName": "The Buka Buka Tribe",
-            "score": 3.3
+            "score": 109.88
           },
           "teamB": {
             "ownerId": "p5",
             "teamName": "BoatBoyz",
-            "score": 9.2
+            "score": 126.3
           }
         },
         {
@@ -1217,12 +1231,12 @@
           "teamA": {
             "ownerId": "p3",
             "teamName": "kenwinhamjr",
-            "score": 6.4
+            "score": 109.32
           },
           "teamB": {
             "ownerId": "p11",
             "teamName": "Chop Shop",
-            "score": 0
+            "score": 104.21
           }
         },
         {
@@ -1231,12 +1245,12 @@
           "teamA": {
             "ownerId": "p4",
             "teamName": "Tedmastaflex",
-            "score": 13.2
+            "score": 109.4
           },
           "teamB": {
             "ownerId": "p9",
             "teamName": "JSimsRL",
-            "score": 19
+            "score": 136.01
           }
         }
       ],
@@ -38331,36 +38345,36 @@
     "mostPoints": {
       "ownerId": "p9",
       "teamName": "JSimsRL",
-      "points": 19,
+      "points": 136.01,
       "opponentTeamName": "Tedmastaflex"
     },
     "fewestPoints": {
-      "ownerId": "p11",
-      "teamName": "Chop Shop",
-      "points": 0,
-      "opponentTeamName": "kenwinhamjr"
+      "ownerId": "p2",
+      "teamName": "PAFL Schefter",
+      "points": 71.55,
+      "opponentTeamName": "Huy Phung’s Dung Dynasty"
     },
     "biggestMargin": {
-      "margin": 14.1,
+      "margin": 35.49,
       "winner": {
         "ownerId": "p12",
         "teamName": "Huy Phung’s Dung Dynasty",
-        "score": 16.6
+        "score": 107.04
       },
       "loser": {
         "ownerId": "p2",
         "teamName": "PAFL Schefter",
-        "score": 2.5
+        "score": 71.55
       }
     },
     "topPlayer": {
-      "playerId": "8151",
-      "playerName": "Kenneth Walker III",
-      "position": "RB",
-      "nflTeam": "KC",
-      "points": 19,
-      "fantasyTeamName": "JSimsRL",
-      "fantasyOwnerId": "p9"
+      "playerId": "6794",
+      "playerName": "Justin Jefferson",
+      "position": "WR",
+      "nflTeam": "MIN",
+      "points": 41.9,
+      "fantasyTeamName": "Chop Shop",
+      "fantasyOwnerId": "p11"
     }
   },
   "draftCentral": {
@@ -39284,12 +39298,12 @@
         "opponentTeamName": "Tsar Putin"
       },
       "fewestPointsGame": {
-        "year": 2026,
-        "week": 13,
+        "year": 2018,
+        "week": 16,
         "ownerId": "p11",
         "teamName": "Chop Shop",
-        "points": 0,
-        "opponentTeamName": "kenwinhamjr"
+        "points": 32,
+        "opponentTeamName": "Tedmastaflex"
       },
       "mostPointsSeason": {
         "year": 2022,
@@ -40325,8 +40339,24 @@
         "ties": 0,
         "meetings": 19,
         "pointsBy": {
-          "p1": 2337.71,
-          "p6": 2113.1499999999996
+          "p1": 2416.31,
+          "p6": 2188.3
+        }
+      },
+      {
+        "ownerIds": [
+          "p10",
+          "p7"
+        ],
+        "wins": {
+          "p7": 7,
+          "p10": 6
+        },
+        "ties": 0,
+        "meetings": 13,
+        "pointsBy": {
+          "p7": 1562.96,
+          "p10": 1565.88
         }
       },
       {
@@ -40341,8 +40371,8 @@
         "ties": 0,
         "meetings": 17,
         "pointsBy": {
-          "p2": 1717.54,
-          "p12": 1866.5700000000002
+          "p2": 1786.5900000000001,
+          "p12": 1957.01
         }
       },
       {
@@ -40357,8 +40387,8 @@
         "ties": 0,
         "meetings": 20,
         "pointsBy": {
-          "p8": 2203.24,
-          "p5": 2298.83
+          "p8": 2309.82,
+          "p5": 2415.93
         }
       },
       {
@@ -40373,8 +40403,8 @@
         "ties": 0,
         "meetings": 14,
         "pointsBy": {
-          "p3": 1549.96,
-          "p11": 1512.38
+          "p3": 1652.88,
+          "p11": 1616.5900000000001
         }
       },
       {
@@ -40389,24 +40419,8 @@
         "ties": 0,
         "meetings": 16,
         "pointsBy": {
-          "p4": 1867.67,
-          "p9": 1552.67
-        }
-      },
-      {
-        "ownerIds": [
-          "p10",
-          "p7"
-        ],
-        "wins": {
-          "p7": 6,
-          "p10": 6
-        },
-        "ties": 0,
-        "meetings": 12,
-        "pointsBy": {
-          "p7": 1450.9099999999999,
-          "p10": 1483.66
+          "p4": 1963.8700000000001,
+          "p9": 1669.6799999999998
         }
       },
       {
@@ -40791,10 +40805,10 @@
     },
     "fewestPointsGame": {
       "year": 2026,
-      "week": 13,
-      "ownerId": "p11",
-      "teamName": "Chop Shop",
-      "points": 0,
+      "week": 12,
+      "ownerId": "p10",
+      "teamName": "Dan Flashes",
+      "points": 50.91,
       "opponentTeamName": "kenwinhamjr"
     },
     "mostPointsSeason": {
