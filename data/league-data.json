@@ -3,7 +3,7 @@
   "platform": "sleeper",
   "currentLeagueId": "1378040940861607936",
   "isSampleData": false,
-  "lastUpdated": "2026-12-07T22:16:36.057Z",
+  "lastUpdated": "2026-12-08T20:59:59.633Z",
   "seasons": [
     {
       "year": 2026,
@@ -14,27 +14,27 @@
       "source": "sleeper",
       "standings": [
         {
+          "rosterId": 6,
+          "ownerId": "p12",
+          "managerName": "Lou",
+          "teamName": "Huy Phung’s Dung Dynasty",
+          "wins": 11,
+          "losses": 2,
+          "ties": 0,
+          "pointsFor": 1663.03,
+          "pointsAgainst": 1258.53,
+          "rank": 1
+        },
+        {
           "rosterId": 4,
           "ownerId": "p8",
           "managerName": "Mark",
           "teamName": "The Buka Buka Tribe",
           "wins": 10,
-          "losses": 2,
+          "losses": 3,
           "ties": 0,
-          "pointsFor": 1620.45,
-          "pointsAgainst": 1354.47,
-          "rank": 1
-        },
-        {
-          "rosterId": 6,
-          "ownerId": "p12",
-          "managerName": "Lou",
-          "teamName": "Huy Phung’s Dung Dynasty",
-          "wins": 10,
-          "losses": 2,
-          "ties": 0,
-          "pointsFor": 1507.59,
-          "pointsAgainst": 1180.7,
+          "pointsFor": 1735.53,
+          "pointsAgainst": 1489.59,
           "rank": 2
         },
         {
@@ -42,11 +42,11 @@
           "ownerId": "p1",
           "managerName": "Bryan",
           "teamName": "Sweetwater All Stars",
-          "wins": 8,
+          "wins": 9,
           "losses": 4,
           "ties": 0,
-          "pointsFor": 1586.67,
-          "pointsAgainst": 1324.24,
+          "pointsFor": 1683.57,
+          "pointsAgainst": 1405.39,
           "rank": 3
         },
         {
@@ -55,11 +55,35 @@
           "managerName": "Ken",
           "teamName": "kenwinhamjr",
           "wins": 7,
-          "losses": 5,
+          "losses": 6,
           "ties": 0,
-          "pointsFor": 1500.54,
-          "pointsAgainst": 1391.31,
+          "pointsFor": 1609.86,
+          "pointsAgainst": 1503.12,
           "rank": 4
+        },
+        {
+          "rosterId": 9,
+          "ownerId": "p5",
+          "managerName": "Luke",
+          "teamName": "BoatBoyz",
+          "wins": 7,
+          "losses": 6,
+          "ties": 0,
+          "pointsFor": 1579.38,
+          "pointsAgainst": 1553.68,
+          "rank": 5
+        },
+        {
+          "rosterId": 8,
+          "ownerId": "p9",
+          "managerName": "Justin",
+          "teamName": "JSimsRL",
+          "wins": 6,
+          "losses": 7,
+          "ties": 0,
+          "pointsFor": 1608.53,
+          "pointsAgainst": 1505.7,
+          "rank": 6
         },
         {
           "rosterId": 11,
@@ -67,23 +91,11 @@
           "managerName": "Steve",
           "teamName": "Obi Wan Caproni",
           "wins": 6,
-          "losses": 6,
+          "losses": 7,
           "ties": 0,
-          "pointsFor": 1444.29,
-          "pointsAgainst": 1394.37,
-          "rank": 5
-        },
-        {
-          "rosterId": 9,
-          "ownerId": "p5",
-          "managerName": "Luke",
-          "teamName": "BoatBoyz",
-          "wins": 6,
-          "losses": 6,
-          "ties": 0,
-          "pointsFor": 1444.26,
-          "pointsAgainst": 1438.6,
-          "rank": 6
+          "pointsFor": 1525.44,
+          "pointsAgainst": 1491.27,
+          "rank": 7
         },
         {
           "rosterId": 3,
@@ -91,22 +103,10 @@
           "managerName": "Brendan",
           "teamName": "PAFL Schefter",
           "wins": 6,
-          "losses": 6,
-          "ties": 0,
-          "pointsFor": 1426.66,
-          "pointsAgainst": 1541.17,
-          "rank": 7
-        },
-        {
-          "rosterId": 8,
-          "ownerId": "p9",
-          "managerName": "Justin",
-          "teamName": "JSimsRL",
-          "wins": 5,
           "losses": 7,
           "ties": 0,
-          "pointsFor": 1472.52,
-          "pointsAgainst": 1384.8,
+          "pointsFor": 1504.49,
+          "pointsAgainst": 1696.61,
           "rank": 8
         },
         {
@@ -114,11 +114,11 @@
           "ownerId": "p11",
           "managerName": "Dave",
           "teamName": "Chop Shop",
-          "wins": 5,
+          "wins": 6,
           "losses": 7,
           "ties": 0,
-          "pointsFor": 1327.74,
-          "pointsAgainst": 1428.19,
+          "pointsFor": 1439.55,
+          "pointsAgainst": 1537.51,
           "rank": 9
         },
         {
@@ -126,11 +126,11 @@
           "ownerId": "p7",
           "managerName": "Tim",
           "teamName": "Tsar Putin",
-          "wins": 3,
+          "wins": 4,
           "losses": 9,
           "ties": 0,
-          "pointsFor": 1339.36,
-          "pointsAgainst": 1457.74,
+          "pointsFor": 1451.41,
+          "pointsAgainst": 1547.26,
           "rank": 10
         },
         {
@@ -139,10 +139,10 @@
           "managerName": "Ted",
           "teamName": "Tedmastaflex",
           "wins": 3,
-          "losses": 9,
+          "losses": 10,
           "ties": 0,
-          "pointsFor": 1255.02,
-          "pointsAgainst": 1532.7,
+          "pointsFor": 1375.92,
+          "pointsAgainst": 1668.71,
           "rank": 11
         },
         {
@@ -151,10 +151,10 @@
           "managerName": "Lefty",
           "teamName": "Dan Flashes",
           "wins": 3,
-          "losses": 9,
+          "losses": 10,
           "ties": 0,
-          "pointsFor": 1024.69,
-          "pointsAgainst": 1521.5,
+          "pointsFor": 1114.21,
+          "pointsAgainst": 1633.55,
           "rank": 12
         }
       ],
@@ -1175,7 +1175,7 @@
           "teamA": {
             "ownerId": "p1",
             "teamName": "Sweetwater All Stars",
-            "score": 91.6
+            "score": 96.9
           },
           "teamB": {
             "ownerId": "p6",
@@ -1194,7 +1194,7 @@
           "teamB": {
             "ownerId": "p10",
             "teamName": "Dan Flashes",
-            "score": 82.22
+            "score": 89.52
           }
         },
         {
@@ -1203,12 +1203,12 @@
           "teamA": {
             "ownerId": "p2",
             "teamName": "PAFL Schefter",
-            "score": 71.55
+            "score": 77.83
           },
           "teamB": {
             "ownerId": "p12",
             "teamName": "Huy Phung’s Dung Dynasty",
-            "score": 107.04
+            "score": 155.44
           }
         },
         {
@@ -1217,12 +1217,12 @@
           "teamA": {
             "ownerId": "p8",
             "teamName": "The Buka Buka Tribe",
-            "score": 109.88
+            "score": 115.08
           },
           "teamB": {
             "ownerId": "p5",
             "teamName": "BoatBoyz",
-            "score": 126.3
+            "score": 135.12
           }
         },
         {
@@ -1236,7 +1236,7 @@
           "teamB": {
             "ownerId": "p11",
             "teamName": "Chop Shop",
-            "score": 104.21
+            "score": 111.81
           }
         },
         {
@@ -1245,7 +1245,7 @@
           "teamA": {
             "ownerId": "p4",
             "teamName": "Tedmastaflex",
-            "score": 109.4
+            "score": 120.9
           },
           "teamB": {
             "ownerId": "p9",
@@ -38343,28 +38343,28 @@
     "year": 2026,
     "week": 13,
     "mostPoints": {
-      "ownerId": "p9",
-      "teamName": "JSimsRL",
-      "points": 136.01,
-      "opponentTeamName": "Tedmastaflex"
+      "ownerId": "p12",
+      "teamName": "Huy Phung’s Dung Dynasty",
+      "points": 155.44,
+      "opponentTeamName": "PAFL Schefter"
     },
     "fewestPoints": {
       "ownerId": "p2",
       "teamName": "PAFL Schefter",
-      "points": 71.55,
+      "points": 77.83,
       "opponentTeamName": "Huy Phung’s Dung Dynasty"
     },
     "biggestMargin": {
-      "margin": 35.49,
+      "margin": 77.61,
       "winner": {
         "ownerId": "p12",
         "teamName": "Huy Phung’s Dung Dynasty",
-        "score": 107.04
+        "score": 155.44
       },
       "loser": {
         "ownerId": "p2",
         "teamName": "PAFL Schefter",
-        "score": 71.55
+        "score": 77.83
       }
     },
     "topPlayer": {
@@ -38666,11 +38666,11 @@
         "managerName": "Bryan",
         "teamName": "Sweetwater All Stars",
         "seasonsPlayed": 15,
-        "wins": 111,
+        "wins": 112,
         "losses": 86,
         "ties": 2,
-        "pointsFor": 24306.21,
-        "pointsAgainst": 23067.56,
+        "pointsFor": 24403.11,
+        "pointsAgainst": 23148.71,
         "championships": 2,
         "championshipYears": [
           2018,
@@ -38711,11 +38711,11 @@
         "managerName": "Lou",
         "teamName": "Huy Phung’s Dung Dynasty",
         "seasonsPlayed": 15,
-        "wins": 104,
+        "wins": 105,
         "losses": 95,
         "ties": 0,
-        "pointsFor": 23124.72,
-        "pointsAgainst": 22666.63,
+        "pointsFor": 23280.16,
+        "pointsAgainst": 22744.46,
         "championships": 1,
         "championshipYears": [
           2012
@@ -38752,10 +38752,10 @@
         "teamName": "The Buka Buka Tribe",
         "seasonsPlayed": 15,
         "wins": 104,
-        "losses": 93,
+        "losses": 94,
         "ties": 2,
-        "pointsFor": 22778.96,
-        "pointsAgainst": 23030.71,
+        "pointsFor": 22894.04,
+        "pointsAgainst": 23165.83,
         "championships": 0,
         "championshipYears": [],
         "runnerUps": 3,
@@ -38791,10 +38791,10 @@
         "teamName": "Tedmastaflex",
         "seasonsPlayed": 15,
         "wins": 102,
-        "losses": 96,
+        "losses": 97,
         "ties": 1,
-        "pointsFor": 23113.67,
-        "pointsAgainst": 23022.46,
+        "pointsFor": 23234.57,
+        "pointsAgainst": 23158.47,
         "championships": 3,
         "championshipYears": [
           2016,
@@ -38832,11 +38832,11 @@
         "managerName": "Dave",
         "teamName": "Chop Shop",
         "seasonsPlayed": 15,
-        "wins": 101,
+        "wins": 102,
         "losses": 97,
         "ties": 1,
-        "pointsFor": 23610.23,
-        "pointsAgainst": 23446.73,
+        "pointsFor": 23722.04,
+        "pointsAgainst": 23556.05,
         "championships": 2,
         "championshipYears": [
           2013,
@@ -38873,10 +38873,10 @@
         "teamName": "Obi Wan Caproni",
         "seasonsPlayed": 14,
         "wins": 97,
-        "losses": 89,
+        "losses": 90,
         "ties": 0,
-        "pointsFor": 22376.07,
-        "pointsAgainst": 21810.64,
+        "pointsFor": 22457.22,
+        "pointsAgainst": 21907.54,
         "championships": 1,
         "championshipYears": [
           2019
@@ -38913,11 +38913,11 @@
         "managerName": "Luke",
         "teamName": "BoatBoyz",
         "seasonsPlayed": 15,
-        "wins": 90,
+        "wins": 91,
         "losses": 108,
         "ties": 1,
-        "pointsFor": 22928.12,
-        "pointsAgainst": 23374.23,
+        "pointsFor": 23063.24,
+        "pointsAgainst": 23489.31,
         "championships": 1,
         "championshipYears": [
           2023
@@ -38953,10 +38953,10 @@
         "teamName": "PAFL Schefter",
         "seasonsPlayed": 15,
         "wins": 90,
-        "losses": 107,
+        "losses": 108,
         "ties": 2,
-        "pointsFor": 22559.21,
-        "pointsAgainst": 22968.98,
+        "pointsFor": 22637.04,
+        "pointsAgainst": 23124.42,
         "championships": 0,
         "championshipYears": [],
         "runnerUps": 2,
@@ -38993,10 +38993,10 @@
         "teamName": "kenwinhamjr",
         "seasonsPlayed": 14,
         "wins": 89,
-        "losses": 97,
+        "losses": 98,
         "ties": 0,
-        "pointsFor": 21474.8,
-        "pointsAgainst": 21713.5,
+        "pointsFor": 21584.12,
+        "pointsAgainst": 21825.31,
         "championships": 1,
         "championshipYears": [
           2021
@@ -39028,11 +39028,11 @@
         "managerName": "Justin",
         "teamName": "JSimsRL",
         "seasonsPlayed": 15,
-        "wins": 88,
+        "wins": 89,
         "losses": 109,
         "ties": 2,
-        "pointsFor": 22688.53,
-        "pointsAgainst": 23172.39,
+        "pointsFor": 22824.54,
+        "pointsAgainst": 23293.29,
         "championships": 1,
         "championshipYears": [
           2020
@@ -39063,55 +39063,15 @@
         ]
       },
       {
-        "ownerId": "p10",
-        "managerName": "Lefty",
-        "teamName": "Dan Flashes",
-        "seasonsPlayed": 12,
-        "wins": 88,
-        "losses": 71,
-        "ties": 1,
-        "pointsFor": 18361.72,
-        "pointsAgainst": 18569.86,
-        "championships": 1,
-        "championshipYears": [
-          2025
-        ],
-        "runnerUps": 1,
-        "runnerUpYears": [
-          2023
-        ],
-        "thirdPlaces": 3,
-        "thirdPlaceYears": [
-          2012,
-          2016,
-          2024
-        ],
-        "isActive": true,
-        "years": [
-          2012,
-          2016,
-          2017,
-          2018,
-          2019,
-          2020,
-          2021,
-          2022,
-          2023,
-          2024,
-          2025,
-          2026
-        ]
-      },
-      {
         "ownerId": "p7",
         "managerName": "Tim",
         "teamName": "Tsar Putin",
         "seasonsPlayed": 15,
-        "wins": 87,
+        "wins": 88,
         "losses": 112,
         "ties": 0,
-        "pointsFor": 22935.03,
-        "pointsAgainst": 23229.2,
+        "pointsFor": 23047.08,
+        "pointsAgainst": 23318.72,
         "championships": 1,
         "championshipYears": [
           2015
@@ -39131,6 +39091,46 @@
           2013,
           2014,
           2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      {
+        "ownerId": "p10",
+        "managerName": "Lefty",
+        "teamName": "Dan Flashes",
+        "seasonsPlayed": 12,
+        "wins": 88,
+        "losses": 72,
+        "ties": 1,
+        "pointsFor": 18451.24,
+        "pointsAgainst": 18681.91,
+        "championships": 1,
+        "championshipYears": [
+          2025
+        ],
+        "runnerUps": 1,
+        "runnerUpYears": [
+          2023
+        ],
+        "thirdPlaces": 3,
+        "thirdPlaceYears": [
+          2012,
+          2016,
+          2024
+        ],
+        "isActive": true,
+        "years": [
+          2012,
           2016,
           2017,
           2018,
@@ -39243,15 +39243,6 @@
         ]
       },
       {
-        "ownerId": "p6",
-        "managerName": "Steve",
-        "teamName": "Obi Wan Caproni",
-        "count": 1,
-        "years": [
-          2019
-        ]
-      },
-      {
         "ownerId": "p5",
         "managerName": "Luke",
         "teamName": "BoatBoyz",
@@ -39267,6 +39258,15 @@
         "count": 1,
         "years": [
           2020
+        ]
+      },
+      {
+        "ownerId": "p6",
+        "managerName": "Steve",
+        "teamName": "Obi Wan Caproni",
+        "count": 1,
+        "years": [
+          2019
         ]
       },
       {
@@ -39317,7 +39317,7 @@
         "ownerId": "p10",
         "teamName": "Dan Flashes",
         "managerName": "Lefty",
-        "points": 1024.69
+        "points": 1114.21
       },
       "biggestBlowout": {
         "year": 2018,
@@ -40339,7 +40339,7 @@
         "ties": 0,
         "meetings": 19,
         "pointsBy": {
-          "p1": 2416.31,
+          "p1": 2421.6099999999997,
           "p6": 2188.3
         }
       },
@@ -40356,7 +40356,7 @@
         "meetings": 13,
         "pointsBy": {
           "p7": 1562.96,
-          "p10": 1565.88
+          "p10": 1573.18
         }
       },
       {
@@ -40371,8 +40371,8 @@
         "ties": 0,
         "meetings": 17,
         "pointsBy": {
-          "p2": 1786.5900000000001,
-          "p12": 1957.01
+          "p2": 1792.87,
+          "p12": 2005.41
         }
       },
       {
@@ -40387,8 +40387,8 @@
         "ties": 0,
         "meetings": 20,
         "pointsBy": {
-          "p8": 2309.82,
-          "p5": 2415.93
+          "p8": 2315.0200000000004,
+          "p5": 2424.75
         }
       },
       {
@@ -40397,14 +40397,14 @@
           "p3"
         ],
         "wins": {
-          "p3": 9,
-          "p11": 5
+          "p3": 8,
+          "p11": 6
         },
         "ties": 0,
         "meetings": 14,
         "pointsBy": {
           "p3": 1652.88,
-          "p11": 1616.5900000000001
+          "p11": 1624.19
         }
       },
       {
@@ -40419,7 +40419,7 @@
         "ties": 0,
         "meetings": 16,
         "pointsBy": {
-          "p4": 1963.8700000000001,
+          "p4": 1975.3700000000001,
           "p9": 1669.6799999999998
         }
       },
@@ -40816,14 +40816,14 @@
       "ownerId": "p8",
       "teamName": "The Buka Buka Tribe",
       "managerName": "Mark",
-      "points": 1620.45
+      "points": 1735.53
     },
     "fewestPointsSeason": {
       "year": 2026,
       "ownerId": "p10",
       "teamName": "Dan Flashes",
       "managerName": "Lefty",
-      "points": 1024.69
+      "points": 1114.21
     },
     "biggestBlowout": {
       "year": 2026,
@@ -40842,17 +40842,17 @@
     },
     "closestGame": {
       "year": 2026,
-      "week": 2,
-      "margin": 2.81,
+      "week": 13,
+      "margin": 2.49,
       "teamA": {
         "ownerId": "p3",
         "teamName": "kenwinhamjr",
-        "score": 103.78
+        "score": 109.32
       },
       "teamB": {
-        "ownerId": "p9",
-        "teamName": "JSimsRL",
-        "score": 100.97
+        "ownerId": "p11",
+        "teamName": "Chop Shop",
+        "score": 111.81
       }
     },
     "longestWinStreak": {
