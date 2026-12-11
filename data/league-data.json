@@ -3,7 +3,7 @@
   "platform": "sleeper",
   "currentLeagueId": "1378040940861607936",
   "isSampleData": false,
-  "lastUpdated": "2026-12-09T23:45:56.312Z",
+  "lastUpdated": "2026-12-11T02:10:06.856Z",
   "seasons": [
     {
       "year": 2026,
@@ -1251,6 +1251,62 @@
             "ownerId": "p9",
             "teamName": "JSimsRL",
             "score": 136.01
+          }
+        },
+        {
+          "week": 14,
+          "isPlayoff": false,
+          "teamA": {
+            "ownerId": "p1",
+            "teamName": "Sweetwater All Stars",
+            "score": 1
+          },
+          "teamB": {
+            "ownerId": "p7",
+            "teamName": "Tsar Putin",
+            "score": 0
+          }
+        },
+        {
+          "week": 14,
+          "isPlayoff": false,
+          "teamA": {
+            "ownerId": "p2",
+            "teamName": "PAFL Schefter",
+            "score": 2.2
+          },
+          "teamB": {
+            "ownerId": "p4",
+            "teamName": "Tedmastaflex",
+            "score": 14.3
+          }
+        },
+        {
+          "week": 14,
+          "isPlayoff": false,
+          "teamA": {
+            "ownerId": "p12",
+            "teamName": "Huy Phung’s Dung Dynasty",
+            "score": 0
+          },
+          "teamB": {
+            "ownerId": "p11",
+            "teamName": "Chop Shop",
+            "score": 6.8
+          }
+        },
+        {
+          "week": 14,
+          "isPlayoff": false,
+          "teamA": {
+            "ownerId": "p10",
+            "teamName": "Dan Flashes",
+            "score": 2.1
+          },
+          "teamB": {
+            "ownerId": "p6",
+            "teamName": "Obi Wan Caproni",
+            "score": 0
           }
         }
       ],
@@ -38341,30 +38397,30 @@
   "logoPath": null,
   "weeklyAwards": {
     "year": 2026,
-    "week": 13,
+    "week": 14,
     "mostPoints": {
-      "ownerId": "p12",
-      "teamName": "Huy Phung’s Dung Dynasty",
-      "points": 155.44,
+      "ownerId": "p4",
+      "teamName": "Tedmastaflex",
+      "points": 14.3,
       "opponentTeamName": "PAFL Schefter"
     },
     "fewestPoints": {
-      "ownerId": "p2",
-      "teamName": "PAFL Schefter",
-      "points": 77.83,
-      "opponentTeamName": "Huy Phung’s Dung Dynasty"
+      "ownerId": "p7",
+      "teamName": "Tsar Putin",
+      "points": 0,
+      "opponentTeamName": "Sweetwater All Stars"
     },
     "biggestMargin": {
-      "margin": 77.61,
+      "margin": 12.1,
       "winner": {
-        "ownerId": "p12",
-        "teamName": "Huy Phung’s Dung Dynasty",
-        "score": 155.44
+        "ownerId": "p4",
+        "teamName": "Tedmastaflex",
+        "score": 14.3
       },
       "loser": {
         "ownerId": "p2",
         "teamName": "PAFL Schefter",
-        "score": 77.83
+        "score": 2.2
       }
     },
     "topPlayer": {
@@ -38372,7 +38428,7 @@
       "playerName": "Justin Jefferson",
       "position": "WR",
       "nflTeam": "MIN",
-      "points": 41.9,
+      "points": 6.8,
       "fantasyTeamName": "Chop Shop",
       "fantasyOwnerId": "p11"
     }
@@ -39298,12 +39354,12 @@
         "opponentTeamName": "Tsar Putin"
       },
       "fewestPointsGame": {
-        "year": 2018,
-        "week": 16,
-        "ownerId": "p11",
-        "teamName": "Chop Shop",
-        "points": 32,
-        "opponentTeamName": "Tedmastaflex"
+        "year": 2026,
+        "week": 14,
+        "ownerId": "p7",
+        "teamName": "Tsar Putin",
+        "points": 0,
+        "opponentTeamName": "Sweetwater All Stars"
       },
       "mostPointsSeason": {
         "year": 2022,
@@ -39565,13 +39621,13 @@
           "p7"
         ],
         "wins": {
-          "p1": 14,
+          "p1": 15,
           "p7": 5
         },
         "ties": 0,
-        "meetings": 19,
+        "meetings": 20,
         "pointsBy": {
-          "p1": 2358.7,
+          "p1": 2359.7,
           "p7": 2045.69
         }
       },
@@ -39821,13 +39877,13 @@
           "p6"
         ],
         "wins": {
-          "p10": 6,
+          "p10": 7,
           "p6": 6
         },
         "ties": 0,
-        "meetings": 12,
+        "meetings": 13,
         "pointsBy": {
-          "p10": 1372.1599999999999,
+          "p10": 1374.2599999999998,
           "p6": 1424.06
         }
       },
@@ -40270,13 +40326,13 @@
         ],
         "wins": {
           "p2": 10,
-          "p4": 8
+          "p4": 9
         },
         "ties": 1,
-        "meetings": 19,
+        "meetings": 20,
         "pointsBy": {
-          "p2": 2093.9700000000003,
-          "p4": 2017.9499999999998
+          "p2": 2096.17,
+          "p4": 2032.25
         }
       },
       {
@@ -40302,13 +40358,13 @@
         ],
         "wins": {
           "p12": 6,
-          "p11": 10
+          "p11": 11
         },
         "ties": 0,
-        "meetings": 16,
+        "meetings": 17,
         "pointsBy": {
           "p12": 1871.06,
-          "p11": 2067.6099999999997
+          "p11": 2074.41
         }
       },
       {
@@ -40805,11 +40861,11 @@
     },
     "fewestPointsGame": {
       "year": 2026,
-      "week": 12,
-      "ownerId": "p10",
-      "teamName": "Dan Flashes",
-      "points": 50.91,
-      "opponentTeamName": "kenwinhamjr"
+      "week": 14,
+      "ownerId": "p7",
+      "teamName": "Tsar Putin",
+      "points": 0,
+      "opponentTeamName": "Sweetwater All Stars"
     },
     "mostPointsSeason": {
       "year": 2026,
@@ -40842,17 +40898,17 @@
     },
     "closestGame": {
       "year": 2026,
-      "week": 13,
-      "margin": 2.49,
+      "week": 14,
+      "margin": 1,
       "teamA": {
-        "ownerId": "p3",
-        "teamName": "kenwinhamjr",
-        "score": 109.32
+        "ownerId": "p1",
+        "teamName": "Sweetwater All Stars",
+        "score": 1
       },
       "teamB": {
-        "ownerId": "p11",
-        "teamName": "Chop Shop",
-        "score": 111.81
+        "ownerId": "p7",
+        "teamName": "Tsar Putin",
+        "score": 0
       }
     },
     "longestWinStreak": {
