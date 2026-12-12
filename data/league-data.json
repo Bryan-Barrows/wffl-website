@@ -3,7 +3,7 @@
   "platform": "sleeper",
   "currentLeagueId": "1378040940861607936",
   "isSampleData": false,
-  "lastUpdated": "2026-12-11T02:10:06.856Z",
+  "lastUpdated": "2026-12-12T01:59:09.864Z",
   "seasons": [
     {
       "year": 2026,
@@ -1259,7 +1259,7 @@
           "teamA": {
             "ownerId": "p1",
             "teamName": "Sweetwater All Stars",
-            "score": 1
+            "score": 12.35
           },
           "teamB": {
             "ownerId": "p7",
@@ -1273,12 +1273,12 @@
           "teamA": {
             "ownerId": "p2",
             "teamName": "PAFL Schefter",
-            "score": 2.2
+            "score": 7.5
           },
           "teamB": {
             "ownerId": "p4",
             "teamName": "Tedmastaflex",
-            "score": 14.3
+            "score": 29.5
           }
         },
         {
@@ -1292,7 +1292,7 @@
           "teamB": {
             "ownerId": "p11",
             "teamName": "Chop Shop",
-            "score": 6.8
+            "score": 15.3
           }
         },
         {
@@ -1301,7 +1301,7 @@
           "teamA": {
             "ownerId": "p10",
             "teamName": "Dan Flashes",
-            "score": 2.1
+            "score": 7.3
           },
           "teamB": {
             "ownerId": "p6",
@@ -38401,7 +38401,7 @@
     "mostPoints": {
       "ownerId": "p4",
       "teamName": "Tedmastaflex",
-      "points": 14.3,
+      "points": 29.5,
       "opponentTeamName": "PAFL Schefter"
     },
     "fewestPoints": {
@@ -38411,16 +38411,16 @@
       "opponentTeamName": "Sweetwater All Stars"
     },
     "biggestMargin": {
-      "margin": 12.1,
+      "margin": 22,
       "winner": {
         "ownerId": "p4",
         "teamName": "Tedmastaflex",
-        "score": 14.3
+        "score": 29.5
       },
       "loser": {
         "ownerId": "p2",
         "teamName": "PAFL Schefter",
-        "score": 2.2
+        "score": 7.5
       }
     },
     "topPlayer": {
@@ -38428,7 +38428,7 @@
       "playerName": "Justin Jefferson",
       "position": "WR",
       "nflTeam": "MIN",
-      "points": 6.8,
+      "points": 15.3,
       "fantasyTeamName": "Chop Shop",
       "fantasyOwnerId": "p11"
     }
@@ -39627,7 +39627,7 @@
         "ties": 0,
         "meetings": 20,
         "pointsBy": {
-          "p1": 2359.7,
+          "p1": 2371.05,
           "p7": 2045.69
         }
       },
@@ -39883,7 +39883,7 @@
         "ties": 0,
         "meetings": 13,
         "pointsBy": {
-          "p10": 1374.2599999999998,
+          "p10": 1379.46,
           "p6": 1424.06
         }
       },
@@ -40331,8 +40331,8 @@
         "ties": 1,
         "meetings": 20,
         "pointsBy": {
-          "p2": 2096.17,
-          "p4": 2032.25
+          "p2": 2101.4700000000003,
+          "p4": 2047.4499999999998
         }
       },
       {
@@ -40364,7 +40364,7 @@
         "meetings": 17,
         "pointsBy": {
           "p12": 1871.06,
-          "p11": 2074.41
+          "p11": 2082.91
         }
       },
       {
@@ -40898,17 +40898,17 @@
     },
     "closestGame": {
       "year": 2026,
-      "week": 14,
-      "margin": 1,
+      "week": 13,
+      "margin": 2.49,
       "teamA": {
-        "ownerId": "p1",
-        "teamName": "Sweetwater All Stars",
-        "score": 1
+        "ownerId": "p3",
+        "teamName": "kenwinhamjr",
+        "score": 109.32
       },
       "teamB": {
-        "ownerId": "p7",
-        "teamName": "Tsar Putin",
-        "score": 0
+        "ownerId": "p11",
+        "teamName": "Chop Shop",
+        "score": 111.81
       }
     },
     "longestWinStreak": {
