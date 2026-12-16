@@ -3,12 +3,12 @@
   "platform": "sleeper",
   "currentLeagueId": "1378040940861607936",
   "isSampleData": false,
-  "lastUpdated": "2026-12-16T03:59:24.346Z",
+  "lastUpdated": "2026-12-16T19:13:09.956Z",
   "seasons": [
     {
       "year": 2026,
       "leagueId": "1378040940861607936",
-      "status": "in_season",
+      "status": "post_season",
       "name": "Whippany Fantasy Football League",
       "avatar": null,
       "source": "sleeper",
