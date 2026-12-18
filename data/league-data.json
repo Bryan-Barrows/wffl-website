@@ -3,7 +3,7 @@
   "platform": "sleeper",
   "currentLeagueId": "1378040940861607936",
   "isSampleData": false,
-  "lastUpdated": "2026-12-17T15:29:02.621Z",
+  "lastUpdated": "2026-12-18T15:29:21.395Z",
   "seasons": [
     {
       "year": 2026,
@@ -1335,6 +1335,48 @@
             "ownerId": "p6",
             "teamName": "Obi Wan Caproni",
             "score": 142.38
+          }
+        },
+        {
+          "week": 15,
+          "isPlayoff": true,
+          "teamA": {
+            "ownerId": "p1",
+            "teamName": "Sweetwater All Stars",
+            "score": 0
+          },
+          "teamB": {
+            "ownerId": "p6",
+            "teamName": "Obi Wan Caproni",
+            "score": 25.1
+          }
+        },
+        {
+          "week": 15,
+          "isPlayoff": true,
+          "teamA": {
+            "ownerId": "p7",
+            "teamName": "Tsar Putin",
+            "score": 8.6
+          },
+          "teamB": {
+            "ownerId": "p4",
+            "teamName": "Tedmastaflex",
+            "score": 0
+          }
+        },
+        {
+          "week": 15,
+          "isPlayoff": true,
+          "teamA": {
+            "ownerId": "p3",
+            "teamName": "kenwinhamjr",
+            "score": 23.58
+          },
+          "teamB": {
+            "ownerId": "p5",
+            "teamName": "BoatBoyz",
+            "score": 29.2
           }
         }
       ],
@@ -38425,40 +38467,40 @@
   "logoPath": null,
   "weeklyAwards": {
     "year": 2026,
-    "week": 14,
+    "week": 15,
     "mostPoints": {
-      "ownerId": "p8",
-      "teamName": "The Buka Buka Tribe",
-      "points": 145.44,
-      "opponentTeamName": "JSimsRL"
+      "ownerId": "p5",
+      "teamName": "BoatBoyz",
+      "points": 29.2,
+      "opponentTeamName": "kenwinhamjr"
     },
     "fewestPoints": {
-      "ownerId": "p11",
-      "teamName": "Chop Shop",
-      "points": 63.4,
-      "opponentTeamName": "Huy Phung’s Dung Dynasty"
+      "ownerId": "p1",
+      "teamName": "Sweetwater All Stars",
+      "points": 0,
+      "opponentTeamName": "Obi Wan Caproni"
     },
     "biggestMargin": {
-      "margin": 57.48,
+      "margin": 25.1,
       "winner": {
-        "ownerId": "p12",
-        "teamName": "Huy Phung’s Dung Dynasty",
-        "score": 120.88
+        "ownerId": "p6",
+        "teamName": "Obi Wan Caproni",
+        "score": 25.1
       },
       "loser": {
-        "ownerId": "p11",
-        "teamName": "Chop Shop",
-        "score": 63.4
+        "ownerId": "p1",
+        "teamName": "Sweetwater All Stars",
+        "score": 0
       }
     },
     "topPlayer": {
-      "playerId": "9488",
-      "playerName": "Jaxon Smith-Njigba",
-      "position": "WR",
-      "nflTeam": "SEA",
-      "points": 43.1,
-      "fantasyTeamName": "The Buka Buka Tribe",
-      "fantasyOwnerId": "p8"
+      "playerId": "4034",
+      "playerName": "Christian McCaffrey",
+      "position": "RB",
+      "nflTeam": "SF",
+      "points": 29.2,
+      "fantasyTeamName": "BoatBoyz",
+      "fantasyOwnerId": "p5"
     }
   },
   "draftCentral": {
@@ -39382,12 +39424,12 @@
         "opponentTeamName": "Tsar Putin"
       },
       "fewestPointsGame": {
-        "year": 2018,
-        "week": 16,
-        "ownerId": "p11",
-        "teamName": "Chop Shop",
-        "points": 32,
-        "opponentTeamName": "Tedmastaflex"
+        "year": 2026,
+        "week": 15,
+        "ownerId": "p1",
+        "teamName": "Sweetwater All Stars",
+        "points": 0,
+        "opponentTeamName": "Obi Wan Caproni"
       },
       "mostPointsSeason": {
         "year": 2022,
@@ -39841,13 +39883,13 @@
           "p7"
         ],
         "wins": {
-          "p7": 6,
+          "p7": 7,
           "p4": 10
         },
         "ties": 0,
-        "meetings": 16,
+        "meetings": 17,
         "pointsBy": {
-          "p7": 1915.0500000000002,
+          "p7": 1923.65,
           "p4": 1992.92
         }
       },
@@ -39970,13 +40012,13 @@
         ],
         "wins": {
           "p3": 7,
-          "p5": 8
+          "p5": 9
         },
         "ties": 0,
-        "meetings": 15,
+        "meetings": 16,
         "pointsBy": {
-          "p3": 1647.98,
-          "p5": 1746.9699999999998
+          "p3": 1671.56,
+          "p5": 1776.1699999999998
         }
       },
       {
@@ -40418,13 +40460,13 @@
         ],
         "wins": {
           "p1": 11,
-          "p6": 8
+          "p6": 9
         },
         "ties": 0,
-        "meetings": 19,
+        "meetings": 20,
         "pointsBy": {
           "p1": 2421.6099999999997,
-          "p6": 2188.3
+          "p6": 2213.3999999999996
         }
       },
       {
@@ -40889,11 +40931,11 @@
     },
     "fewestPointsGame": {
       "year": 2026,
-      "week": 12,
-      "ownerId": "p10",
-      "teamName": "Dan Flashes",
-      "points": 50.91,
-      "opponentTeamName": "kenwinhamjr"
+      "week": 15,
+      "ownerId": "p1",
+      "teamName": "Sweetwater All Stars",
+      "points": 0,
+      "opponentTeamName": "Obi Wan Caproni"
     },
     "mostPointsSeason": {
       "year": 2026,
