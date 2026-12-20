@@ -3,7 +3,7 @@
   "platform": "sleeper",
   "currentLeagueId": "1378040940861607936",
   "isSampleData": false,
-  "lastUpdated": "2026-12-19T14:48:07.122Z",
+  "lastUpdated": "2026-12-20T14:57:19.314Z",
   "seasons": [
     {
       "year": 2026,
@@ -1362,7 +1362,7 @@
           "teamB": {
             "ownerId": "p4",
             "teamName": "Tedmastaflex",
-            "score": 0
+            "score": 29.85
           }
         },
         {
@@ -1371,12 +1371,26 @@
           "teamA": {
             "ownerId": "p3",
             "teamName": "kenwinhamjr",
-            "score": 23.58
+            "score": 48.58
           },
           "teamB": {
             "ownerId": "p5",
             "teamName": "BoatBoyz",
-            "score": 29.2
+            "score": 40.7
+          }
+        },
+        {
+          "week": 15,
+          "isPlayoff": true,
+          "teamA": {
+            "ownerId": "p10",
+            "teamName": "Dan Flashes",
+            "score": 0
+          },
+          "teamB": {
+            "ownerId": "p11",
+            "teamName": "Chop Shop",
+            "score": 18.1
           }
         }
       ],
@@ -38469,10 +38483,10 @@
     "year": 2026,
     "week": 15,
     "mostPoints": {
-      "ownerId": "p5",
-      "teamName": "BoatBoyz",
-      "points": 29.2,
-      "opponentTeamName": "kenwinhamjr"
+      "ownerId": "p3",
+      "teamName": "kenwinhamjr",
+      "points": 48.58,
+      "opponentTeamName": "BoatBoyz"
     },
     "fewestPoints": {
       "ownerId": "p1",
@@ -38494,13 +38508,13 @@
       }
     },
     "topPlayer": {
-      "playerId": "4034",
-      "playerName": "Christian McCaffrey",
-      "position": "RB",
-      "nflTeam": "SF",
-      "points": 29.2,
-      "fantasyTeamName": "BoatBoyz",
-      "fantasyOwnerId": "p5"
+      "playerId": "4984",
+      "playerName": "Josh Allen",
+      "position": "QB",
+      "nflTeam": "BUF",
+      "points": 32.54,
+      "fantasyTeamName": "The Buka Buka Tribe",
+      "fantasyOwnerId": "p8"
     }
   },
   "draftCentral": {
@@ -39883,14 +39897,14 @@
           "p7"
         ],
         "wins": {
-          "p7": 7,
-          "p4": 10
+          "p7": 6,
+          "p4": 11
         },
         "ties": 0,
         "meetings": 17,
         "pointsBy": {
           "p7": 1923.65,
-          "p4": 1992.92
+          "p4": 2022.77
         }
       },
       {
@@ -40011,14 +40025,14 @@
           "p5"
         ],
         "wins": {
-          "p3": 7,
-          "p5": 9
+          "p3": 8,
+          "p5": 8
         },
         "ties": 0,
         "meetings": 16,
         "pointsBy": {
-          "p3": 1671.56,
-          "p5": 1776.1699999999998
+          "p3": 1696.56,
+          "p5": 1787.6699999999998
         }
       },
       {
@@ -40204,13 +40218,13 @@
         ],
         "wins": {
           "p10": 16,
-          "p11": 6
+          "p11": 7
         },
         "ties": 0,
-        "meetings": 22,
+        "meetings": 23,
         "pointsBy": {
           "p10": 2857.33,
-          "p11": 2422.02
+          "p11": 2440.12
         }
       },
       {
