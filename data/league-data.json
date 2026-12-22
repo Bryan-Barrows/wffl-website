@@ -3,7 +3,7 @@
   "platform": "sleeper",
   "currentLeagueId": "1378040940861607936",
   "isSampleData": false,
-  "lastUpdated": "2026-12-21T18:21:50.493Z",
+  "lastUpdated": "2026-12-22T16:18:20.709Z",
   "seasons": [
     {
       "year": 2026,
@@ -1348,7 +1348,7 @@
           "teamB": {
             "ownerId": "p6",
             "teamName": "Obi Wan Caproni",
-            "score": 134.6
+            "score": 139.8
           }
         },
         {
@@ -1362,7 +1362,7 @@
           "teamB": {
             "ownerId": "p4",
             "teamName": "Tedmastaflex",
-            "score": 88.25
+            "score": 94.71
           }
         },
         {
@@ -1371,7 +1371,7 @@
           "teamA": {
             "ownerId": "p3",
             "teamName": "kenwinhamjr",
-            "score": 150.68
+            "score": 161.88
           },
           "teamB": {
             "ownerId": "p5",
@@ -1385,7 +1385,7 @@
           "teamA": {
             "ownerId": "p10",
             "teamName": "Dan Flashes",
-            "score": 66.29
+            "score": 81.29
           },
           "teamB": {
             "ownerId": "p11",
@@ -38485,17 +38485,17 @@
     "mostPoints": {
       "ownerId": "p3",
       "teamName": "kenwinhamjr",
-      "points": 150.68,
+      "points": 161.88,
       "opponentTeamName": "BoatBoyz"
     },
     "fewestPoints": {
-      "ownerId": "p10",
-      "teamName": "Dan Flashes",
-      "points": 66.29,
-      "opponentTeamName": "Chop Shop"
+      "ownerId": "p11",
+      "teamName": "Chop Shop",
+      "points": 73.53,
+      "opponentTeamName": "Dan Flashes"
     },
     "biggestMargin": {
-      "margin": 28.86,
+      "margin": 22.4,
       "winner": {
         "ownerId": "p7",
         "teamName": "Tsar Putin",
@@ -38504,7 +38504,7 @@
       "loser": {
         "ownerId": "p4",
         "teamName": "Tedmastaflex",
-        "score": 88.25
+        "score": 94.71
       }
     },
     "topPlayer": {
@@ -39904,7 +39904,7 @@
         "meetings": 17,
         "pointsBy": {
           "p7": 2032.1600000000003,
-          "p4": 2081.17
+          "p4": 2087.63
         }
       },
       {
@@ -40031,7 +40031,7 @@
         "ties": 0,
         "meetings": 16,
         "pointsBy": {
-          "p3": 1798.6599999999999,
+          "p3": 1809.86,
           "p5": 1887.26
         }
       },
@@ -40217,13 +40217,13 @@
           "p11"
         ],
         "wins": {
-          "p10": 16,
-          "p11": 7
+          "p10": 17,
+          "p11": 6
         },
         "ties": 0,
         "meetings": 23,
         "pointsBy": {
-          "p10": 2923.62,
+          "p10": 2938.62,
           "p11": 2495.5499999999997
         }
       },
@@ -40480,7 +40480,7 @@
         "meetings": 20,
         "pointsBy": {
           "p1": 2540.14,
-          "p6": 2322.8999999999996
+          "p6": 2328.1
         }
       },
       {
