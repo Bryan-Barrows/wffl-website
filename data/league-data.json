@@ -3,7 +3,7 @@
   "platform": "sleeper",
   "currentLeagueId": "1378040940861607936",
   "isSampleData": false,
-  "lastUpdated": "2026-12-25T16:04:32.228Z",
+  "lastUpdated": "2026-12-26T15:24:38.409Z",
   "seasons": [
     {
       "year": 2026,
@@ -1397,9 +1397,37 @@
           "week": 16,
           "isPlayoff": true,
           "teamA": {
+            "ownerId": "p1",
+            "teamName": "Sweetwater All Stars",
+            "score": 15.5
+          },
+          "teamB": {
+            "ownerId": "p5",
+            "teamName": "BoatBoyz",
+            "score": 13.6
+          }
+        },
+        {
+          "week": 16,
+          "isPlayoff": true,
+          "teamA": {
+            "ownerId": "p7",
+            "teamName": "Tsar Putin",
+            "score": 34.45
+          },
+          "teamB": {
+            "ownerId": "p2",
+            "teamName": "PAFL Schefter",
+            "score": 37.07
+          }
+        },
+        {
+          "week": 16,
+          "isPlayoff": true,
+          "teamA": {
             "ownerId": "p8",
             "teamName": "The Buka Buka Tribe",
-            "score": 10.95
+            "score": 83.09
           },
           "teamB": {
             "ownerId": "p6",
@@ -1413,12 +1441,12 @@
           "teamA": {
             "ownerId": "p3",
             "teamName": "kenwinhamjr",
-            "score": 4.3
+            "score": 27.6
           },
           "teamB": {
             "ownerId": "p12",
             "teamName": "Huy Phung’s Dung Dynasty",
-            "score": 0
+            "score": 10.06
           }
         },
         {
@@ -1427,12 +1455,26 @@
           "teamA": {
             "ownerId": "p4",
             "teamName": "Tedmastaflex",
-            "score": 13.7
+            "score": 31.2
           },
           "teamB": {
             "ownerId": "p11",
             "teamName": "Chop Shop",
-            "score": 0
+            "score": 22
+          }
+        },
+        {
+          "week": 16,
+          "isPlayoff": true,
+          "teamA": {
+            "ownerId": "p9",
+            "teamName": "JSimsRL",
+            "score": 37.9
+          },
+          "teamB": {
+            "ownerId": "p10",
+            "teamName": "Dan Flashes",
+            "score": 37.54
           }
         }
       ],
@@ -38525,10 +38567,10 @@
     "year": 2026,
     "week": 16,
     "mostPoints": {
-      "ownerId": "p4",
-      "teamName": "Tedmastaflex",
-      "points": 13.7,
-      "opponentTeamName": "Chop Shop"
+      "ownerId": "p8",
+      "teamName": "The Buka Buka Tribe",
+      "points": 83.09,
+      "opponentTeamName": "Obi Wan Caproni"
     },
     "fewestPoints": {
       "ownerId": "p6",
@@ -38537,26 +38579,26 @@
       "opponentTeamName": "The Buka Buka Tribe"
     },
     "biggestMargin": {
-      "margin": 13.7,
+      "margin": 83.09,
       "winner": {
-        "ownerId": "p4",
-        "teamName": "Tedmastaflex",
-        "score": 13.7
+        "ownerId": "p8",
+        "teamName": "The Buka Buka Tribe",
+        "score": 83.09
       },
       "loser": {
-        "ownerId": "p11",
-        "teamName": "Chop Shop",
+        "ownerId": "p6",
+        "teamName": "Obi Wan Caproni",
         "score": 0
       }
     },
     "topPlayer": {
-      "playerId": "9225",
-      "playerName": "Tank Bigsby",
-      "position": "RB",
-      "nflTeam": "PHI",
-      "points": 13.7,
-      "fantasyTeamName": "Tedmastaflex",
-      "fantasyOwnerId": "p4"
+      "playerId": "9488",
+      "playerName": "Jaxon Smith-Njigba",
+      "position": "WR",
+      "nflTeam": "SEA",
+      "points": 27.2,
+      "fantasyTeamName": "The Buka Buka Tribe",
+      "fantasyOwnerId": "p8"
     }
   },
   "draftCentral": {
@@ -39609,8 +39651,8 @@
         "ties": 0,
         "meetings": 18,
         "pointsBy": {
-          "p3": 1909.79,
-          "p12": 1944.02
+          "p3": 1933.0900000000001,
+          "p12": 1954.08
         }
       },
       {
@@ -39668,13 +39710,13 @@
         ],
         "wins": {
           "p7": 7,
-          "p2": 10
+          "p2": 11
         },
         "ties": 0,
-        "meetings": 17,
+        "meetings": 18,
         "pointsBy": {
-          "p7": 1899.3,
-          "p2": 1834.3099999999997
+          "p7": 1933.75,
+          "p2": 1871.3799999999999
         }
       },
       {
@@ -39785,7 +39827,7 @@
         "ties": 0,
         "meetings": 16,
         "pointsBy": {
-          "p8": 1865.14,
+          "p8": 1937.2800000000002,
           "p6": 1751.68
         }
       },
@@ -39827,14 +39869,14 @@
           "p9"
         ],
         "wins": {
-          "p9": 14,
+          "p9": 15,
           "p10": 7
         },
         "ties": 0,
-        "meetings": 21,
+        "meetings": 22,
         "pointsBy": {
-          "p9": 2621.75,
-          "p10": 2345.79
+          "p9": 2659.65,
+          "p10": 2383.33
         }
       },
       {
@@ -39923,14 +39965,14 @@
           "p5"
         ],
         "wins": {
-          "p1": 9,
+          "p1": 10,
           "p5": 8
         },
         "ties": 0,
-        "meetings": 17,
+        "meetings": 18,
         "pointsBy": {
-          "p1": 2070.3,
-          "p5": 1993.4599999999998
+          "p1": 2085.8,
+          "p5": 2007.06
         }
       },
       {
@@ -40185,8 +40227,8 @@
         "ties": 0,
         "meetings": 21,
         "pointsBy": {
-          "p4": 2414.9,
-          "p11": 2305.44
+          "p4": 2432.4,
+          "p11": 2327.44
         }
       },
       {
@@ -41024,17 +41066,17 @@
     },
     "closestGame": {
       "year": 2026,
-      "week": 13,
-      "margin": 2.49,
+      "week": 16,
+      "margin": 0.36,
       "teamA": {
-        "ownerId": "p3",
-        "teamName": "kenwinhamjr",
-        "score": 109.32
+        "ownerId": "p9",
+        "teamName": "JSimsRL",
+        "score": 37.9
       },
       "teamB": {
-        "ownerId": "p11",
-        "teamName": "Chop Shop",
-        "score": 111.81
+        "ownerId": "p10",
+        "teamName": "Dan Flashes",
+        "score": 37.54
       }
     },
     "longestWinStreak": {
