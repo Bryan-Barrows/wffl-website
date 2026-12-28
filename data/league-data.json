@@ -3,7 +3,7 @@
   "platform": "sleeper",
   "currentLeagueId": "1378040940861607936",
   "isSampleData": false,
-  "lastUpdated": "2026-12-27T15:46:58.567Z",
+  "lastUpdated": "2026-12-28T19:35:25.648Z",
   "seasons": [
     {
       "year": 2026,
@@ -1399,12 +1399,12 @@
           "teamA": {
             "ownerId": "p1",
             "teamName": "Sweetwater All Stars",
-            "score": 42.42
+            "score": 118.22
           },
           "teamB": {
             "ownerId": "p5",
             "teamName": "BoatBoyz",
-            "score": 34.9
+            "score": 135.93
           }
         },
         {
@@ -1413,12 +1413,12 @@
           "teamA": {
             "ownerId": "p7",
             "teamName": "Tsar Putin",
-            "score": 42.55
+            "score": 113.35
           },
           "teamB": {
             "ownerId": "p2",
             "teamName": "PAFL Schefter",
-            "score": 37.07
+            "score": 71.27
           }
         },
         {
@@ -1427,12 +1427,12 @@
           "teamA": {
             "ownerId": "p8",
             "teamName": "The Buka Buka Tribe",
-            "score": 90.39
+            "score": 136.39
           },
           "teamB": {
             "ownerId": "p6",
             "teamName": "Obi Wan Caproni",
-            "score": 0
+            "score": 119.68
           }
         },
         {
@@ -1441,12 +1441,12 @@
           "teamA": {
             "ownerId": "p3",
             "teamName": "kenwinhamjr",
-            "score": 37.35
+            "score": 53.39
           },
           "teamB": {
             "ownerId": "p12",
             "teamName": "Huy Phung’s Dung Dynasty",
-            "score": 31.54
+            "score": 93.29
           }
         },
         {
@@ -1455,12 +1455,12 @@
           "teamA": {
             "ownerId": "p4",
             "teamName": "Tedmastaflex",
-            "score": 60.3
+            "score": 91.44
           },
           "teamB": {
             "ownerId": "p11",
             "teamName": "Chop Shop",
-            "score": 35.6
+            "score": 79.94
           }
         },
         {
@@ -1469,12 +1469,12 @@
           "teamA": {
             "ownerId": "p9",
             "teamName": "JSimsRL",
-            "score": 51.9
+            "score": 109
           },
           "teamB": {
             "ownerId": "p10",
             "teamName": "Dan Flashes",
-            "score": 58.74
+            "score": 122.94
           }
         }
       ],
@@ -38569,36 +38569,36 @@
     "mostPoints": {
       "ownerId": "p8",
       "teamName": "The Buka Buka Tribe",
-      "points": 90.39,
+      "points": 136.39,
       "opponentTeamName": "Obi Wan Caproni"
     },
     "fewestPoints": {
-      "ownerId": "p6",
-      "teamName": "Obi Wan Caproni",
-      "points": 0,
-      "opponentTeamName": "The Buka Buka Tribe"
+      "ownerId": "p3",
+      "teamName": "kenwinhamjr",
+      "points": 53.39,
+      "opponentTeamName": "Huy Phung’s Dung Dynasty"
     },
     "biggestMargin": {
-      "margin": 90.39,
+      "margin": 42.08,
       "winner": {
-        "ownerId": "p8",
-        "teamName": "The Buka Buka Tribe",
-        "score": 90.39
+        "ownerId": "p7",
+        "teamName": "Tsar Putin",
+        "score": 113.35
       },
       "loser": {
-        "ownerId": "p6",
-        "teamName": "Obi Wan Caproni",
-        "score": 0
+        "ownerId": "p2",
+        "teamName": "PAFL Schefter",
+        "score": 71.27
       }
     },
     "topPlayer": {
-      "playerId": "9488",
-      "playerName": "Jaxon Smith-Njigba",
+      "playerId": "8137",
+      "playerName": "George Pickens",
       "position": "WR",
-      "nflTeam": "SEA",
-      "points": 27.2,
-      "fantasyTeamName": "The Buka Buka Tribe",
-      "fantasyOwnerId": "p8"
+      "nflTeam": "DAL",
+      "points": 31.3,
+      "fantasyTeamName": "Sweetwater All Stars",
+      "fantasyOwnerId": "p1"
     }
   },
   "draftCentral": {
@@ -39522,12 +39522,12 @@
         "opponentTeamName": "Tsar Putin"
       },
       "fewestPointsGame": {
-        "year": 2026,
+        "year": 2018,
         "week": 16,
-        "ownerId": "p6",
-        "teamName": "Obi Wan Caproni",
-        "points": 0,
-        "opponentTeamName": "The Buka Buka Tribe"
+        "ownerId": "p11",
+        "teamName": "Chop Shop",
+        "points": 32,
+        "opponentTeamName": "Tedmastaflex"
       },
       "mostPointsSeason": {
         "year": 2022,
@@ -39645,14 +39645,14 @@
           "p3"
         ],
         "wins": {
-          "p3": 10,
-          "p12": 8
+          "p3": 9,
+          "p12": 9
         },
         "ties": 0,
         "meetings": 18,
         "pointsBy": {
-          "p3": 1942.8400000000001,
-          "p12": 1975.56
+          "p3": 1958.88,
+          "p12": 2037.31
         }
       },
       {
@@ -39715,8 +39715,8 @@
         "ties": 0,
         "meetings": 18,
         "pointsBy": {
-          "p7": 1941.8500000000001,
-          "p2": 1871.3799999999999
+          "p7": 2012.6499999999996,
+          "p2": 1905.5799999999997
         }
       },
       {
@@ -39827,8 +39827,8 @@
         "ties": 0,
         "meetings": 16,
         "pointsBy": {
-          "p8": 1944.5800000000002,
-          "p6": 1751.68
+          "p8": 1990.5800000000002,
+          "p6": 1871.36
         }
       },
       {
@@ -39875,8 +39875,8 @@
         "ties": 0,
         "meetings": 22,
         "pointsBy": {
-          "p9": 2673.65,
-          "p10": 2404.5299999999997
+          "p9": 2730.75,
+          "p10": 2468.73
         }
       },
       {
@@ -39965,14 +39965,14 @@
           "p5"
         ],
         "wins": {
-          "p1": 10,
-          "p5": 8
+          "p1": 9,
+          "p5": 9
         },
         "ties": 0,
         "meetings": 18,
         "pointsBy": {
-          "p1": 2112.7200000000003,
-          "p5": 2028.36
+          "p1": 2188.5200000000004,
+          "p5": 2129.39
         }
       },
       {
@@ -40227,8 +40227,8 @@
         "ties": 0,
         "meetings": 21,
         "pointsBy": {
-          "p4": 2461.5,
-          "p11": 2341.04
+          "p4": 2492.6400000000003,
+          "p11": 2385.38
         }
       },
       {
@@ -41029,11 +41029,11 @@
     },
     "fewestPointsGame": {
       "year": 2026,
-      "week": 16,
-      "ownerId": "p6",
-      "teamName": "Obi Wan Caproni",
-      "points": 0,
-      "opponentTeamName": "The Buka Buka Tribe"
+      "week": 12,
+      "ownerId": "p10",
+      "teamName": "Dan Flashes",
+      "points": 50.91,
+      "opponentTeamName": "kenwinhamjr"
     },
     "mostPointsSeason": {
       "year": 2026,
