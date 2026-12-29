@@ -3,7 +3,7 @@
   "platform": "sleeper",
   "currentLeagueId": "1378040940861607936",
   "isSampleData": false,
-  "lastUpdated": "2026-12-28T19:35:25.648Z",
+  "lastUpdated": "2026-12-29T16:38:21.488Z",
   "seasons": [
     {
       "year": 2026,
@@ -1432,7 +1432,7 @@
           "teamB": {
             "ownerId": "p6",
             "teamName": "Obi Wan Caproni",
-            "score": 119.68
+            "score": 135.08
           }
         },
         {
@@ -1441,12 +1441,12 @@
           "teamA": {
             "ownerId": "p3",
             "teamName": "kenwinhamjr",
-            "score": 53.39
+            "score": 88.69
           },
           "teamB": {
             "ownerId": "p12",
             "teamName": "Huy Phung’s Dung Dynasty",
-            "score": 93.29
+            "score": 115.89
           }
         },
         {
@@ -1474,7 +1474,7 @@
           "teamB": {
             "ownerId": "p10",
             "teamName": "Dan Flashes",
-            "score": 122.94
+            "score": 138.94
           }
         }
       ],
@@ -38567,16 +38567,16 @@
     "year": 2026,
     "week": 16,
     "mostPoints": {
-      "ownerId": "p8",
-      "teamName": "The Buka Buka Tribe",
-      "points": 136.39,
-      "opponentTeamName": "Obi Wan Caproni"
+      "ownerId": "p10",
+      "teamName": "Dan Flashes",
+      "points": 138.94,
+      "opponentTeamName": "JSimsRL"
     },
     "fewestPoints": {
-      "ownerId": "p3",
-      "teamName": "kenwinhamjr",
-      "points": 53.39,
-      "opponentTeamName": "Huy Phung’s Dung Dynasty"
+      "ownerId": "p2",
+      "teamName": "PAFL Schefter",
+      "points": 71.27,
+      "opponentTeamName": "Tsar Putin"
     },
     "biggestMargin": {
       "margin": 42.08,
@@ -39651,8 +39651,8 @@
         "ties": 0,
         "meetings": 18,
         "pointsBy": {
-          "p3": 1958.88,
-          "p12": 2037.31
+          "p3": 1994.18,
+          "p12": 2059.91
         }
       },
       {
@@ -39828,7 +39828,7 @@
         "meetings": 16,
         "pointsBy": {
           "p8": 1990.5800000000002,
-          "p6": 1871.36
+          "p6": 1886.76
         }
       },
       {
@@ -39876,7 +39876,7 @@
         "meetings": 22,
         "pointsBy": {
           "p9": 2730.75,
-          "p10": 2468.73
+          "p10": 2484.73
         }
       },
       {
@@ -41066,17 +41066,17 @@
     },
     "closestGame": {
       "year": 2026,
-      "week": 13,
-      "margin": 2.49,
+      "week": 16,
+      "margin": 1.31,
       "teamA": {
-        "ownerId": "p3",
-        "teamName": "kenwinhamjr",
-        "score": 109.32
+        "ownerId": "p8",
+        "teamName": "The Buka Buka Tribe",
+        "score": 136.39
       },
       "teamB": {
-        "ownerId": "p11",
-        "teamName": "Chop Shop",
-        "score": 111.81
+        "ownerId": "p6",
+        "teamName": "Obi Wan Caproni",
+        "score": 135.08
       }
     },
     "longestWinStreak": {
