@@ -3,7 +3,7 @@
   "platform": "sleeper",
   "currentLeagueId": "1378040940861607936",
   "isSampleData": false,
-  "lastUpdated": "2026-12-31T16:53:18.494Z",
+  "lastUpdated": "2027-01-01T16:59:16.030Z",
   "seasons": [
     {
       "year": 2026,
@@ -1475,6 +1475,48 @@
             "ownerId": "p10",
             "teamName": "Dan Flashes",
             "score": 138.94
+          }
+        },
+        {
+          "week": 17,
+          "isPlayoff": true,
+          "teamA": {
+            "ownerId": "p7",
+            "teamName": "Tsar Putin",
+            "score": 5.5
+          },
+          "teamB": {
+            "ownerId": "p10",
+            "teamName": "Dan Flashes",
+            "score": 0
+          }
+        },
+        {
+          "week": 17,
+          "isPlayoff": true,
+          "teamA": {
+            "ownerId": "p2",
+            "teamName": "PAFL Schefter",
+            "score": 12.4
+          },
+          "teamB": {
+            "ownerId": "p9",
+            "teamName": "JSimsRL",
+            "score": 48.5
+          }
+        },
+        {
+          "week": 17,
+          "isPlayoff": true,
+          "teamA": {
+            "ownerId": "p8",
+            "teamName": "The Buka Buka Tribe",
+            "score": 18.35
+          },
+          "teamB": {
+            "ownerId": "p12",
+            "teamName": "Huy Phung’s Dung Dynasty",
+            "score": 32.6
           }
         }
       ],
@@ -38565,40 +38607,40 @@
   "logoPath": null,
   "weeklyAwards": {
     "year": 2026,
-    "week": 16,
+    "week": 17,
     "mostPoints": {
-      "ownerId": "p10",
-      "teamName": "Dan Flashes",
-      "points": 138.94,
-      "opponentTeamName": "JSimsRL"
+      "ownerId": "p9",
+      "teamName": "JSimsRL",
+      "points": 48.5,
+      "opponentTeamName": "PAFL Schefter"
     },
     "fewestPoints": {
-      "ownerId": "p2",
-      "teamName": "PAFL Schefter",
-      "points": 71.27,
+      "ownerId": "p10",
+      "teamName": "Dan Flashes",
+      "points": 0,
       "opponentTeamName": "Tsar Putin"
     },
     "biggestMargin": {
-      "margin": 42.08,
+      "margin": 36.1,
       "winner": {
-        "ownerId": "p7",
-        "teamName": "Tsar Putin",
-        "score": 113.35
+        "ownerId": "p9",
+        "teamName": "JSimsRL",
+        "score": 48.5
       },
       "loser": {
         "ownerId": "p2",
         "teamName": "PAFL Schefter",
-        "score": 71.27
+        "score": 12.4
       }
     },
     "topPlayer": {
-      "playerId": "8137",
-      "playerName": "George Pickens",
+      "playerId": "7564",
+      "playerName": "Ja'Marr Chase",
       "position": "WR",
-      "nflTeam": "DAL",
-      "points": 31.3,
-      "fantasyTeamName": "Sweetwater All Stars",
-      "fantasyOwnerId": "p1"
+      "nflTeam": "CIN",
+      "points": 48.5,
+      "fantasyTeamName": "JSimsRL",
+      "fantasyOwnerId": "p9"
     }
   },
   "draftCentral": {
@@ -39522,12 +39564,12 @@
         "opponentTeamName": "Tsar Putin"
       },
       "fewestPointsGame": {
-        "year": 2018,
-        "week": 16,
-        "ownerId": "p11",
-        "teamName": "Chop Shop",
-        "points": 32,
-        "opponentTeamName": "Tedmastaflex"
+        "year": 2026,
+        "week": 17,
+        "ownerId": "p10",
+        "teamName": "Dan Flashes",
+        "points": 0,
+        "opponentTeamName": "Tsar Putin"
       },
       "mostPointsSeason": {
         "year": 2022,
@@ -39630,13 +39672,13 @@
         ],
         "wins": {
           "p2": 5,
-          "p9": 11
+          "p9": 12
         },
         "ties": 1,
-        "meetings": 17,
+        "meetings": 18,
         "pointsBy": {
-          "p2": 1830.3200000000002,
-          "p9": 1992.33
+          "p2": 1842.72,
+          "p9": 2040.83
         }
       },
       {
@@ -40014,13 +40056,13 @@
         ],
         "wins": {
           "p8": 6,
-          "p12": 9
+          "p12": 10
         },
         "ties": 0,
-        "meetings": 15,
+        "meetings": 16,
         "pointsBy": {
-          "p8": 1664.74,
-          "p12": 1824.71
+          "p8": 1683.0900000000001,
+          "p12": 1857.31
         }
       },
       {
@@ -40573,13 +40615,13 @@
           "p7"
         ],
         "wins": {
-          "p7": 7,
+          "p7": 8,
           "p10": 6
         },
         "ties": 0,
-        "meetings": 13,
+        "meetings": 14,
         "pointsBy": {
-          "p7": 1562.96,
+          "p7": 1568.46,
           "p10": 1573.18
         }
       },
@@ -41029,11 +41071,11 @@
     },
     "fewestPointsGame": {
       "year": 2026,
-      "week": 12,
+      "week": 17,
       "ownerId": "p10",
       "teamName": "Dan Flashes",
-      "points": 50.91,
-      "opponentTeamName": "kenwinhamjr"
+      "points": 0,
+      "opponentTeamName": "Tsar Putin"
     },
     "mostPointsSeason": {
       "year": 2026,
